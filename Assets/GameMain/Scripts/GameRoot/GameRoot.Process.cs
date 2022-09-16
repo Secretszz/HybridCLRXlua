@@ -70,7 +70,7 @@ namespace GameMain.Scripts
 
             yield return null;
 
-            var appType = _gameDll.GetType("App");
+            var appType = _gameDll.GetType("HotFix.App");
             if (appType == null)
             {
                 Debug.Log($"[GameRoot] RunDll appType is null");

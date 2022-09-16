@@ -175,6 +175,7 @@ public static class ExampleConfig
 
             var customAssemblys = new string[]
             {
+                "HybridCLR.Runtime",
                 "GameMain",
                 "Assembly-CSharp",
             };
