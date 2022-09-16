@@ -1,0 +1,73 @@
+local function test0(go)
+    for i = 1, 10000 do
+    end
+end
+
+local function test1(go)
+    local cnt = 0
+    for i = 1, 10000 do
+        cnt = cnt + 1
+    end
+end
+
+local function test2(go)
+    for i = 1, 1000 do
+        local tmp = CS.UnityEngine.Vector3(0, 0, 0)
+    end
+end
+
+local function test3(go)
+    for i = 1, 100 do
+        go.transform.position = go.transform.position
+    end
+end
+
+local function test4(go)
+    for i = 1, 100 do
+        go.transform.rotation = go.transform.rotation
+    end
+end
+
+local function test5(go)
+    local tmp = CS.UnityEngine.GameObject("___")
+    CS.UnityEngine.GameObject.Destroy(tmp)
+end
+
+local function test6(go)
+    for i = 1, 100 do
+        local t1 = CS.UnityEngine.Quaternion.Euler(0, 0, 0)
+        local t2 = CS.UnityEngine.Quaternion.Euler(1, 1, 1)
+        CS.UnityEngine.Quaternion.Slerp(t1, t2, CS.UnityEngine.Random.Range(0, 1))
+    end
+end
+
+local function callfunc(obj, cnt, func)
+    local t = CS.System.Diagnostics.Stopwatch.StartNew()
+    for i = 1, cnt do
+        func(obj)
+    end
+    t:Stop()
+    return string.format("%.2f", t.ElapsedTicks / 10000)
+end
+
+local function call(obj, cnt, tag)
+    local txt = " "
+    txt = txt .. "test0:" .. callfunc(obj, cnt, test0) .. "ms\t"
+    txt = txt .. "test1:" .. callfunc(obj, cnt, test1) .. "ms\t"
+    txt = txt .. "test2:" .. callfunc(obj, cnt, test2) .. "ms\t"
+    txt = txt .. "test3:" .. callfunc(obj, cnt, test3) .. "ms\t"
+    txt = txt .. "test4:" .. callfunc(obj, cnt, test4) .. "ms\t"
+    txt = txt .. "test5:" .. callfunc(obj, cnt, test5) .. "ms\t"
+    txt = txt .. "test6:" .. callfunc(obj, cnt, test6) .. "ms\t"
+
+    print(tag .. " cnt:" .. cnt .. txt)
+end
+
+local function run()
+    local go = CS.UnityEngine.GameObject.Find("GameRoot")
+    CS.PerformaceAOT.Call(go.gameObject, "[LuaCallPerformaceAOT]\t\t")
+    CS.PerformaceHotFix.Call(go.gameObject, "[LuaCallPerformaceHotFix]\t")
+    call(go.gameObject, CS.PerformaceSetting.Count, "[LuaTest]\t\t\t")
+end
+
+run()
