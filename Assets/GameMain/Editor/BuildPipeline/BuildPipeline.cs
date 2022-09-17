@@ -25,7 +25,7 @@ namespace GameMain.Editor.BuildPipeline
 
         public override void OnPostGenerateGradleAndroidProject(string path)
         {
-            ProcessStreamingData(BuildTarget.Android, path);
+            PostStreamingData(BuildTarget.Android, path);
         }
 
         public override void OnBeforeConvertRun(BuildReport report, Il2CppBuildPipelineData data)
@@ -33,7 +33,7 @@ namespace GameMain.Editor.BuildPipeline
             CopyBuildToolsPath();
             GenerateReversePInvokeMethod();
 #if !UNITY_ANDROID
-            ProcessStreamingData(data.target);
+            PostStreamingData(data.target);
 #endif
         }
     }

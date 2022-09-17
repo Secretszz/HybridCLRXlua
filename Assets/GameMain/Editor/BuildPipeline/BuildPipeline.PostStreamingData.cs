@@ -20,7 +20,7 @@ namespace GameMain.Editor.BuildPipeline
             "lua.bytes"
         };
 
-        private static void ProcessStreamingData(BuildTarget target, string rootPath = null)
+        private static void PostStreamingData(BuildTarget target, string rootPath = null)
         {
             GenerateScripts(target, false);
 
@@ -36,7 +36,7 @@ namespace GameMain.Editor.BuildPipeline
 
             if (!Directory.Exists(streamingPath))
             {
-                throw new Exception($"[BuildPipeline] ProcessStreamingData {streamingPath} 不存在？？？？");
+                throw new Exception($"[BuildPipeline] PostStreamingData {streamingPath} 不存在？？？？");
             }
 
             foreach (var customFile in LstCustomFiles)
@@ -44,7 +44,7 @@ namespace GameMain.Editor.BuildPipeline
                 var file = Path.Combine(Application.streamingAssetsPath, customFile);
                 if (!File.Exists(file))
                 {
-                    throw new Exception($"[BuildPipeline] ProcessStreamingData {file} 不存在？？？？");
+                    throw new Exception($"[BuildPipeline] PostStreamingData {file} 不存在？？？？");
                 }
 
                 var dst = Path.Combine(streamingPath, customFile);
