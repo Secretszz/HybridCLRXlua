@@ -1,4 +1,3 @@
-using System.IO;
 using HybridCLR.Editor;
 using UnityEditor;
 using UnityEngine;
@@ -35,7 +34,7 @@ namespace GameMain.Editor.BuildPipeline
             var location = $"{outputPath}/HybridCLRXLua.exe";
 
             Debug.Log($"[BuildPipeline::Build_Win64] BuildPlayer");
-
+            
             var report = UnityEditor.BuildPipeline.BuildPlayer(new BuildPlayerOptions
             {
                 scenes = new[] {"Assets/Scenes/GameMain.unity"},
@@ -70,7 +69,7 @@ namespace GameMain.Editor.BuildPipeline
             var location = outputPath + "/HybridCLRXLua.apk";
 
             Debug.Log($"[BuildPipeline::Build_Android64] BuildPlayer");
-
+            
             UnityEditor.BuildPipeline.BuildPlayer(new BuildPlayerOptions
             {
                 scenes = new[] {"Assets/Scenes/GameMain.unity"},

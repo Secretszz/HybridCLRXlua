@@ -5,7 +5,6 @@ using System.IO;
 using System.Linq;
 using System.Reflection;
 using HybridCLR.Editor;
-using UnityEditor;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
 

@@ -1,5 +1,4 @@
-﻿using System;
-using UnityEngine;
+﻿using UnityEngine;
 using System.Text;
 using Unity.Profiling;
 using UnityEngine.UI;
@@ -50,6 +49,20 @@ namespace HotFix.Utils
 
         private void Awake()
         {
+            if (txtInfo == null)
+            {
+                var fm = GameObject.Find("FpsMonitor");
+                if (fm != null)
+                {
+                    txtInfo = fm.GetComponent<Text>();
+                    if (txtInfo != null)
+                    {
+                        var rt = txtInfo.GetComponent<RectTransform>();
+                        rt.sizeDelta = new Vector2(Screen.width - 100, Screen.height - 100);
+                    }
+                }
+            }
+
             passed = 0;
 
             deviceModel = SystemInfo.deviceModel;
@@ -237,23 +250,8 @@ namespace HotFix.Utils
                 fontStyle.normal.textColor = Color.red;
             }
 
-            GUILayout.BeginArea(new Rect(0, 0, Screen.width, Screen.height)); //开始一个显示区域
-            GUILayout.BeginHorizontal(); //创建一个最外层横向布局
-            GUILayout.BeginVertical(); //开始嵌套一个内层纵向布局
-            GUILayout.Box(""); //两个Box控件上下对齐 
-            GUILayout.FlexibleSpace();
-            GUILayout.Box("");
-            GUILayout.EndVertical(); //结束内层嵌套的纵向布局
-            GUILayout.FlexibleSpace(); //布局之间左右对齐
-            GUILayout.BeginVertical();
             GUILayout.Label(showInfo, fontStyle);
-            GUILayout.FlexibleSpace();
-            GUILayout.Box("");
-            GUILayout.EndVertical();
-            GUILayout.EndHorizontal();
-            GUILayout.EndArea();
         }
-
 
         private void CheckOtherInfo()
         {

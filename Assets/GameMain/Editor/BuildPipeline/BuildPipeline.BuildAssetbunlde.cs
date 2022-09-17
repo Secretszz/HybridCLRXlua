@@ -1,7 +1,3 @@
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-using HybridCLR.Editor;
 using UnityEditor;
 using UnityEngine;
 
@@ -75,8 +71,6 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void BuildAssetBundleByTarget(BuildTarget target)
         {
-            CompileDllActiveBuildTarget();
-
             var tmpDir = GetAssetBundleTempDirByTarget(target);
             var outDir = GetAssetBundleOutputDirByTarget(target);
             BuildAssetBundles(tmpDir, outDir, target);

@@ -1,31 +1,28 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using System.Linq;
 using GameMain.Editor.BuildPipeline.BuildPipelineCore;
 using HybridCLR.Editor;
 using HybridCLR.Editor.LinkGenerator;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
 using UnityEditor.Il2Cpp;
-using UnityEditor.UnityLinker;
 using UnityEngine;
 
 namespace GameMain.Editor.BuildPipeline
 {
     public partial class BuildPipeline : BuildPipelineCallbackBase
     {
+        public override void OnPostBuildPlayerScriptDLLs(BuildReport report)
+        {
+            LinkGeneratorCommand.GenerateLinkXml();
+        }
+
         public override void OnPreprocessBuild(BuildReport report)
         {
             Cleanup();
 
             GenerateReversePInvokeMethod();
-        }
-
-        public override string GenerateAdditionalLinkXmlFile(BuildReport report, UnityLinkerBuildPipelineData data)
-        {
-            LinkGeneratorCommand.GenerateLinkXml();
-            return string.Empty;
         }
 
         private static readonly List<string> LstCustomFiles = new List<string>

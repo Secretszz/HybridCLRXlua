@@ -47,11 +47,9 @@ namespace HotFix
         private static IEnumerator RunLua()
         {
             Debug.Log($"[App::RunLua]");
-            LuaCache.Clear();
-            yield return GameRoot.Instance.LoadData("base.bytes", "base", LoadMetadataForAotAssembly);
 #if !UNITY_EDITOR
+            yield return GameRoot.Instance.LoadData("base.bytes", "base", LoadMetadataForAotAssembly);
 #endif
-
             LuaCache.Clear();
             Debug.Log($"[App::RunLua] LuaEnvUtil.Reset");
             if (LuaEnvUtil.Global == null)

@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Diagnostics;
-using System.IO;
-using UnityEngine;
-using Debug = UnityEngine.Debug;
+﻿using Debug = UnityEngine.Debug;
 using DictLuaType = System.Collections.Generic.Dictionary<string, byte[]>;
 
 namespace HotFix.Utils
