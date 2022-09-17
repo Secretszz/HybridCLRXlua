@@ -13,6 +13,7 @@ namespace GameMain.Editor.BuildPipeline.BuildPipelineCore
     {
         public virtual void OnPreprocessBuild(BuildReport report)
         {
+            
         }
 
         public virtual void OnProcessScene(Scene scene, BuildReport report)
@@ -28,13 +29,11 @@ namespace GameMain.Editor.BuildPipeline.BuildPipelineCore
         {
         }
 
-        //如果必须要用到这个功能，只能自己手动设置link.exe
-        /*
         public virtual string GenerateAdditionalLinkXmlFile(BuildReport report, UnityLinkerBuildPipelineData data)
         {
             return string.Empty;
         }
-*/
+        
         public virtual void OnBeforeRun(BuildReport report, UnityLinkerBuildPipelineData data)
         {
         }

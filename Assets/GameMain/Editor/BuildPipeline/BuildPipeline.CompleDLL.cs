@@ -1,9 +1,7 @@
 using System.IO;
-using GameMain.Editor.BuildPipeline.BuildPipelineCore;
 using HybridCLR.Editor;
 using UnityEditor;
 using UnityEditor.Build.Player;
-using UnityEditor.Build.Reporting;
 using UnityEngine;
 
 namespace GameMain.Editor.BuildPipeline
@@ -22,35 +20,32 @@ namespace GameMain.Editor.BuildPipeline
             }, buildDir);
             foreach (var ass in scr.assemblies)
             {
-                Debug.LogFormat("compile assemblies:{1}/{0}", ass, buildDir);
+                Debug.Log($"[BuildPipeline::CompileDll] Compile assemblies:{buildDir}/{ass}");
             }
         }
 
         private static void CompileDll(BuildTarget target)
         {
-            CompileDll(SettingsUtil.GetHotFixDllsOutputDirByTarget(target), target);
+            var hotDllSrcDir = SettingsUtil.GetHotFixDllsOutputDirByTarget(target);
+            CompileDll(hotDllSrcDir, target);
         }
 
-        [MenuItem("HybridCLR/CompileDll/ActiveBuildTarget")]
-        public static void CompileDllActiveBuildTarget()
+        private static void CompileDllActiveBuildTarget()
         {
             CompileDll(EditorUserBuildSettings.activeBuildTarget);
         }
-        
-        [MenuItem("HybridCLR/CompileDll/Win64")]
-        public static void CompileDllWin64()
+
+        private static void CompileDllWin64()
         {
             CompileDll(BuildTarget.StandaloneWindows64);
         }
 
-        [MenuItem("HybridCLR/CompileDll/Android")]
-        public static void CompileDllAndroid()
+        private static void CompileDllAndroid()
         {
             CompileDll(BuildTarget.Android);
         }
 
-        [MenuItem("HybridCLR/CompileDll/IOS")]
-        public static void CompileDllIos()
+        private static void CompileDllIos()
         {
             CompileDll(BuildTarget.iOS);
         }

@@ -52,7 +52,7 @@ namespace GameMain.Editor.BuildPipeline.BuildPipelineCore
                 {
                     return;
                 }
-                
+
                 if (!willCancel)
                 {
                     return;
@@ -126,7 +126,10 @@ namespace GameMain.Editor.BuildPipeline.BuildPipelineCore
 
         public string GenerateAdditionalLinkXmlFile(BuildReport report, UnityLinkerBuildPipelineData data)
         {
-            //此处只能手动配置link.xml文件
+            CheckPipelineCallback(report);
+
+            ForeachCall(node => { node.GenerateAdditionalLinkXmlFile(report, data); });
+
             return string.Empty;
         }
 

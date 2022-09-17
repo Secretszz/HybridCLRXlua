@@ -12,101 +12,78 @@ namespace HotFix
 {
     public class App
     {
-        private static unsafe void LoadMetadataForAotAssembly(AssetBundle dllAb)
+        private static unsafe void LoadMetadataForAotAssembly(Dictionary<string, byte[]> dllBytes)
         {
-            Debug.Log($"[App] start LoadMetadataForAotAssembly");
-            var aotDllList = new List<string>
-            {
-                "mscorlib.dll",
-                "System.dll",
-                "System.Core.dll",
-            };
+            dllBytes ??= new Dictionary<string, byte[]>();
 
-            foreach (var aotDllName in aotDllList)
+            Debug.Log($"[App::LoadMetadataForAotAssembly] Count:{dllBytes.Count}");
+            foreach (var dll in dllBytes)
             {
-                Debug.Log($"[App] LoadMetadataForAotAssembly load {aotDllName}");
-                var dllBytes = dllAb.LoadAsset<TextAsset>(aotDllName).bytes;
-                fixed (byte* ptr = dllBytes)
+                Debug.Log($"[App::LoadMetadataForAotAssembly] load {dll.Key}");
+
+                fixed (byte* ptr = dll.Value)
                 {
-                    // 加载assembly对应的dll，会自动为它hook。一旦aot泛型函数的native函数不存在，用解释器版本代码
-                    var err = (LoadImageErrorCode) RuntimeApi.LoadMetadataForAOTAssembly((IntPtr) ptr, dllBytes.Length);
-                    if (err != LoadImageErrorCode.OK)
+                    var iPtr = (IntPtr) ptr;
+                    var len = dll.Value.Length;
+                    try
                     {
-                        Debug.Log($"LoadMetadataForAotAssembly:{aotDllName}. ret:{err}");
+                        var err = (LoadImageErrorCode) RuntimeApi.LoadMetadataForAOTAssembly(iPtr, len);
+                        if (err != LoadImageErrorCode.OK)
+                        {
+                            Debug.Log($"[App::LoadMetadataForAotAssembly] load {dll.Key} ret:{err}");
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        Debug.Log($"[App::LoadMetadataForAotAssembly] load {dll.Key} exception");
+                        Debug.LogException(ex);
                     }
                 }
-
-                Debug.Log($"[App] LoadMetadataForAotAssembly load {aotDllName} finished!");
             }
+
+            Debug.Log($"[App::LoadMetadataForAotAssembly] finished!");
         }
 
         private static IEnumerator RunLua()
         {
+            Debug.Log($"[App::RunLua]");
             LuaCache.Clear();
+            yield return GameRoot.Instance.LoadData("base.bytes", "base", LoadMetadataForAotAssembly);
+#if !UNITY_EDITOR
+#endif
 
-            AssetBundle luaAb = null;
-            yield return GameRoot.Instance.LoadAssetBundle("lua", ab => { luaAb = ab; });
-
-            if (luaAb == null)
-            {
-                Debug.Log("[App] RunLua luaAb is null");
-                yield break;
-            }
-
-            var loadAllAssetsAsync = luaAb.LoadAllAssetsAsync();
-            yield return loadAllAssetsAsync;
-
-            Action unloadAb = () =>
-            {
-                luaAb.Unload(true);
-                luaAb = null;
-            };
-
-            var objs = loadAllAssetsAsync.allAssets;
-            if (objs == null || objs.Length == 0)
-            {
-                unloadAb.Invoke();
-                Debug.Log($"[App] RunLua Assets is empty");
-                yield break;
-            }
-
-            foreach (var obj in objs)
-            {
-                var tmp = obj as TextAsset;
-                if (tmp != null)
-                {
-                    LuaCache.Set(obj.name, tmp.text);
-                }
-            }
-
-            unloadAb.Invoke();
-
+            LuaCache.Clear();
+            Debug.Log($"[App::RunLua] LuaEnvUtil.Reset");
             if (LuaEnvUtil.Global == null)
             {
                 LuaEnvUtil.Reset("", null);
             }
 
-            var code = LuaCache.Get("Launcher.lua");
-            if (string.IsNullOrEmpty(code))
+            yield return GameRoot.Instance.LoadData("lua.bytes", "lua", scripts =>
             {
-                Debug.Log($"[App] RunLua code is empty");
+                scripts ??= new Dictionary<string, byte[]>();
+                foreach (var kv in scripts)
+                {
+                    LuaCache.Set(kv.Key, kv.Value);
+                }
+            });
+
+            var code = LuaCache.Get("Launcher.lua.txt");
+            if (code == null)
+            {
+                Debug.Log($"[App::RunLua] code is empty");
                 yield break;
             }
 
             LuaEnvUtil.DoString(code);
         }
 
-        public static void Main(AssetBundle assetBundle)
+        public static void Main()
         {
-#if !UNITY_EDITOR
-        LoadMetadataForAotAssembly(assetBundle);
-#endif
-            assetBundle.Unload(true);
-
             var go = new GameObject("HotFixMain");
             Object.DontDestroyOnLoad(go);
 
-            Debug.Log("[App] Run Main OK");
+            Debug.Log("[App::Main] Run Main OK");
 
             GameRoot.Instance.StartCoroutine(RunLua());
         }

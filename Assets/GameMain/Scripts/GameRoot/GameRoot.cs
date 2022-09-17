@@ -13,7 +13,6 @@ namespace GameMain.Scripts
             
             Instance = this;
             
-            yield return LoadDllAssetBundle();
             yield return LoadGameDll();
             yield return RunDll();
         }

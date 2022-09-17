@@ -4,30 +4,31 @@ using System.Diagnostics;
 using System.IO;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
+using DictLuaType = System.Collections.Generic.Dictionary<string, byte[]>;
 
 namespace HotFix.Utils
 {
     [XLua.BlackList]
     public static class LuaCache
     {
-        private static readonly Dictionary<string, string> DictCustomCache = new Dictionary<string, string>(1024);
+        private static readonly DictLuaType DictCustomCache = new DictLuaType(1024);
 
         public static bool ContainsKey(string strLuaName)
         {
             return DictCustomCache.ContainsKey(strLuaName);
         }
 
-        public static string Get(string strLuaName)
+        public static byte[] Get(string strLuaName)
         {
-            if (DictCustomCache.TryGetValue(strLuaName, out var code) && !string.IsNullOrEmpty(code))
+            if (DictCustomCache.TryGetValue(strLuaName, out var code) && code != null && code.Length > 0)
             {
                 return code;
             }
 
-            return "";
+            return null;
         }
 
-        public static void Set(string strLuaName, string code)
+        public static void Set(string strLuaName, byte[] code)
         {
             if (DictCustomCache.ContainsKey(strLuaName))
             {

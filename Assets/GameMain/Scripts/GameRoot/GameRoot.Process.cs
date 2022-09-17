@@ -9,62 +9,51 @@ namespace GameMain.Scripts
 {
     public partial class GameRoot
     {
-        private AssetBundle _mAbDll = null;
         private System.Reflection.Assembly _gameDll = null;
-
-        private IEnumerator LoadDllAssetBundle()
-        {
-            Debug.Log("[GameRoot] Start LoadDllAssetBundle");
-
-            yield return LoadAssetBundle("dll", bundle => { _mAbDll = bundle; });
-
-            var abTips = _mAbDll == null ? "null" : "not null";
-            Debug.Log($"[GameRoot] LoadDllAssetBundle OK, AssetBundle is {abTips}");
-        }
 
         private IEnumerator LoadGameDll()
         {
-            Debug.Log("[GameRoot] Start LoadGameDll");
-            if (_mAbDll == null)
+            Debug.Log("[GameRoot::LoadGameDll] Start");
+            yield return LoadData("hotfix.bytes", "hotfix", dict =>
             {
-                Debug.Log($"[GameRoot] LoadGameDll AssetBundle is null");
-                yield break;
-            }
+                if (dict == null)
+                {
+                    Debug.Log("[GameRoot::LoadGameDll] dict is null!");
+                    return;
+                }
 
-            var loadAssetAsync = _mAbDll.LoadAssetAsync<TextAsset>("Assembly-CSharp.dll");
-            yield return loadAssetAsync;
+                if (!dict.TryGetValue("Assembly-CSharp.dll", out var hotfixData))
+                {
+                    Debug.Log("[GameRoot::LoadGameDll] can't find Assembly-CSharp.dll!");
+                    return;
+                }
 
-            var ta = loadAssetAsync.asset as TextAsset;
-            if (ta == null)
-            {
-                Debug.Log($"[GameRoot] LoadGameDll Asset is null");
-                yield break;
-            }
+                if (hotfixData == null || hotfixData.Length == 0)
+                {
+                    Debug.Log("[GameRoot::LoadGameDll] can't find Assembly-CSharp.dll is empty");
+                    return;
+                }
 
-            if (ta.bytes == null || ta.bytes.Length == 0)
-            {
-                Debug.Log($"[GameRoot] LoadGameDll Asset is empty");
-                yield break;
-            }
+                Debug.Log("[GameRoot::LoadGameDll] load Assembly-CSharp.dll ok!!!");
 
-            _gameDll = System.Reflection.Assembly.Load(ta.bytes);
-            if (_gameDll == null)
-            {
-                Debug.Log($"[GameRoot] LoadGameDll Dll is null");
-                yield break;
-            }
+                _gameDll = System.Reflection.Assembly.Load(hotfixData);
+                if (_gameDll == null)
+                {
+                    Debug.Log("[GameRoot::LoadGameDll] load Assembly-CSharp.dll failed");
+                    return;
+                }
 
-            Debug.Log($"[GameRoot] LoadGameDll Dll success");
-            yield return null;
+                Debug.Log("[GameRoot::LoadGameDll] load Assembly-CSharp.dll success");
+            });
         }
 
         private IEnumerator RunDll()
         {
-            Debug.Log("[GameRoot] Start RunDll");
+            Debug.Log("[GameRoot::RunDll] Begin");
 
             if (_gameDll == null)
             {
-                Debug.Log($"[GameRoot] RunDll Dll is null");
+                Debug.Log($"[GameRoot::RunDll] Dll is null");
                 yield break;
             }
 
@@ -73,7 +62,7 @@ namespace GameMain.Scripts
             var appType = _gameDll.GetType("HotFix.App");
             if (appType == null)
             {
-                Debug.Log($"[GameRoot] RunDll appType is null");
+                Debug.Log($"[GameRoot::RunDll] appType is null");
                 yield break;
             }
 
@@ -82,11 +71,11 @@ namespace GameMain.Scripts
             var mainMethod = appType.GetMethod("Main");
             if (mainMethod == null)
             {
-                Debug.Log($"[GameRoot] RunDll Main is null");
+                Debug.Log($"[GameRoot::RunDll] Main is null");
                 yield break;
             }
 
-            mainMethod.Invoke(null, new object[] {_mAbDll});
+            mainMethod.Invoke(null, null);
         }
     }
 }

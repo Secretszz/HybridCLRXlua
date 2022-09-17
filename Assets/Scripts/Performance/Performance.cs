@@ -85,7 +85,6 @@ namespace HotFix.Performance
         {
             if (!STestAction.TryGetValue(name, out var act) || act == null)
             {
-                Debug.Log($"can't find test action :{name}");
                 return -1;
             }
 
@@ -107,7 +106,7 @@ namespace HotFix.Performance
                 sb.Append($"{kv.Key}:{CallFunc(kv.Key, obj, PerformanceSetting.Count):F2}ms\t");
             }
 
-            Debug.Log($"{tag} cnt:{PerformanceSetting.Count} {sb}");
+            Debug.Log($"[Performance::Call]{tag} cnt:{PerformanceSetting.Count} {sb}");
         }
     }
 }

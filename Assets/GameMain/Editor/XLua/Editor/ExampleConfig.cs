@@ -173,18 +173,17 @@ public static class ExampleConfig
                        && !type.IsInterface /*|| (namespaces.Contains(type.Namespace))*/) /*&& !type.IsEnum*/
                 select type;
 
-            var customAssemblys = new string[]
+            var assemblies = new[]
             {
-                "HybridCLR.Runtime",
                 "GameMain",
                 "Assembly-CSharp",
             };
-            var customTypes = (from assembly in customAssemblys.Select(s => Assembly.Load(s))
+            var customTypes = from assembly in assemblies.Select(s => Assembly.Load(s))
                 from type in assembly.GetExportedTypes()
                 where type.Namespace == null || !type.Namespace.StartsWith("XLua")
                     && type.BaseType != typeof(MulticastDelegate)
                     && !type.IsInterface /*&& !type.IsEnum*/ && !isExcluded(type)
-                select type);
+                select type;
 
             return unityTypes.Concat(customTypes);
         }

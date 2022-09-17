@@ -68,22 +68,23 @@ namespace GameMain.Scripts.Performance
             }
         }
 
-        private static readonly Dictionary<string, Action<GameObject>> STestAction = new Dictionary<string, Action<GameObject>>
-        {
-            ["test0"] = Test0,
-            ["test1"] = Test1,
-            ["test2"] = Test2,
-            ["test3"] = Test3,
-            ["test4"] = Test4,
-            ["test5"] = Test5,
-            ["test6"] = Test6,
-        };
+        private static readonly Dictionary<string, Action<GameObject>> STestAction =
+            new Dictionary<string, Action<GameObject>>
+            {
+                ["test0"] = Test0,
+                ["test1"] = Test1,
+                ["test2"] = Test2,
+                ["test3"] = Test3,
+                ["test4"] = Test4,
+                ["test5"] = Test5,
+                ["test6"] = Test6,
+            };
 
         private static float CallFunc(string name, GameObject obj, uint cnt)
         {
             if (!STestAction.TryGetValue(name, out var act) || act == null)
             {
-                Debug.Log($"can't find test action :{name}");
+                Debug.Log($"[Performance::CallFunc]can't find test action :{name}");
                 return -1;
             }
 
@@ -105,7 +106,7 @@ namespace GameMain.Scripts.Performance
                 sb.Append($"{kv.Key}:{CallFunc(kv.Key, obj, PerformanceSetting.Count):F2}ms\t");
             }
 
-            Debug.Log($"{tag} cnt:{PerformanceSetting.Count} {sb}");
+            Debug.Log($"[Performance::Call]{tag} cnt:{PerformanceSetting.Count} {sb}");
         }
     }
 }
