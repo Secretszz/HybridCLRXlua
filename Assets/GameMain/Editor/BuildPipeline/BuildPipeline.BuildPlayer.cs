@@ -18,6 +18,29 @@ namespace GameMain.Editor.BuildPipeline
             return false;
         }
 
+        private static void Prepare()
+        {
+            GenerateDllActiveBuildTarget();
+            BuildSceneAssetBundleActiveBuildTarget();
+        }
+
+        [MenuItem("HybridCLR/Build/ActiveBuildTarget")]
+        private static void Build_ActiveBuild()
+        {
+            switch (EditorUserBuildSettings.activeBuildTarget)
+            {
+                case BuildTarget.Android:
+                    Build_Android64();
+                    break;
+                case BuildTarget.StandaloneWindows64:
+                    Build_Win64();
+                    break;
+                default:
+                    Debug.LogError($"[BuildPipeline::CheckPlatform] 请先切到合适平台再打包");
+                    break;
+            }
+        }
+
         [MenuItem("HybridCLR/Build/Win64")]
         private static void Build_Win64()
         {
@@ -28,8 +51,8 @@ namespace GameMain.Editor.BuildPipeline
                 return;
             }
 
-            BuildSceneAssetBundleActiveBuildTarget();
-
+            Prepare();
+            
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Win64";
             var location = $"{outputPath}/HybridCLRXLua.exe";
 
@@ -64,6 +87,8 @@ namespace GameMain.Editor.BuildPipeline
                 Debug.Log($"[BuildPipeline::Build_Android64] End");
                 return;
             }
+            
+            Prepare();
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Android/";
             var location = outputPath + "/HybridCLRXLua.apk";

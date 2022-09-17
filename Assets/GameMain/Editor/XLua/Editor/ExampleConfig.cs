@@ -184,7 +184,6 @@ public static class ExampleConfig
                     && type.BaseType != typeof(MulticastDelegate)
                     && !type.IsInterface /*&& !type.IsEnum*/ && !isExcluded(type)
                 select type;
-
             return unityTypes.Concat(customTypes);
         }
     }
