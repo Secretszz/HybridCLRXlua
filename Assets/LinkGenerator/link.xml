@@ -4,6 +4,7 @@
     <type fullname="GameMain.Scripts.GameRoot" preserve="all" />
     <type fullname="GameMain.Scripts.Performance.Performance" preserve="all" />
     <type fullname="GameMain.Scripts.Performance.PerformanceSetting" preserve="all" />
+    <type fullname="GameMain.Utils.PathUtility" preserve="all" />
     <type fullname="GameMain.Utils.SevenZip.Buffer.InBuffer" preserve="all" />
     <type fullname="GameMain.Utils.SevenZip.Buffer.OutBuffer" preserve="all" />
     <type fullname="GameMain.Utils.SevenZip.CoderPropID" preserve="all" />
@@ -322,12 +323,6 @@
     <type fullname="UnityEngine.ClothSkinningCoefficient" preserve="all" />
     <type fullname="UnityEngine.ClothSphereColliderPair" preserve="all" />
   </assembly>
-  <assembly fullname="UnityEngine.CloudFoundationModule">
-    <type fullname="UnityEngine.Cloud.CloudAPISubsystem" preserve="all" />
-    <type fullname="UnityEngine.Cloud.CloudAPISubsystemDescriptor" preserve="all" />
-    <type fullname="UnityEngine.Cloud.CloudStorageSubsystem" preserve="all" />
-    <type fullname="UnityEngine.Cloud.CloudStorageSubsystemDescriptor" preserve="all" />
-  </assembly>
   <assembly fullname="UnityEngine.CoreModule">
     <type fullname="JetBrains.Annotations.AssertionConditionType" preserve="all" />
     <type fullname="JetBrains.Annotations.CollectionAccessType" preserve="all" />
@@ -585,7 +580,6 @@
     <type fullname="UnityEngine.PlayerLoop.EarlyUpdate/SpriteAtlasManagerUpdate" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.EarlyUpdate/UnityWebRequestUpdate" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.EarlyUpdate/UpdateAsyncReadbackManager" preserve="all" />
-    <type fullname="UnityEngine.PlayerLoop.EarlyUpdate/UpdateAutoStreamer" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.EarlyUpdate/UpdateCanvasRectTransform" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.EarlyUpdate/UpdateInputManager" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.EarlyUpdate/UpdateKinect" preserve="all" />
@@ -639,8 +633,6 @@
     <type fullname="UnityEngine.PlayerLoop.PostLateUpdate/SortingGroupsUpdate" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.PostLateUpdate/ThreadedLoadingDebug" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.PostLateUpdate/TriggerEndOfFrameCallbacks" preserve="all" />
-    <type fullname="UnityEngine.PlayerLoop.PostLateUpdate/UIWidgetsVSync" preserve="all" />
-    <type fullname="UnityEngine.PlayerLoop.PostLateUpdate/UIWidgetsWait" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.PostLateUpdate/UpdateAllRenderers" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.PostLateUpdate/UpdateAllSkinnedMeshes" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.PostLateUpdate/UpdateAudio" preserve="all" />
@@ -681,7 +673,6 @@
     <type fullname="UnityEngine.PlayerLoop.Update/ScriptRunBehaviourUpdate" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.Update/ScriptRunDelayedDynamicFrameRate" preserve="all" />
     <type fullname="UnityEngine.PlayerLoop.Update/ScriptRunDelayedTasks" preserve="all" />
-    <type fullname="UnityEngine.PlayerLoop.Update/UIWidgetsUpdate" preserve="all" />
     <type fullname="UnityEngine.PlayerPrefs" preserve="all" />
     <type fullname="UnityEngine.PlayerPrefsException" preserve="all" />
     <type fullname="UnityEngine.Pose" preserve="all" />
@@ -735,7 +726,6 @@
     <type fullname="UnityEngine.Rendering.BuiltinShaderType" preserve="all" />
     <type fullname="UnityEngine.Rendering.CameraEvent" preserve="all" />
     <type fullname="UnityEngine.Rendering.CameraHDRMode" preserve="all" />
-    <type fullname="UnityEngine.Rendering.CameraLateLatchMatrixType" preserve="all" />
     <type fullname="UnityEngine.Rendering.CameraProperties" preserve="all" />
     <type fullname="UnityEngine.Rendering.ColorWriteMask" preserve="all" />
     <type fullname="UnityEngine.Rendering.CommandBuffer" preserve="all" />
@@ -802,11 +792,9 @@
     <type fullname="UnityEngine.Rendering.ScopedSubPass" preserve="all" />
     <type fullname="UnityEngine.Rendering.ScriptableCullingParameters" preserve="all" />
     <type fullname="UnityEngine.Rendering.ScriptableRenderContext" preserve="all" />
-    <type fullname="UnityEngine.Rendering.ShaderConstantType" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderKeyword" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderKeywordSet" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderKeywordType" preserve="all" />
-    <type fullname="UnityEngine.Rendering.ShaderParamType" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderPropertyFlags" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderPropertyType" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderTagId" preserve="all" />

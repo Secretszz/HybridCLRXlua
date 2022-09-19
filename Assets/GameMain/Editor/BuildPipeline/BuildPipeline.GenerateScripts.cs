@@ -72,6 +72,7 @@ namespace GameMain.Editor.BuildPipeline
 
             var outBuffer = output.ToArray();
             outBuffer = XXTEA.Encrypt(outBuffer, password);
+            PathUtility.EnsureExistFileDirectory(dstFile);
             File.WriteAllBytes(dstFile, outBuffer);
         }
 

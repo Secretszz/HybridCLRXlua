@@ -25,7 +25,7 @@ namespace GameMain.Editor.BuildPipeline
             GenerateScripts(target, false);
 
             var srcPath = string.IsNullOrEmpty(rootPath)
-                ? $"{SettingsUtil.ProjectDir}/Temp/gradleOut/unityLibrary/src/main/assets"
+                ? $"{SettingsUtil.ProjectDir}/Temp/StagingArea/Data/StreamingAssets"
                 : rootPath + "/src/main/assets/";
 
             var streamingPath = Path.GetFullPath(srcPath).Replace('\\', '/');
