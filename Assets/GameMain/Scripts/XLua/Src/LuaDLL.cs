@@ -39,7 +39,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern IntPtr cxx_lua_tothread(IntPtr L, int index);
 
 		public static IntPtr lua_tothread(IntPtr L, int index)
@@ -54,10 +54,10 @@ namespace XLuaBase
 		public static extern int xlua_get_lib_version();
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
-		public static extern int cxx_lua_gc(IntPtr L, LuaGCOptions what, int data);
+#if UNITY_IPHONE && !UNITY_EDITOR
+		public static extern int cxx_lua_gc(IntPtr L, int what, int data);
 
-		public static int lua_gc(IntPtr L, LuaGCOptions what, int data)
+		public static int lua_gc(IntPtr L, int what, int data)
 		{
 			return cxx_lua_gc(L, what, data);
 		}
@@ -66,7 +66,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern IntPtr cxx_lua_getupvalue(IntPtr L, int funcindex, int n);
 
 		public static IntPtr lua_getupvalue(IntPtr L, int funcindex, int n)
@@ -78,7 +78,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern IntPtr cxx_lua_setupvalue(IntPtr L, int funcindex, int n);
 
 		public static IntPtr lua_setupvalue(IntPtr L, int funcindex, int n)
@@ -90,7 +90,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_pushthread(IntPtr L);
 
 		public static int lua_pushthread(IntPtr L)
@@ -102,7 +102,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_setfenv(IntPtr L, int stackPos);
 
 		public static int lua_setfenv(IntPtr L, int stackPos)
@@ -114,7 +114,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern IntPtr cxx_luaL_newstate();
 
 		public static IntPtr luaL_newstate()
@@ -126,7 +126,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_close(IntPtr L);
 
 		public static void lua_close(IntPtr L)
@@ -141,7 +141,7 @@ namespace XLuaBase
 		public static extern void luaopen_xlua(IntPtr L);
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)] //[-0, +0, m]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_luaL_openlibs(IntPtr L);
 
 		public static void luaL_openlibs(IntPtr L)
@@ -156,7 +156,7 @@ namespace XLuaBase
 		public static extern uint xlua_objlen(IntPtr L, int stackPos);
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_createtable(IntPtr L, int narr, int nrec);
 
 		public static void lua_createtable(IntPtr L, int narr, int nrec)
@@ -168,7 +168,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_settop(IntPtr L, int stackPos);
 
 		public static int lua_settop(IntPtr L, int stackPos)
@@ -180,7 +180,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_insert(IntPtr L, int stackPos);
 
 		public static int lua_insert(IntPtr L, int stackPos)
@@ -192,7 +192,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_remove(IntPtr L, int stackPos);
 
 		public static int lua_remove(IntPtr L, int stackPos)
@@ -204,7 +204,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_rawget(IntPtr L, int stackPos);
 
 		public static int lua_rawget(IntPtr L, int stackPos)
@@ -216,7 +216,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_rawset(IntPtr L, int stackPos);
 
 		public static int lua_rawset(IntPtr L, int stackPos)
@@ -228,7 +228,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_setmetatable(IntPtr L, int stackPos);
 
 		public static int lua_setmetatable(IntPtr L, int stackPos)
@@ -240,7 +240,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_rawequal(IntPtr L, int index1, int index2);
 
 		public static int lua_rawequal(IntPtr L, int index1, int index2)
@@ -252,7 +252,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_pushvalue(IntPtr L, int stackPos);
 
 		public static void lua_pushvalue(IntPtr L, int stackPos)
@@ -264,7 +264,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_pushcclosure(IntPtr L, IntPtr fn, int n); //[-n, +1, m]
 
 		public static void lua_pushcclosure(IntPtr L, IntPtr fn, int n)
@@ -276,7 +276,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_replace(IntPtr L, int stackPos); //[-n, +1, m]
 
 		public static void lua_replace(IntPtr L, int stackPos)
@@ -288,7 +288,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_gettop(IntPtr L);
 
 		public static int lua_gettop(IntPtr L)
@@ -300,10 +300,10 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
-		public static extern LuaTypes cxx_lua_type(IntPtr L, int stackPos);
+#if UNITY_IPHONE && !UNITY_EDITOR
+		public static extern int cxx_lua_type(IntPtr L, int stackPos);
 
-		public static LuaTypes lua_type(IntPtr L, int stackPos)
+		public static int lua_type(IntPtr L, int stackPos)
 		{
 			return cxx_lua_type(L, stackPos);
 		}
@@ -312,7 +312,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern bool cxx_lua_isnumber(IntPtr L, int stackPos);
 
 		public static bool lua_isnumber(IntPtr L, int stackPos)
@@ -324,7 +324,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_luaL_ref(IntPtr L, int stackPos);
 
 		public static int luaL_ref(IntPtr L, int stackPos)
@@ -336,7 +336,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_luaL_unref(IntPtr L, int stackPos, int r);
 
 		public static int luaL_unref(IntPtr L, int stackPos, int r)
@@ -348,7 +348,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern bool cxx_lua_isstring(IntPtr L, int stackPos);
 
 		public static bool lua_isstring(IntPtr L, int stackPos)
@@ -360,7 +360,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern bool cxx_lua_isinteger(IntPtr L, int stackPos);
 
 		public static bool lua_isinteger(IntPtr L, int stackPos)
@@ -372,7 +372,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_pushnil(IntPtr L);
 
 		public static void lua_pushnil(IntPtr L)
@@ -384,7 +384,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern IntPtr cxx_lua_atpanic(IntPtr L, lua_CSFunction panicf);
 
 		public static IntPtr lua_atpanic(IntPtr L, lua_CSFunction panicf)
@@ -396,7 +396,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_pushnumber(IntPtr L, double stackPos);
 
 		public static void lua_pushnumber(IntPtr L, double stackPos)
@@ -408,7 +408,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_pushboolean(IntPtr L, bool stackPos);
 
 		public static void lua_pushboolean(IntPtr L, bool stackPos)
@@ -420,7 +420,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_luaL_newmetatable(IntPtr L, string meta);
 
 		public static int luaL_newmetatable(IntPtr L, string meta)
@@ -432,7 +432,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_pcall(IntPtr L, int nArgs, int nResults, int errfunc);
 
 		public static int lua_pcall(IntPtr L, int nArgs, int nResults, int errfunc)
@@ -444,7 +444,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern double cxx_lua_tonumber(IntPtr L, int index);
 
 		public static double lua_tonumber(IntPtr L, int index)
@@ -456,7 +456,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern bool cxx_lua_toboolean(IntPtr L, int index);
 
 		public static bool lua_toboolean(IntPtr L, int index)
@@ -468,7 +468,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern IntPtr cxx_lua_topointer(IntPtr L, int index);
 
 		public static IntPtr lua_topointer(IntPtr L, int index)
@@ -480,7 +480,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern IntPtr cxx_lua_tolstring(IntPtr L, int index, out IntPtr strLen);
 
 		public static IntPtr lua_tolstring(IntPtr L, int index, out IntPtr strLen)
@@ -492,7 +492,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern bool cxx_lua_checkstack(IntPtr L, int index);
 
 		public static bool lua_checkstack(IntPtr L, int index)
@@ -504,7 +504,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_lua_next(IntPtr L, int index);
 
 		public static int lua_next(IntPtr L, int index)
@@ -516,7 +516,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_pushlightuserdata(IntPtr L, IntPtr index);
 
 		public static void lua_pushlightuserdata(IntPtr L, IntPtr index)
@@ -528,7 +528,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_luaopen_i64lib(IntPtr L);
 
 		public static int luaopen_i64lib(IntPtr L)
@@ -540,7 +540,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern int cxx_luaopen_socket_core(IntPtr L);
 
 		public static int luaopen_socket_core(IntPtr L)
@@ -552,7 +552,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_pushint64(IntPtr L, long n);
 
 		public static void lua_pushint64(IntPtr L, long n)
@@ -564,7 +564,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_pushuint64(IntPtr L, ulong n);
 
 		public static void lua_pushuint64(IntPtr L, ulong n)
@@ -576,7 +576,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern bool cxx_lua_isint64(IntPtr L, int index);
 
 		public static bool lua_isint64(IntPtr L, int index)
@@ -588,7 +588,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern bool cxx_lua_isuint64(IntPtr L, int index);
 
 		public static bool lua_isuint64(IntPtr L, int index)
@@ -600,7 +600,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern long cxx_lua_toint64(IntPtr L, int index);
 
 		public static long lua_toint64(IntPtr L, int index)
@@ -612,7 +612,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern ulong cxx_lua_touint64(IntPtr L, int index);
 
 		public static ulong lua_touint64(IntPtr L, int index)
@@ -624,7 +624,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern IntPtr cxx_lua_touserdata(IntPtr L, int index);
 
 		public static IntPtr lua_touserdata(IntPtr L, int index)
@@ -636,7 +636,7 @@ namespace XLuaBase
 #endif
 
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_luaL_where(IntPtr L, int level); //[-0, +1, m]
 
 		public static void luaL_where(IntPtr L, int level)
@@ -740,7 +740,7 @@ namespace XLuaBase
 
 #if NATIVE_LUA_PUSHSTRING
         [DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-#if UNITY_IPHONE
+#if UNITY_IPHONE && !UNITY_EDITOR
 		public static extern void cxx_lua_pushstring(IntPtr L, string str);
         public static long lua_pushstring(IntPtr L, string str){cxx_lua_pushstring(L, str);}
 #else
