@@ -1,6 +1,7 @@
 local function run()
     print("<color=#FF0000>启动LUA执行流程</color>")
-    print(string.format("<color=#0FFFF0>平台:%s</color>", CS.UnityEngine.Application.platform))
+    print(string.format("<color=#F0F0F0>平台:%s</color>", CS.UnityEngine.Application.platform))
+    print(string.format("<color=#0F0F0F>版本:%s</color>", CS.UnityEngine.Application.unityVersion))
     local go = CS.UnityEngine.GameObject.Find("GameRoot")
 	if go then
 		go.gameObject:AddComponent(typeof(CS.HotFix.Utils.Fps))

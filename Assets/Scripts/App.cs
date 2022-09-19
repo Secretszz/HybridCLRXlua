@@ -14,6 +14,7 @@ namespace HotFix
     {
         private static unsafe void LoadMetadataForAotAssembly(Dictionary<string, byte[]> dllBytes)
         {
+#if !UNITY_EDITOR
             dllBytes ??= new Dictionary<string, byte[]>();
 
             Debug.Log($"[App::LoadMetadataForAotAssembly] Count:{dllBytes.Count}");
@@ -42,9 +43,10 @@ namespace HotFix
             }
 
             Debug.Log($"[App::LoadMetadataForAotAssembly] finished!");
+#endif
         }
 
-        private static IEnumerator RunLua()
+        private static IEnumerator RunLua(Action callbcak)
         {
             Debug.Log($"[App::RunLua]");
 #if !UNITY_EDITOR
@@ -74,16 +76,20 @@ namespace HotFix
             }
 
             LuaEnvUtil.DoString(code);
+
+            callbcak?.Invoke();
         }
 
         public static void Main()
         {
+            Debug.Log("[App::Main] Begin");
+
             var go = new GameObject("HotFixMain");
             Object.DontDestroyOnLoad(go);
 
-            Debug.Log("[App::Main] Run Main OK");
 
-            GameRoot.Instance.StartCoroutine(RunLua());
+
+            GameRoot.Instance.StartCoroutine(RunLua(() => { Debug.Log("[App::Main] End"); }));
         }
     }
 }
