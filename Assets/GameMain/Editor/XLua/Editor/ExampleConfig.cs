@@ -162,13 +162,18 @@ public static class ExampleConfig
     {
         get
         {
-            var basePath = "";
-#if UNITY_ANDROID
-            basePath = Path.Combine(EditorApplication.applicationContentsPath, $"PlaybackEngines/AndroidPlayer/Variations/il2cpp/Managed/");
-#elif UNITY_STANDALONE_OSX
-            basePath = Path.Combine(EditorApplication.applicationContentsPath, $"PlaybackEngines/MacStandaloneSupport/Variations/il2cpp/Managed/");
-#endif
-            
+            var basePath = Path.Combine(EditorApplication.applicationContentsPath, $"PlaybackEngines/AndroidPlayer/Variations/il2cpp/Managed/");;
+            if (!Directory.Exists(basePath))
+            {
+                basePath = Path.Combine(EditorApplication.applicationContentsPath, $"PlaybackEngines/MacStandaloneSupport/Variations/il2cpp/Managed/");
+            }
+
+            if (!Directory.Exists(basePath))
+            {
+                Debug.LogError($"[Xlua::ExampleConfig::LuaCallCSharp] can't find il2cpp's dlls");
+                return null;
+            }
+
             var files = new List<string>(Directory.GetFiles(basePath, "*.dll"));
 
             var unityTypes =
