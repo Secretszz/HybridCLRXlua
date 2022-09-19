@@ -162,8 +162,13 @@ public static class ExampleConfig
     {
         get
         {
-            var basePath = Path.Combine(EditorApplication.applicationContentsPath,
-                $"PlaybackEngines/AndroidPlayer/Variations/il2cpp/Managed/");
+            var basePath = "";
+#if UNITY_ANDROID
+            basePath = Path.Combine(EditorApplication.applicationContentsPath, $"PlaybackEngines/AndroidPlayer/Variations/il2cpp/Managed/");
+#elif UNITY_STANDALONE_OSX
+            basePath = Path.Combine(EditorApplication.applicationContentsPath, $"PlaybackEngines/MacStandaloneSupport/Variations/il2cpp/Managed/");
+#endif
+            
             var files = new List<string>(Directory.GetFiles(basePath, "*.dll"));
 
             var unityTypes =

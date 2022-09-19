@@ -35,6 +35,9 @@ namespace GameMain.Editor.BuildPipeline
                 case BuildTarget.StandaloneWindows64:
                     Build_Win64();
                     break;
+                case BuildTarget.StandaloneOSX:
+                    Build_MacOSX();
+                    break;
                 default:
                     Debug.LogError($"[BuildPipeline::CheckPlatform] 请先切到合适平台再打包");
                     break;
@@ -73,6 +76,44 @@ namespace GameMain.Editor.BuildPipeline
             }
 
             Debug.Log($"[BuildPipeline::Build_Win64] End");
+#if UNITY_EDITOR
+            Application.OpenURL($"file:///{location}");
+#endif
+        }
+
+        [MenuItem("HybridCLR/Build/Mac Os")]
+        private static void Build_MacOSX()
+        {
+            Debug.Log($"[BuildPipeline::Build_MacOSX] Begin");
+            if (!CheckPlatform(BuildTarget.StandaloneOSX))
+            {
+                Debug.Log($"[BuildPipeline::Build_MacOSX] End");
+                return;
+            }
+
+            Prepare();
+            
+            var outputPath = $"{SettingsUtil.ProjectDir}/Release-MacOSX";
+            var location = $"{outputPath}/HybridCLRXLua.app";
+
+            Debug.Log($"[BuildPipeline::Build_MacOSX] BuildPlayer");
+            
+            var report = UnityEditor.BuildPipeline.BuildPlayer(new BuildPlayerOptions
+            {
+                scenes = new[] {"Assets/Scenes/GameMain.unity"},
+                locationPathName = location,
+                options = BuildOptions.None,
+                target = BuildTarget.StandaloneOSX,
+                targetGroup = BuildTargetGroup.Standalone,
+            });
+            
+            if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
+            {
+                Debug.Log($"[BuildPipeline::Build_MacOSX] BuildPlayer 打包失败:{report.summary.result}");
+                return;
+            }
+
+            Debug.Log($"[BuildPipeline::Build_MacOSX] End");
 #if UNITY_EDITOR
             Application.OpenURL($"file:///{location}");
 #endif

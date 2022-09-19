@@ -726,6 +726,7 @@
     <type fullname="UnityEngine.Rendering.BuiltinShaderType" preserve="all" />
     <type fullname="UnityEngine.Rendering.CameraEvent" preserve="all" />
     <type fullname="UnityEngine.Rendering.CameraHDRMode" preserve="all" />
+    <type fullname="UnityEngine.Rendering.CameraLateLatchMatrixType" preserve="all" />
     <type fullname="UnityEngine.Rendering.CameraProperties" preserve="all" />
     <type fullname="UnityEngine.Rendering.ColorWriteMask" preserve="all" />
     <type fullname="UnityEngine.Rendering.CommandBuffer" preserve="all" />
@@ -792,9 +793,11 @@
     <type fullname="UnityEngine.Rendering.ScopedSubPass" preserve="all" />
     <type fullname="UnityEngine.Rendering.ScriptableCullingParameters" preserve="all" />
     <type fullname="UnityEngine.Rendering.ScriptableRenderContext" preserve="all" />
+    <type fullname="UnityEngine.Rendering.ShaderConstantType" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderKeyword" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderKeywordSet" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderKeywordType" preserve="all" />
+    <type fullname="UnityEngine.Rendering.ShaderParamType" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderPropertyFlags" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderPropertyType" preserve="all" />
     <type fullname="UnityEngine.Rendering.ShaderTagId" preserve="all" />
@@ -1322,5 +1325,24 @@
     <type fullname="UnityEngine.Video.VideoSource" preserve="all" />
     <type fullname="UnityEngine.Video.VideoTimeReference" preserve="all" />
     <type fullname="UnityEngine.Video.VideoTimeSource" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.VirtualTexturingModule">
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Debugging" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Debugging/Handle" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.EditorHelpers" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.FilterMode" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.GPUCacheSetting" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Procedural" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Procedural/CPUTextureStack" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Procedural/CPUTextureStackRequestLayerParameters" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Procedural/CPUTextureStackRequestParameters" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Procedural/CreationParameters" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Procedural/GPUTextureStack" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Procedural/GPUTextureStackRequestLayerParameters" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Procedural/GPUTextureStackRequestParameters" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Procedural/RequestStatus" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Resolver" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.Streaming" preserve="all" />
+    <type fullname="UnityEngine.Rendering.VirtualTexturing.System" preserve="all" />
   </assembly>
 </linker>
