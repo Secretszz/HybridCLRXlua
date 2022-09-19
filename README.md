@@ -43,6 +43,10 @@ xLua在功能、性能、易用性都有不少突破，这几方面分别最具�
 - 按需生成ReversePInvokeMethodStub函数，根据MonoPInvokeCallback的函数数量生成相应数量的函数（为了尽可能减少出包次数，本工程使用个数*1.5来作为函数数量）
 - 为非标准版本准备了CopyBuildToolsPath方法，比如在Unity2020.3.3上编译而HybridCLR使用的是2020.3.33的工具包，如果不使用相应版本的编译工具，就会导致编译失败（可能是xlua使用了比较复杂的用法）。
 
+## 后续计划
+- ios版本支持
+- 性能测试补全
+  
 ## 问题及FAQ
 - 请熟读[HybridCLR常见问题](https://focus-creative-games.github.io/hybridclr/common_errors/)和[xLua常见问题](https://github.com/Tencent/xLua/blob/master/Assets/XLua/Doc/faq.md)。
 - 任何问题都可以在qq群（670455213）沟通。

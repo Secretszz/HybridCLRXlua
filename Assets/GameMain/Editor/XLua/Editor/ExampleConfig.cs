@@ -187,6 +187,7 @@ public static class ExampleConfig
             {
                 "GameMain",
                 "Assembly-CSharp",
+                "HybridCLR.Runtime"
             };
             var customTypes = from assembly in assemblies.Select(s => Assembly.Load(s))
                 from type in assembly.GetExportedTypes()

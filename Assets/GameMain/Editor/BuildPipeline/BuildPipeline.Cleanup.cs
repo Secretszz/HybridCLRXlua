@@ -16,6 +16,7 @@ namespace GameMain.Editor.BuildPipeline
         private static readonly List<string> LstLibCachePath = new List<string>
         {
             "il2cpp_android_arm64-v8a",
+            "il2cpp_android_armeabi-v7a",
             "Il2cppBuildCache",
             "il2cpp_cache"
         };

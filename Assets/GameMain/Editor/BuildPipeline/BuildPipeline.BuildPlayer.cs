@@ -30,7 +30,7 @@ namespace GameMain.Editor.BuildPipeline
             switch (EditorUserBuildSettings.activeBuildTarget)
             {
                 case BuildTarget.Android:
-                    Build_Android64();
+                    Build_Android();
                     break;
                 case BuildTarget.StandaloneWindows64:
                     Build_Win64();
@@ -120,12 +120,12 @@ namespace GameMain.Editor.BuildPipeline
         }
 
         [MenuItem("HybridCLR/Build/Android64")]
-        private static void Build_Android64()
+        private static void Build_Android()
         {
-            Debug.Log($"[BuildPipeline::Build_Android64] Begin");
+            Debug.Log($"[BuildPipeline::Build_Android] Begin");
             if (!CheckPlatform(BuildTarget.Android))
             {
-                Debug.Log($"[BuildPipeline::Build_Android64] End");
+                Debug.Log($"[BuildPipeline::Build_Android] End");
                 return;
             }
             
@@ -134,7 +134,7 @@ namespace GameMain.Editor.BuildPipeline
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Android/";
             var location = outputPath + "/HybridCLRXLua.apk";
 
-            Debug.Log($"[BuildPipeline::Build_Android64] BuildPlayer");
+            Debug.Log($"[BuildPipeline::Build_Android] BuildPlayer");
             
             UnityEditor.BuildPipeline.BuildPlayer(new BuildPlayerOptions
             {
@@ -145,7 +145,7 @@ namespace GameMain.Editor.BuildPipeline
                 targetGroup = BuildTargetGroup.Android,
             });
 
-            Debug.Log($"[BuildPipeline::Build_Android64] End");
+            Debug.Log($"[BuildPipeline::Build_Android] End");
 #if UNITY_EDITOR
             Application.OpenURL($"file:///{outputPath}");
 #endif
