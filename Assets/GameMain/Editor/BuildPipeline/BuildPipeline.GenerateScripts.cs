@@ -53,6 +53,11 @@ namespace GameMain.Editor.BuildPipeline
                 var filePath = $"{srcDir}/{file}";
                 if (!File.Exists(filePath))
                 {
+                    filePath += ".dll";
+                }
+                
+                if (!File.Exists(filePath))
+                {
                     Debug.Log($"[BuildPipeline::GenerateScripts]文件{filePath}不存在!");
                     continue;
                 }
@@ -84,34 +89,46 @@ namespace GameMain.Editor.BuildPipeline
                 CompileDll(hotDllSrcDir, target);
             }
 
-            Generate(hotDllSrcDir, "hotfix.bytes", "hotfix", SettingsUtil.HotUpdateAssemblies);
+            Generate(hotDllSrcDir, "hotfix.bytes", "hotfix", SettingsUtil.HotUpdateAssemblyFiles);
 
             var aotDllDir = SettingsUtil.GetAssembliesPostIl2CppStripDir(target);
-            Generate(aotDllDir, "base.bytes", "base", SettingsUtil.AOTMetaAssemblies);
+            var manifest = Resources.Load<HotUpdateAssemblyManifest>("HotUpdateAssemblyManifest");
+            var aotMetadataDll = new List<string>();
+            if (manifest != null && manifest.AOTMetadataDlls != null && manifest.AOTMetadataDlls.Length > 0)
+            {
+                aotMetadataDll = new List<string>(manifest.AOTMetadataDlls);
+            }
+            Generate(aotDllDir, "base.bytes", "base", aotMetadataDll);
 
             var luaDir = Path.Combine(Application.dataPath, "Res", "lua");
             Generate(luaDir, "lua.bytes", "lua");
         }
 
-        [MenuItem("HybridCLR/GenerateScripts/ActiveBuildTarget")]
+        [MenuItem("HybridCLRxLua/GenerateScripts/ActiveBuildTarget", false, 100)]
         private static void GenerateDllActiveBuildTarget()
         {
             GenerateScripts(EditorUserBuildSettings.activeBuildTarget);
         }
 
-        [MenuItem("HybridCLR/GenerateScripts/Win64")]
+        [MenuItem("HybridCLRxLua/GenerateScripts/Win64", false, 201)]
         private static void GenerateDllWin64()
         {
             GenerateScripts(BuildTarget.StandaloneWindows64);
         }
 
-        [MenuItem("HybridCLR/GenerateScripts/Android")]
+        [MenuItem("HybridCLRxLua/GenerateScripts/Android", false, 202)]
         private static void GenerateDllAndroid()
         {
             GenerateScripts(BuildTarget.Android);
         }
 
-        [MenuItem("HybridCLR/GenerateScripts/IOS")]
+        [MenuItem("HybridCLRxLua/GenerateScripts/OSX", false, 203)]
+        private static void GenerateDllOsx()
+        {
+            GenerateScripts(BuildTarget.StandaloneOSX);
+        }
+
+        [MenuItem("HybridCLRxLua/GenerateScripts/Android", false, 204)]
         private static void GenerateDllIos()
         {
             GenerateScripts(BuildTarget.iOS);

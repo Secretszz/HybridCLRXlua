@@ -28,7 +28,7 @@ public static class ExampleConfig
         "MaterialChecks","BlendModeMaterials","SkeletonDataCompatibility","SpineSpriteAtlasAsset","SkeletonRenderer",
         "AssetManager.","UMP.","SDKNativeAPI","ThridPart_Reporter",
         "MikuLuaProfiler.","InputManagerEntry","ICSharpCode.SharpZipLib","UnusedInXLua",
-        "GamepadSpeakerOutputType","AudioSource","AudioModule","CloudStreaming",
+        "GamepadSpeakerOutputType","AudioSource","AudioModule","CloudStreaming","PhysicsModule",
 
         "ClusterSerialization","LightingSettings",
         "HideInInspector", "ExecuteInEditMode",

@@ -23,31 +23,5 @@ namespace GameMain.Editor.BuildPipeline
                 Debug.Log($"[BuildPipeline::CompileDll] Compile assemblies:{buildDir}/{ass}");
             }
         }
-
-        private static void CompileDll(BuildTarget target)
-        {
-            var hotDllSrcDir = SettingsUtil.GetHotFixDllsOutputDirByTarget(target);
-            CompileDll(hotDllSrcDir, target);
-        }
-
-        private static void CompileDllActiveBuildTarget()
-        {
-            CompileDll(EditorUserBuildSettings.activeBuildTarget);
-        }
-
-        private static void CompileDllWin64()
-        {
-            CompileDll(BuildTarget.StandaloneWindows64);
-        }
-
-        private static void CompileDllAndroid()
-        {
-            CompileDll(BuildTarget.Android);
-        }
-
-        private static void CompileDllIos()
-        {
-            CompileDll(BuildTarget.iOS);
-        }
     }
 }

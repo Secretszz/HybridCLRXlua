@@ -1,3 +1,4 @@
+using System;
 using UnityEditor;
 using UnityEngine;
 
@@ -28,73 +29,43 @@ namespace GameMain.Editor.BuildPipeline
         /// 将HotFix.dll和HotUpdatePrefab.prefab打入common包.
         /// 将HotUpdateScene.unity打入scene包.
         /// </summary>
-        /// <param name="tempDir"></param>
-        /// <param name="outputDir"></param>
         /// <param name="target"></param>
-        private static void BuildAssetBundles(string tempDir, string outputDir, BuildTarget target)
-        {
-            /*
-            Directory.CreateDirectory(tempDir);
-            Directory.CreateDirectory(outputDir);
-
-            var abs = new List<AssetBundleBuild>();
-            
-            var luaFiles = Directory.GetFiles(Application.dataPath + "/Res/lua/", "*.txt", SearchOption.AllDirectories);
-            if (luaFiles.Length > 0)
-            {
-                abs.Add(new AssetBundleBuild
-                {
-                    assetBundleName = "lua",
-                    assetNames = luaFiles.Select(s => ToRelativeAssetPath(s)).ToArray(),
-                });
-            }
-
-            UnityEditor.BuildPipeline.BuildAssetBundles(outputDir, abs.ToArray(),
-                BuildAssetBundleOptions.DeterministicAssetBundle
-                | BuildAssetBundleOptions.ChunkBasedCompression |
-                BuildAssetBundleOptions.DisableLoadAssetByFileNameWithExtension, target);
-
-            AssetDatabase.Refresh();
-
-            var streamingAssetPathDst = $"{Application.streamingAssetsPath}";
-            Directory.CreateDirectory(streamingAssetPathDst);
-
-            foreach (var ab in abs)
-            {
-                var from = ToRelativeAssetPath($"{outputDir}/{ab.assetBundleName}");
-                var to = ToRelativeAssetPath($"{streamingAssetPathDst}/{ab.assetBundleName}");
-
-                Debug.Log($"copy to streamingassets:{from}-{to}");
-                AssetDatabase.CopyAsset(from, to);
-            }*/
-        }
-
         private static void BuildAssetBundleByTarget(BuildTarget target)
         {
+            if (!CheckPlatform(target))
+            {
+                throw new Exception($"[BuildPipeline::CheckPlatform] 请先切到{target}平台再打包");
+            }
+
             var tmpDir = GetAssetBundleTempDirByTarget(target);
             var outDir = GetAssetBundleOutputDirByTarget(target);
-            BuildAssetBundles(tmpDir, outDir, target);
         }
 
-   //     [MenuItem("HybridCLR/BuildBundles/ActiveBuildTarget")]
+        [MenuItem("HybridCLRxLua/AssetBundle/ActiveBuildTarget", false, 101)]
         private static void BuildSceneAssetBundleActiveBuildTarget()
         {
             BuildAssetBundleByTarget(EditorUserBuildSettings.activeBuildTarget);
         }
 
-    //    [MenuItem("HybridCLR/BuildBundles/Win64")]
+        [MenuItem("HybridCLRxLua/AssetBundle/Win64", false, 201)]
         private static void BuildSceneAssetBundleWin64()
         {
             BuildAssetBundleByTarget(BuildTarget.StandaloneWindows64);
         }
 
-      //  [MenuItem("HybridCLR/BuildBundles/Android")]
+        [MenuItem("HybridCLRxLua/AssetBundle/Android", false, 202)]
         private static void BuildSceneAssetBundleAndroid()
         {
             BuildAssetBundleByTarget(BuildTarget.Android);
         }
 
-    //    [MenuItem("HybridCLR/BuildBundles/IOS")]
+        [MenuItem("HybridCLRxLua/AssetBundle/OSX", false, 203)]
+        private static void BuildSceneAssetBundleMac()
+        {
+            BuildAssetBundleByTarget(BuildTarget.StandaloneOSX);
+        }
+
+        [MenuItem("HybridCLRxLua/AssetBundle/IOS", false, 204)]
         private static void BuildSceneAssetBundleIos()
         {
             BuildAssetBundleByTarget(BuildTarget.iOS);

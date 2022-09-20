@@ -683,12 +683,7 @@ namespace XLuaBase
 		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
 		public static extern uint xlua_touint(IntPtr L, int index);
 
-		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-		public static extern void xlua_pushinteger(IntPtr L, int value);
-
-		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
-		public static extern void xlua_pushuint(IntPtr L, uint value);
-		
+	
 		public static string lua_tostring(IntPtr L, int index)
 		{
 			IntPtr strlen;
@@ -719,6 +714,13 @@ namespace XLuaBase
 				return null;
 			}
 		}
+		
+		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
+		public static extern void xlua_pushinteger(IntPtr L, int value);
+
+		[DllImport(LUADLL, CallingConvention = CallingConvention.Cdecl)]
+		public static extern void xlua_pushuint(IntPtr L, uint value);
+		
 		
 		public static byte[] lua_tobytes(IntPtr L, int index) //[-0, +0, m]
 		{

@@ -1,6 +1,12 @@
+using System;
+using System.Diagnostics;
+using System.Linq;
+using System.Reflection;
 using HybridCLR.Editor;
 using UnityEditor;
 using UnityEngine;
+using HybridCLR.Editor.Commands;
+using Debug = UnityEngine.Debug;
 
 namespace GameMain.Editor.BuildPipeline
 {
@@ -8,23 +14,58 @@ namespace GameMain.Editor.BuildPipeline
     {
         private static bool CheckPlatform(BuildTarget target)
         {
-            if (target == EditorUserBuildSettings.activeBuildTarget)
+            return target == EditorUserBuildSettings.activeBuildTarget;
+        }
+
+        private static uint GetPInvokeMethodCount()
+        {
+            var sw = Stopwatch.StartNew();
+            var allAssemblies = AppDomain.CurrentDomain.GetAssemblies();
+            var allTypes = allAssemblies.SelectMany(assembly => assembly.GetTypes())
+                .ToArray();
+            var aotPInvoke = typeof(AOT.MonoPInvokeCallbackAttribute);
+            var xLuaPInvoke = typeof(XLua.MonoPInvokeCallbackAttribute);
+            uint pInvokeCount = 0;
+            var bindFlags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.Instance;
+            foreach (var type in allTypes)
             {
-                return true;
+                var allMtds = type.GetMethods(bindFlags);
+                foreach (var mtd in allMtds)
+                {
+                    try
+                    {
+                        if (mtd.IsDefined(aotPInvoke) || mtd.IsDefined(xLuaPInvoke))
+                        {
+                            pInvokeCount++;
+                        }
+                    }
+                    catch
+                    {
+
+                    }
+                }
             }
 
-            Debug.LogError($"[BuildPipeline::CheckPlatform] 请先切到{target}平台再打包");
+            sw.Stop();
 
-            return false;
+            Debug.Log($"[BuildPipeline:GetPInvokeMethodCount] cnt:{pInvokeCount} {sw.ElapsedMilliseconds}ms!!!");
+
+            return pInvokeCount;
         }
 
         private static void Prepare()
         {
             GenerateDllActiveBuildTarget();
             BuildSceneAssetBundleActiveBuildTarget();
+
+            MethodBridgeGeneratorCommand.GenerateMethodBridge();
+
+            SettingsUtil.GlobalSettings.ReversePInvokeWrapperCount = (int) (GetPInvokeMethodCount() * 1.5f);
+
+            ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
         }
 
-        [MenuItem("HybridCLR/Build/ActiveBuildTarget")]
+        [MenuItem("HybridCLRxLua/Export/ActiveBuildTarget", false, 102)]
         private static void Build_ActiveBuild()
         {
             switch (EditorUserBuildSettings.activeBuildTarget)
@@ -38,117 +79,146 @@ namespace GameMain.Editor.BuildPipeline
                 case BuildTarget.StandaloneOSX:
                     Build_MacOSX();
                     break;
+                case BuildTarget.iOS:
+                    Build_iOS();
+                    break;
                 default:
-                    Debug.LogError($"[BuildPipeline::CheckPlatform] 请先切到合适平台再打包");
+                    Debug.LogError($"[BuildPipeline::CheckPlatform]" +
+                                   $"{EditorUserBuildSettings.activeBuildTarget}" +
+                                   $"not support..." +
+                                   $"请先切到合适平台再打包");
                     break;
             }
         }
 
-        [MenuItem("HybridCLR/Build/Win64")]
+        private static BuildPlayerOptions _bpOption = new BuildPlayerOptions
+        {
+            scenes = new[] {"Assets/Scenes/GameMain.unity"},
+            options = BuildOptions.CompressWithLz4,
+            target = BuildTarget.StandaloneWindows64,
+            targetGroup = BuildTargetGroup.Standalone,
+        };
+
+        [MenuItem("HybridCLRxLua/Export/Win64", false, 201)]
         private static void Build_Win64()
         {
             Debug.Log($"[BuildPipeline::Build_Win64] Begin");
             if (!CheckPlatform(BuildTarget.StandaloneWindows64))
             {
-                Debug.Log($"[BuildPipeline::Build_Win64] End");
-                return;
+                throw new Exception($"[BuildPipeline::Build_Win64] 请先切到pc平台再打包");
             }
 
             Prepare();
-            
+
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Win64";
             var location = $"{outputPath}/HybridCLRXLua.exe";
 
             Debug.Log($"[BuildPipeline::Build_Win64] BuildPlayer");
-            
-            var report = UnityEditor.BuildPipeline.BuildPlayer(new BuildPlayerOptions
-            {
-                scenes = new[] {"Assets/Scenes/GameMain.unity"},
-                locationPathName = location,
-                options = BuildOptions.None,
-                target = BuildTarget.StandaloneWindows64,
-                targetGroup = BuildTargetGroup.Standalone,
-            });
+
+            _bpOption.locationPathName = location;
+            _bpOption.target = BuildTarget.StandaloneWindows64;
+            _bpOption.targetGroup = BuildTargetGroup.Standalone;
+            var report = UnityEditor.BuildPipeline.BuildPlayer(_bpOption);
+            Debug.Log($"[BuildPipeline::Build_Win64] End");
             if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
             {
                 Debug.Log($"[BuildPipeline::Build_Win64] BuildPlayer 打包失败:{report.summary.result}");
-                return;
             }
-
-            Debug.Log($"[BuildPipeline::Build_Win64] End");
-#if UNITY_EDITOR
-            Application.OpenURL($"file:///{location}");
-#endif
+            else
+            {
+                Application.OpenURL($"file:///{location}");
+            }
         }
 
-        [MenuItem("HybridCLR/Build/Mac Os")]
-        private static void Build_MacOSX()
-        {
-            Debug.Log($"[BuildPipeline::Build_MacOSX] Begin");
-            if (!CheckPlatform(BuildTarget.StandaloneOSX))
-            {
-                Debug.Log($"[BuildPipeline::Build_MacOSX] End");
-                return;
-            }
-
-            Prepare();
-            
-            var outputPath = $"{SettingsUtil.ProjectDir}/Release-MacOSX";
-            var location = $"{outputPath}/HybridCLRXLua.app";
-
-            Debug.Log($"[BuildPipeline::Build_MacOSX] BuildPlayer");
-            
-            var report = UnityEditor.BuildPipeline.BuildPlayer(new BuildPlayerOptions
-            {
-                scenes = new[] {"Assets/Scenes/GameMain.unity"},
-                locationPathName = location,
-                options = BuildOptions.None,
-                target = BuildTarget.StandaloneOSX,
-                targetGroup = BuildTargetGroup.Standalone,
-            });
-            
-            if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
-            {
-                Debug.Log($"[BuildPipeline::Build_MacOSX] BuildPlayer 打包失败:{report.summary.result}");
-                return;
-            }
-
-            Debug.Log($"[BuildPipeline::Build_MacOSX] End");
-#if UNITY_EDITOR
-            Application.OpenURL($"file:///{location}");
-#endif
-        }
-
-        [MenuItem("HybridCLR/Build/Android64")]
+        [MenuItem("HybridCLRxLua/Export/Android", false, 202)]
         private static void Build_Android()
         {
             Debug.Log($"[BuildPipeline::Build_Android] Begin");
             if (!CheckPlatform(BuildTarget.Android))
             {
-                Debug.Log($"[BuildPipeline::Build_Android] End");
-                return;
+                throw new Exception($"[BuildPipeline::Build_Android] 请先切到Android平台再打包");
             }
-            
+
             Prepare();
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Android/";
             var location = outputPath + "/HybridCLRXLua.apk";
 
             Debug.Log($"[BuildPipeline::Build_Android] BuildPlayer");
-            
-            UnityEditor.BuildPipeline.BuildPlayer(new BuildPlayerOptions
-            {
-                scenes = new[] {"Assets/Scenes/GameMain.unity"},
-                locationPathName = location,
-                options = BuildOptions.None,
-                target = BuildTarget.Android,
-                targetGroup = BuildTargetGroup.Android,
-            });
 
+            _bpOption.locationPathName = location;
+            _bpOption.target = BuildTarget.Android;
+            _bpOption.targetGroup = BuildTargetGroup.Android;
+            var report = UnityEditor.BuildPipeline.BuildPlayer(_bpOption);
             Debug.Log($"[BuildPipeline::Build_Android] End");
-#if UNITY_EDITOR
-            Application.OpenURL($"file:///{outputPath}");
-#endif
+            if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
+            {
+                Debug.Log($"[BuildPipeline::Build_Android] BuildPlayer 打包失败:{report.summary.result}");
+            }
+            else
+            {
+                Application.OpenURL($"file:///{outputPath}");
+            }
+        }
+
+        [MenuItem("HybridCLRxLua/Export/OSX", false, 203)]
+        private static void Build_MacOSX()
+        {
+            Debug.Log($"[BuildPipeline::Build_MacOSX] Begin");
+            if (!CheckPlatform(BuildTarget.StandaloneOSX))
+            {
+                throw new Exception($"[BuildPipeline::Build_MacOSX] 请先切到Mac平台再打包");
+            }
+
+            Prepare();
+
+            var outputPath = $"{SettingsUtil.ProjectDir}/Release-MacOSX";
+            var location = $"{outputPath}/HybridCLRXLua.app";
+
+            Debug.Log($"[BuildPipeline::Build_MacOSX] BuildPlayer");
+
+            _bpOption.locationPathName = location;
+            _bpOption.target = BuildTarget.StandaloneOSX;
+            _bpOption.targetGroup = BuildTargetGroup.Standalone;
+            var report = UnityEditor.BuildPipeline.BuildPlayer(_bpOption);
+            Debug.Log($"[BuildPipeline::Build_MacOSX] End");
+            if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
+            {
+                Debug.Log($"[BuildPipeline::Build_MacOSX] BuildPlayer 打包失败:{report.summary.result}");
+            }
+            else
+            {
+                Application.OpenURL($"file:///{location}");
+            }
+        }
+
+        [MenuItem("HybridCLRxLua/Export/iOS", false, 204)]
+        private static void Build_iOS()
+        {
+            Debug.Log($"[BuildPipeline::Build_iOS] Begin");
+            if (!CheckPlatform(BuildTarget.iOS))
+            {
+                throw new Exception($"[BuildPipeline::Build_iOS] 请先切到iOS平台再打包");
+            }
+
+            Prepare();
+
+            var outputPath = $"{SettingsUtil.ProjectDir}/Release-iOS/";
+            Debug.Log($"[BuildPipeline::Build_iOS] BuildPlayer");
+
+            _bpOption.locationPathName = outputPath;
+            _bpOption.target = BuildTarget.iOS;
+            _bpOption.targetGroup = BuildTargetGroup.iOS;
+            var report = UnityEditor.BuildPipeline.BuildPlayer(_bpOption);
+            Debug.Log($"[BuildPipeline::Build_iOS] End");
+            if (report.summary.result != UnityEditor.Build.Reporting.BuildResult.Succeeded)
+            {
+                Debug.Log($"[BuildPipeline::Build_iOS] BuildPlayer 打包失败:{report.summary.result}");
+            }
+            else
+            {
+                Application.OpenURL($"file:///{outputPath}");
+            }
         }
     }
 }
