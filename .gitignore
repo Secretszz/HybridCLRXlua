@@ -27,3 +27,6 @@
 /HybridCLRXluaNew.sln
 /Assets/LinkGenerator/link.xml
 /Assets/LinkGenerator/link.xml.meta
+.DS_Store
+.vscode
+
