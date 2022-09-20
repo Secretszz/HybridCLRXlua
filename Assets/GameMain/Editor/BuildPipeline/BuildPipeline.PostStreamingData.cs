@@ -20,9 +20,16 @@ namespace GameMain.Editor.BuildPipeline
         {
             GenerateScripts(target, false);
 
-            var srcPath = string.IsNullOrEmpty(rootPath)
-                ? $"{SettingsUtil.ProjectDir}/Temp/StagingArea/Data/StreamingAssets"
-                : rootPath + "/src/main/assets/";
+            var srcPath = "";
+            if (string.IsNullOrEmpty(rootPath))
+            {
+                srcPath =
+                    $"{SettingsUtil.ProjectDir}/Temp/StagingArea/Data/{(target == BuildTarget.iOS ? "Raw" : "StreamingAssets")}";
+            }
+            else
+            {
+                srcPath = rootPath + "/src/main/assets/";
+            }
 
             var streamingPath = Path.GetFullPath(srcPath).Replace('\\', '/');
             if (streamingPath.EndsWith("/"))

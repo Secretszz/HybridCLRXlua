@@ -29,6 +29,7 @@ public static class ExampleConfig
         "AssetManager.","UMP.","SDKNativeAPI","ThridPart_Reporter",
         "MikuLuaProfiler.","InputManagerEntry","ICSharpCode.SharpZipLib","UnusedInXLua",
         "GamepadSpeakerOutputType","AudioSource","AudioModule","CloudStreaming","PhysicsModule",
+        "VirtualTexturing",
 
         "ClusterSerialization","LightingSettings",
         "HideInInspector", "ExecuteInEditMode",
