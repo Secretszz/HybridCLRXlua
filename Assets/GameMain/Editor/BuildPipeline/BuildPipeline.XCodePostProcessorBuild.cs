@@ -64,6 +64,8 @@ namespace GameMain.Editor.BuildPipeline
             Debug.Log($"[BuildPipeline::OnPostProcessBuild] AddShellScriptBuildPhase:{sGuid}");
 
             proj.WriteToFile(projPath);
+
+            PostStreamingData(BuildTarget.iOS, Path.Combine(targetPath, "Data", "Raw"));
         }
 #endif
     }

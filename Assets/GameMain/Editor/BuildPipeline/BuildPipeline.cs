@@ -32,12 +32,5 @@ namespace GameMain.Editor.BuildPipeline
             PostStreamingData(data.target);
 #endif
         }
-
-        public override void OnPostprocessBuild(BuildReport report)
-        {
-#if UNITY_IPHONE
-            PostStreamingData(BuildTarget.iOS);
-#endif
-        }
     }
 }
