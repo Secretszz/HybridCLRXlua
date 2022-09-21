@@ -18,6 +18,8 @@ MonoBehaviour:
   hotUpdateAssemblies:
   - Assembly-CSharp
   outputLinkFile: LinkGenerator/link.xml
+  outputAOTGenericReferenceFile: GameMain/Scripts/HybridCLR/AOTGenericReferences.cs
+  maxGenericReferenceIteration: 4
   ReversePInvokeWrapperCount: 14152
   maxMethodBridgeGenericIteration: 4
   hotUpdateDllOutputDir: HotFixDlls

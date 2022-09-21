@@ -55,14 +55,13 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void Prepare()
         {
+            SettingsUtil.GlobalSettings.ReversePInvokeWrapperCount = (int) (GetPInvokeMethodCount() * 1.5f);
+            ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
+            AOTReferenceGeneratorCommand.GenerateAOTGenericReference();
+            MethodBridgeGeneratorCommand.GenerateMethodBridge();
+    
             GenerateDllActiveBuildTarget();
             BuildSceneAssetBundleActiveBuildTarget();
-
-            MethodBridgeGeneratorCommand.GenerateMethodBridge();
-
-            SettingsUtil.GlobalSettings.ReversePInvokeWrapperCount = (int) (GetPInvokeMethodCount() * 1.5f);
-
-            ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
         }
 
         [MenuItem("HybridCLRxLua/Export/ActiveBuildTarget", false, 102)]
