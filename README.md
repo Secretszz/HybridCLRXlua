@@ -30,7 +30,7 @@ xLua在功能、性能、易用性都有不少突破，这几方面分别最具�
 有数据显示，更新apk(ipa)对用户的损失可以达到20%+，热更存在的意义就是尽可能减少强更app的可能性。
 
 ## 兼容性
-- 支持pc和android版本，ios后续处理
+- 支持PC(WIN，MacOS）、Android和iOS版本
 - 在2020.3.3f1和2020.3.33f1测试通过，后续会继续测试其他版本
 
 ## 重点修改项
@@ -44,8 +44,8 @@ xLua在功能、性能、易用性都有不少突破，这几方面分别最具�
 - 为非标准版本准备了CopyBuildToolsPath方法，比如在Unity2020.3.3上编译而HybridCLR使用的是2020.3.33的工具包，如果不使用相应版本的编译工具，就会导致编译失败（可能是xlua使用了比较复杂的用法）。
 
 ## 后续计划
-- ios版本支持
-- 性能测试补全
+- 与官方同步版本
+- 提升性能
   
 ## 问题及FAQ
 - 请熟读[HybridCLR常见问题](https://focus-creative-games.github.io/hybridclr/common_errors/)和[xLua常见问题](https://github.com/Tencent/xLua/blob/master/Assets/XLua/Doc/faq.md)。
