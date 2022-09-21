@@ -93,7 +93,7 @@ namespace HotFix
                 Debug.Log("[App::Main] End");
 
                 GameMain.Scripts.Performance.Performance.Call(GameRoot.Instance.gameObject,
-                    "[PerformanceHotFixCallAOT]\t\t\t");
+                    "[PerformanceHotFixCallAOT]\t");
                 Performance.Performance.Call(GameRoot.Instance.gameObject);
             }));
         }

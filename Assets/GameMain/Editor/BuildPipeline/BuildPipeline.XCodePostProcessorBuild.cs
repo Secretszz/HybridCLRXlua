@@ -8,13 +8,33 @@ using UnityEngine;
 using UnityEditor.iOS.Xcode;
 #endif
 
+
 namespace GameMain.Editor.BuildPipeline
 {
     public partial class BuildPipeline
     {
+        private static void EnableFileSharing(string targetPath)
+        {
+            var plistPath = targetPath + "/Info.plist";
+            var plist = new PlistDocument();
+            plist.ReadFromFile(plistPath);
+
+            var rootDict = plist.root;
+            var val = rootDict["UIFileSharingEnabled"];
+
+            //如果已经存在了，就根据提前设置的来
+            if (val != null)
+            {
+                return;
+            }
+
+            rootDict.SetBoolean("UIFileSharingEnabled", true);
+            File.WriteAllText(plistPath, plist.WriteToString());
+        }
+
 #if UNITY_IPHONE
         [PostProcessBuild(88)]
-        public static void OnPostProcessBuild(BuildTarget target, string targetPath)
+        private static void OnPostProcessBuild(BuildTarget target, string targetPath)
         {
             if (target != BuildTarget.iOS)
             {
@@ -22,6 +42,8 @@ namespace GameMain.Editor.BuildPipeline
                                  "Target is not iPhone. XCodePostProcess will not run");
                 return;
             }
+
+            EnableFileSharing(targetPath);
 
             var projPath = Path.GetFullPath(targetPath) + "/Unity-iPhone.xcodeproj/project.pbxproj";
 

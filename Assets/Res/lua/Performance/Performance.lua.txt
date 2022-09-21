@@ -65,9 +65,9 @@ end
 
 local function run()
     local go = CS.UnityEngine.GameObject.Find("GameRoot")
-    CS.GameMain.Scripts.Performance.Performance.Call(go.gameObject, "[LuaCallPerformaceAOT]\t\t")
+    CS.GameMain.Scripts.Performance.Performance.Call(go.gameObject, "[LuaCallPerformaceAOT]\t")
     CS.HotFix.Performance.Performance.Call(go.gameObject, "[LuaCallPerformaceHotFix]\t")
-    call(go.gameObject, CS.GameMain.Scripts.Performance.PerformanceSetting.Count, "[LuaTest]\t\t\t")
+    call(go.gameObject, CS.GameMain.Scripts.Performance.PerformanceSetting.Count, "[LuaTest]\t\t\t\t\t")
 end
 
 run()

@@ -97,7 +97,7 @@ namespace GameMain.Scripts.Performance
             return (float) ((double) sw.ElapsedTicks / 10000);
         }
 
-        public static void Call(GameObject obj, string tag = "[PerformanceAOT]\t\t\t")
+        public static void Call(GameObject obj, string tag = "[PerformanceAOT]\t\t")
         {
             var sb = new StringBuilder();
             foreach (var kv in STestAction)
