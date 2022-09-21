@@ -5,107 +5,166 @@ using System.Text;
 using GameMain.Scripts.Performance;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
+using Object = UnityEngine.Object;
 using Random = UnityEngine.Random;
 
 namespace HotFix.Performance
 {
     public class Performance
     {
-        private static void Test0(GameObject obj)
+        private static void Test0()
         {
-            //Empty
-            for (var i = 0; i < 10000; ++i)
+            var go = new GameObject("t");
+            var transform = go.transform;
+
+            var cnt = PerformanceSetting.Count * 1000;
+            for (var i = 0; i < cnt; i++)
             {
+                transform.position = transform.position;
+            }
+
+            Object.Destroy(go);
+        }
+
+        private static void Test1()
+        {
+            var go = new GameObject("t");
+            var transform = go.transform;
+
+            var cnt = PerformanceSetting.Count * 100;
+            for (var i = 0; i < cnt; i++)
+            {
+                transform.Rotate(Vector3.up, 1);
+            }
+
+            Object.Destroy(go);
+        }
+
+        private static void Test2()
+        {
+            var cnt = PerformanceSetting.Count * 1000;
+            for (var i = 0; i < cnt; i++)
+            {
+                var v = new Vector3(i, i, i);
+                var x = v.x;
+                var y = v.y;
+                var z = v.z;
+                var r = x + y * z;
             }
         }
 
-        private static void Test1(GameObject obj)
+        private static void Test3()
         {
-            var cnt = 0;
-            for (var i = 0; i < 10000; ++i)
+            var cnt = PerformanceSetting.Count * 10;
+            for (var i = 0; i < cnt; i++)
             {
-                cnt++;
+                var go = new GameObject("t");
+                Object.Destroy(go);
             }
         }
 
-        private static void Test2(GameObject obj)
+        private static void Test4()
         {
-            for (var i = 0; i < 1000; ++i)
+            var cnt = PerformanceSetting.Count * 10;
+            for (var i = 0; i < cnt; i++)
             {
-                var tmp = new Vector3(0, 0, 0);
+                var go = new GameObject();
+                go.AddComponent<SkinnedMeshRenderer>();
+                var c = go.GetComponent<SkinnedMeshRenderer>();
+                c.receiveShadows = false;
+                Object.Destroy(go);
             }
         }
 
-        private static void Test3(GameObject obj)
+        private static void Test5()
         {
-            for (var i = 0; i < 100; ++i)
+            var cnt = PerformanceSetting.Count * 1000;
+            for (var i = 0; i < cnt; i++)
             {
-                obj.transform.position = obj.transform.position;
+                var p = Input.mousePosition;
             }
         }
 
-        private static void Test4(GameObject obj)
+        private static void Test6()
         {
-            for (var i = 0; i < 100; ++i)
+            var cnt = PerformanceSetting.Count * 1000;
+            for (var i = 0; i < cnt; i++)
             {
-                obj.transform.rotation = obj.transform.rotation;
+                var v = new Vector3(i, i, i);
+                Vector3.Normalize(v);
             }
         }
 
-        private static void Test5(GameObject obj)
+        private static void Test7()
         {
-            var tmp = new GameObject();
-            UnityEngine.Object.Destroy(tmp);
-        }
-
-        private static void Test6(GameObject obj)
-        {
-            for (var i = 0; i < 100; ++i)
+            var cnt = PerformanceSetting.Count * 100;
+            for (var i = 0; i < cnt; i++)
             {
-                var t1 = Quaternion.Euler(0, 0, 0);
-                var t2 = Quaternion.Euler(1, 1, 1);
-                Quaternion.Slerp(t1, t2, Random.Range(0f, 1f));
+                var q1 = Quaternion.Euler(i, i, i);
+                var q2 = Quaternion.Euler(i * 2, i * 2, i * 2);
+                Quaternion.Slerp(Quaternion.identity, q1, 0.5f);
             }
         }
 
-        private static readonly Dictionary<string, Action<GameObject>> STestAction =
-            new Dictionary<string, Action<GameObject>>
+        private static void Test8()
+        {
+            long total = 0;
+            var cnt = PerformanceSetting.Count * 10000;
+            for (var i = 0; i < cnt; i++)
             {
-                ["test0"] = Test0,
-                ["test1"] = Test1,
-                ["test2"] = Test2,
-                ["test3"] = Test3,
-                ["test4"] = Test4,
-                ["test5"] = Test5,
-                ["test6"] = Test6,
+                total = total + i - (i / 2) * (i + 3) / (i + 5);
+            }
+        }
+
+        private static void Test9()
+        {
+            var cnt = PerformanceSetting.Count * 1000;
+            for (var i = 0; i < cnt; i++)
+            {
+                var a = new Vector3(1, 2, 3);
+                var b = new Vector3(4, 5, 6);
+                var c = a + b;
+            }
+        }
+
+        private static readonly Dictionary<string, Action> STestAction =
+            new Dictionary<string, Action>
+            {
+                ["t0"] = Test0,
+                ["t1"] = Test1,
+                ["t2"] = Test2,
+                ["t3"] = Test3,
+                ["t4"] = Test4,
+                ["t5"] = Test5,
+                ["t6"] = Test6,
+                ["t7"] = Test7,
+                ["t8"] = Test8,
+                ["t9"] = Test9,
             };
 
-        private static float CallFunc(string name, GameObject obj, uint cnt)
+        private static float CallFunc(string name)
         {
             if (!STestAction.TryGetValue(name, out var act) || act == null)
             {
+                Debug.Log($"[Performance::CallFunc]can't find test action :{name}");
                 return -1;
             }
 
             var sw = Stopwatch.StartNew();
-            for (var i = 0; i < cnt; ++i)
-            {
-                act(obj);
-            }
-
+            act();
             sw.Stop();
             return (float) ((double) sw.ElapsedTicks / 10000);
         }
 
-        public static void Call(GameObject obj, string tag = "[PerformanceHotFix]\t\t")
+        public static void Call(string tag = "[PerformanceHotFix]\t")
         {
             var sb = new StringBuilder();
             foreach (var kv in STestAction)
             {
-                sb.Append($"{kv.Key}:{CallFunc(kv.Key, obj, PerformanceSetting.Count):F2}ms\t");
+                sb.Append($"{kv.Key}:{CallFunc(kv.Key):F2}ms ");
             }
 
-            Debug.Log($"[Performance::Call]{tag} cnt:{PerformanceSetting.Count} {sb}");
+            Debug.Log($"[Performance::Call]{tag} {sb}");
         }
     }
 }

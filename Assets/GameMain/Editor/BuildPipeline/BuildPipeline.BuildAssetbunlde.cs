@@ -65,7 +65,7 @@ namespace GameMain.Editor.BuildPipeline
             BuildAssetBundleByTarget(BuildTarget.StandaloneOSX);
         }
 
-        [MenuItem("HybridCLRxLua/AssetBundle/IOS", false, 204)]
+        [MenuItem("HybridCLRxLua/AssetBundle/iOS", false, 204)]
         private static void BuildSceneAssetBundleIos()
         {
             BuildAssetBundleByTarget(BuildTarget.iOS);

@@ -129,7 +129,7 @@ namespace GameMain.Editor.BuildPipeline
             GenerateScripts(BuildTarget.StandaloneOSX);
         }
 
-        [MenuItem("HybridCLRxLua/GenerateScripts/Android", false, 204)]
+        [MenuItem("HybridCLRxLua/GenerateScripts/iOS", false, 204)]
         private static void GenerateDllIos()
         {
             GenerateScripts(BuildTarget.iOS);
