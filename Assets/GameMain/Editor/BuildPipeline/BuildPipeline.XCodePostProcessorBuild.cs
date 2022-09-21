@@ -36,7 +36,7 @@ namespace GameMain.Editor.BuildPipeline
             sbShellScript.AppendLine("echo PreBuildIl2CPP Start");
             sbShellScript.AppendLine("cd ../HybridCLRData/iosBuild/");
             sbShellScript.AppendLine("sh build_libil2cpp.sh");
-            sbShellScript.AppendLine("cp \"build/libil2cpp.a\" \"$(PROJECT_DIR)/Libraries/libil2cpp.a\"");
+            sbShellScript.AppendLine("cp build/libil2cpp.a $PROJECT_DIR/Libraries/libil2cpp.a");
             sbShellScript.AppendLine("echo PreBuildIl2CPP Finished");
             var sGuid = proj.InsertShellScriptBuildPhase(0, targetGuid, shellName, shellPath, sbShellScript.ToString());
             Debug.Log($"[BuildPipeline::OnPostProcessBuild] AddShellScriptBuildPhase:{sGuid}");
