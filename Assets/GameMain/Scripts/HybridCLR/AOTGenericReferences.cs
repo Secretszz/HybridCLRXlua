@@ -1148,12 +1148,6 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 	//System.Action`2
 	//XLua.ObjectTranslator/GetFunc`1
 	//System.Action`3
-	//System.Action`2
-	//XLua.ObjectTranslator/GetFunc`1
-	//System.Action`3
-	//System.Action`2
-	//XLua.ObjectTranslator/GetFunc`1
-	//System.Action`3
 	//<>f__AnonymousType1`2
 	//System.Linq.IGrouping`2
 	//<>f__AnonymousType0`3
@@ -1424,697 +1418,693 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 	//System.Func`3
 	//System.Func`3
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__DisplayClass1804_0`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
+	//XLua.ObjectTranslator/<>c__1801`1
 	//System.Func`3
-	//XLua.ObjectTranslator/<>c__DisplayClass1814_0`1
-	//System.Func`3
-	//XLua.ObjectTranslator/<>c__1811`1
-	//System.Func`3
-	//XLua.ObjectTranslator/<>c__1809`1
+	//XLua.ObjectTranslator/<>c__1799`1
 	public void RefMethods()
 	{
 		// System.Void XLua.Cast.Any`1::.ctor(T)
@@ -2617,7 +2607,6 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 		// System.Boolean XLua.ObjectTranslator::Assignable<T>(System.IntPtr,System.Int32)
 		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
 		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
-		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
 		// System.Boolean XLua.ObjectTranslator::Assignable<T>(System.IntPtr,System.Int32)
 		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
 		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
@@ -2893,6 +2882,7 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 		// System.Boolean XLua.ObjectTranslator::Assignable<T>(System.IntPtr,System.Int32)
 		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
 		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
+		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
 		// System.Boolean XLua.ObjectTranslator::Assignable<T>(System.IntPtr,System.Int32)
 		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
 		// System.Boolean XLua.ObjectTranslator::Assignable<T>(System.IntPtr,System.Int32)
@@ -2948,8 +2938,6 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 		// T UnityEngine.Component::GetComponent<T>()
 		// T UnityEngine.GameObject::AddComponent<T>()
 		// T[] UnityEngine.Resources::FindObjectsOfTypeAll<T>()
-		// System.Void XLua.ObjectTranslator::RegisterPushAndGetAndUpdate<T>(System.Action`2<System.IntPtr,T>,XLua.ObjectTranslator/GetFunc`1<T>,System.Action`3<System.IntPtr,System.Int32,T>)
-		// System.Void XLua.ObjectTranslator::RegisterPushAndGetAndUpdate<T>(System.Action`2<System.IntPtr,T>,XLua.ObjectTranslator/GetFunc`1<T>,System.Action`3<System.IntPtr,System.Int32,T>)
 		// System.Void XLua.ObjectTranslator::RegisterPushAndGetAndUpdate<T>(System.Action`2<System.IntPtr,T>,XLua.ObjectTranslator/GetFunc`1<T>,System.Action`3<System.IntPtr,System.Int32,T>)
 		// System.Void XLua.ObjectTranslator::RegisterPushAndGetAndUpdate<T>(System.Action`2<System.IntPtr,T>,XLua.ObjectTranslator/GetFunc`1<T>,System.Action`3<System.IntPtr,System.Int32,T>)
 		// System.Void XLua.ObjectTranslator::RegisterPushAndGetAndUpdate<T>(System.Action`2<System.IntPtr,T>,XLua.ObjectTranslator/GetFunc`1<T>,System.Action`3<System.IntPtr,System.Int32,T>)
@@ -3442,7 +3430,6 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 		// TResult System.Func`3::Invoke(T1,T2)
 		// TResult System.Func`3::Invoke(T1,T2)
 		// TResult System.Func`3::Invoke(T1,T2)
-		// TResult System.Func`3::Invoke(T1,T2)
 		// System.Void XLua.ObjectTranslator::Get<T>(System.IntPtr,System.Int32,T&)
 		// TResult System.Func`3::Invoke(T1,T2)
 		// TResult System.Func`3::Invoke(T1,T2)
@@ -3596,11 +3583,12 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 		// TResult System.Func`3::Invoke(T1,T2)
 		// TResult System.Func`3::Invoke(T1,T2)
 		// TResult System.Func`3::Invoke(T1,T2)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// TResult System.Func`3::Invoke(T1,T2)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
 		// System.Boolean XLua.ObjectTranslator::tryGetPushFuncByType<T>(System.Type,T&)
 		// System.String System.String::Concat(System.String,System.String,System.String)
 		// System.Void System.InvalidOperationException::.ctor(System.String)
@@ -3610,2063 +3598,2051 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 		// System.Void XLua.ObjectTranslator/GetCSObject::.ctor(System.Object,System.IntPtr)
 		// System.Void XLua.ObjectTranslator/UpdateCSObject::.ctor(System.Object,System.IntPtr)
 		// System.Void XLua.ObjectTranslator::registerCustomOp(System.Type,XLua.ObjectTranslator/PushCSObject,XLua.ObjectTranslator/GetCSObject,XLua.ObjectTranslator/UpdateCSObject)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
-		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::.ctor()
-		// T XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
-		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1814_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
+		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::.ctor()
+		// T XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__0(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__1(System.IntPtr,System.Object)
+		// System.Object XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__2(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1804_0`1::<RegisterPushAndGetAndUpdate>b__3(System.IntPtr,System.Int32,System.Object)
 		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
 		// System.Void System.Collections.Generic.Dictionary`2::.ctor()
 		// System.Int32 XLua.LuaDLL.Lua::xlua_tointeger(System.IntPtr,System.Int32)
@@ -5683,16 +5659,16 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 		// System.UInt64 XLua.LuaDLL.Lua::lua_touint64(System.IntPtr,System.Int32)
 		// System.IntPtr XLua.LuaDLL.Lua::lua_touserdata(System.IntPtr,System.Int32)
 		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Decimal XLua.ObjectTranslator::<tryGetGetFuncByType>b__1811_0<T>(System.IntPtr,System.Int32)
+		// System.Decimal XLua.ObjectTranslator::<tryGetGetFuncByType>b__1801_0<T>(System.IntPtr,System.Int32)
 		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
-		// System.Byte XLua.ObjectTranslator/<>c__1811`1::<tryGetGetFuncByType>b__1811_1(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__1811`1::.cctor()
-		// System.Void XLua.ObjectTranslator/<>c__1811`1::.ctor()
-		// System.SByte XLua.ObjectTranslator/<>c__1811`1::<tryGetGetFuncByType>b__1811_2(System.IntPtr,System.Int32)
-		// System.Char XLua.ObjectTranslator/<>c__1811`1::<tryGetGetFuncByType>b__1811_3(System.IntPtr,System.Int32)
-		// System.Int16 XLua.ObjectTranslator/<>c__1811`1::<tryGetGetFuncByType>b__1811_4(System.IntPtr,System.Int32)
-		// System.UInt16 XLua.ObjectTranslator/<>c__1811`1::<tryGetGetFuncByType>b__1811_5(System.IntPtr,System.Int32)
-		// System.Single XLua.ObjectTranslator/<>c__1811`1::<tryGetGetFuncByType>b__1811_6(System.IntPtr,System.Int32)
+		// System.Byte XLua.ObjectTranslator/<>c__1801`1::<tryGetGetFuncByType>b__1801_1(System.IntPtr,System.Int32)
+		// System.Void XLua.ObjectTranslator/<>c__1801`1::.cctor()
+		// System.Void XLua.ObjectTranslator/<>c__1801`1::.ctor()
+		// System.SByte XLua.ObjectTranslator/<>c__1801`1::<tryGetGetFuncByType>b__1801_2(System.IntPtr,System.Int32)
+		// System.Char XLua.ObjectTranslator/<>c__1801`1::<tryGetGetFuncByType>b__1801_3(System.IntPtr,System.Int32)
+		// System.Int16 XLua.ObjectTranslator/<>c__1801`1::<tryGetGetFuncByType>b__1801_4(System.IntPtr,System.Int32)
+		// System.UInt16 XLua.ObjectTranslator/<>c__1801`1::<tryGetGetFuncByType>b__1801_5(System.IntPtr,System.Int32)
+		// System.Single XLua.ObjectTranslator/<>c__1801`1::<tryGetGetFuncByType>b__1801_6(System.IntPtr,System.Int32)
 		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
 		// System.UInt32 XLua.LuaDLL.Lua::xlua_touint(System.IntPtr,System.Int32)
 		// System.Void System.Func`3::.ctor(System.Object,System.IntPtr)
@@ -5767,23 +5743,17 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 		// System.Void System.Action`2::.ctor(System.Object,System.IntPtr)
 		// System.Void XLua.ObjectTranslator::PushDecimal(System.IntPtr,System.Decimal)
 		// System.Void System.Action`2::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/<>c__1809`1::<tryGetPushFuncByType>b__1809_0(System.IntPtr,System.Byte)
-		// System.Void XLua.ObjectTranslator/<>c__1809`1::.cctor()
-		// System.Void XLua.ObjectTranslator/<>c__1809`1::.ctor()
-		// System.Void XLua.ObjectTranslator/<>c__1809`1::<tryGetPushFuncByType>b__1809_1(System.IntPtr,System.SByte)
-		// System.Void XLua.ObjectTranslator/<>c__1809`1::<tryGetPushFuncByType>b__1809_2(System.IntPtr,System.Char)
-		// System.Void XLua.ObjectTranslator/<>c__1809`1::<tryGetPushFuncByType>b__1809_3(System.IntPtr,System.Int16)
-		// System.Void XLua.ObjectTranslator/<>c__1809`1::<tryGetPushFuncByType>b__1809_4(System.IntPtr,System.UInt16)
-		// System.Void XLua.ObjectTranslator/<>c__1809`1::<tryGetPushFuncByType>b__1809_5(System.IntPtr,System.Single)
+		// System.Void XLua.ObjectTranslator/<>c__1799`1::<tryGetPushFuncByType>b__1799_0(System.IntPtr,System.Byte)
+		// System.Void XLua.ObjectTranslator/<>c__1799`1::.cctor()
+		// System.Void XLua.ObjectTranslator/<>c__1799`1::.ctor()
+		// System.Void XLua.ObjectTranslator/<>c__1799`1::<tryGetPushFuncByType>b__1799_1(System.IntPtr,System.SByte)
+		// System.Void XLua.ObjectTranslator/<>c__1799`1::<tryGetPushFuncByType>b__1799_2(System.IntPtr,System.Char)
+		// System.Void XLua.ObjectTranslator/<>c__1799`1::<tryGetPushFuncByType>b__1799_3(System.IntPtr,System.Int16)
+		// System.Void XLua.ObjectTranslator/<>c__1799`1::<tryGetPushFuncByType>b__1799_4(System.IntPtr,System.UInt16)
+		// System.Void XLua.ObjectTranslator/<>c__1799`1::<tryGetPushFuncByType>b__1799_5(System.IntPtr,System.Single)
 		// System.Void System.Action`2::.ctor(System.Object,System.IntPtr)
 		// System.Void XLua.LuaDLL.Lua::xlua_pushuint(System.IntPtr,System.UInt32)
 		// System.Void System.Action`2::.ctor(System.Object,System.IntPtr)
-		// System.Void XLua.ObjectTranslator/GetFunc`1::Invoke(System.IntPtr,System.Int32,T&)
-		// System.Void System.Action`2::Invoke(T1,T2)
-		// System.Void System.Action`3::Invoke(T1,T2,T3)
-		// System.Void XLua.ObjectTranslator/GetFunc`1::Invoke(System.IntPtr,System.Int32,T&)
-		// System.Void System.Action`2::Invoke(T1,T2)
-		// System.Void System.Action`3::Invoke(T1,T2,T3)
 		// System.Void XLua.ObjectTranslator/GetFunc`1::Invoke(System.IntPtr,System.Int32,T&)
 		// System.Void System.Action`2::Invoke(T1,T2)
 		// System.Void System.Action`3::Invoke(T1,T2,T3)
@@ -6912,16 +6882,16 @@ public class AOTGenericReferences : UnityEngine.MonoBehaviour
 		// System.Void XLua.LuaDLL.Lua::xlua_pushcsobj(System.IntPtr,System.Int32,System.Int32,System.Boolean,System.Int32)
 		// System.Void XLuaBase.Lua::lua_pushvalue(System.IntPtr,System.Int32)
 		// System.Int32 XLuaBase.Lua::lua_rawget(System.IntPtr,System.Int32)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1747_0::.ctor()
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1737_0::.ctor()
 		// System.Delegate XLua.DelegateBridgeBase::GetDelegateByType(System.Type)
 		// System.Reflection.MethodInfo System.Type::GetMethod(System.String)
 		// System.Reflection.MethodInfo[] System.Type::GetMethods(System.Reflection.BindingFlags)
-		// System.Boolean XLua.ObjectTranslator/<>c::<getDelegate>b__1747_0(System.Reflection.MethodInfo)
+		// System.Boolean XLua.ObjectTranslator/<>c::<getDelegate>b__1737_0(System.Reflection.MethodInfo)
 		// System.Void System.Func`2::.ctor(System.Object,System.IntPtr)
 		// System.Boolean System.Reflection.MethodBase::get_IsConstructor()
 		// System.Boolean XLua.Utils::IsParamsMatch(System.Reflection.MethodInfo,System.Reflection.MethodInfo)
-		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1747_1::.ctor()
-		// System.Delegate XLua.ObjectTranslator/<>c__DisplayClass1747_1::<getDelegate>b__1(XLua.DelegateBridgeBase)
+		// System.Void XLua.ObjectTranslator/<>c__DisplayClass1737_1::.ctor()
+		// System.Delegate XLua.ObjectTranslator/<>c__DisplayClass1737_1::<getDelegate>b__1(XLua.DelegateBridgeBase)
 		// System.Func`2<XLua.DelegateBridgeBase,System.Delegate> XLua.ObjectTranslator::getCreatorUsingGeneric(XLua.DelegateBridgeBase,System.Type,System.Reflection.MethodInfo)
 		// TResult System.Func`2::Invoke(T)
 		// System.Void System.ArgumentException::.ctor(System.String)
