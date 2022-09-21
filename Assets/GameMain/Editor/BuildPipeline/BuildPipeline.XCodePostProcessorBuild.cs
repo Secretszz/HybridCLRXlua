@@ -1,16 +1,18 @@
-using System;
-using System.Collections.Generic;
 using System.IO;
-using HybridCLR.Editor;
+using System.Text;
 using UnityEditor;
 using UnityEditor.Callbacks;
-using UnityEditor.iOS.Xcode;
 using UnityEngine;
+
+#if UNITY_IPHONE
+using UnityEditor.iOS.Xcode;
+#endif
 
 namespace GameMain.Editor.BuildPipeline
 {
     public partial class BuildPipeline
     {
+#if UNITY_IPHONE
         [PostProcessBuild(88)]
         public static void OnPostProcessBuild(BuildTarget target, string targetPath)
         {
@@ -30,12 +32,17 @@ namespace GameMain.Editor.BuildPipeline
 
             var shellName = "PreBuildIl2CPP";
             var shellPath = "";
-            var shellScript = "echo PreBuildIl2CPP";
-
-            var sGuid = proj.AddShellScriptBuildPhase(targetGuid, shellName, shellPath, shellScript);
+            var sbShellScript = new StringBuilder();
+            sbShellScript.AppendLine("echo PreBuildIl2CPP Start");
+            sbShellScript.AppendLine("cd ../HybridCLRData/iosBuild/");
+            sbShellScript.AppendLine("sh build_libil2cpp.sh");
+            sbShellScript.AppendLine("cp \"build/libil2cpp.a\" \"$(PROJECT_DIR)/Libraries/libil2cpp.a\"");
+            sbShellScript.AppendLine("echo PreBuildIl2CPP Finished");
+            var sGuid = proj.InsertShellScriptBuildPhase(0, targetGuid, shellName, shellPath, sbShellScript.ToString());
             Debug.Log($"[BuildPipeline::OnPostProcessBuild] AddShellScriptBuildPhase:{sGuid}");
 
             proj.WriteToFile(projPath);
         }
+#endif
     }
 }
