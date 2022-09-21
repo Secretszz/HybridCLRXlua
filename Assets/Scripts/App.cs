@@ -56,7 +56,7 @@ namespace HotFix
             Debug.Log($"[App::RunLua] LuaEnvUtil.Reset");
             if (LuaEnvUtil.Global == null)
             {
-                LuaEnvUtil.Reset("", null);
+                LuaEnvUtil.Reset("", LuaCache.LoadLua);
             }
 
             yield return GameRoot.Instance.LoadData("lua.bytes", "lua", scripts =>
@@ -88,8 +88,14 @@ namespace HotFix
             Object.DontDestroyOnLoad(go);
 
 
+            GameRoot.Instance.StartCoroutine(RunLua(() =>
+            {
+                Debug.Log("[App::Main] End");
 
-            GameRoot.Instance.StartCoroutine(RunLua(() => { Debug.Log("[App::Main] End"); }));
+                GameMain.Scripts.Performance.Performance.Call(GameRoot.Instance.gameObject,
+                    "[PerformanceHotFixCallAOT]\t\t\t");
+                Performance.Performance.Call(GameRoot.Instance.gameObject);
+            }));
         }
     }
 }

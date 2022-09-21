@@ -37,5 +37,15 @@ namespace HotFix.Utils
         {
             DictCustomCache.Clear();
         }
+
+        public static byte[] LoadLua(ref string fileName)
+        {
+            if (!fileName.EndsWith(".lua.txt"))
+            {
+                fileName = fileName + ".lua.txt";
+            }
+
+            return Get(fileName);
+        }
     }
 }

@@ -11,6 +11,7 @@ namespace GameMain.Scripts
         {
             Instance = this;
 
+            Performance.Performance.Call(gameObject);
             yield return LoadGameDll();
             yield return RunDll();
         }
