@@ -20,7 +20,7 @@ namespace GameMain.Editor.BuildPipeline
         {
             GenerateScripts(target, false);
 
-            var srcPath = "";
+            var srcPath = rootPath;
             if (string.IsNullOrEmpty(rootPath))
             {
                 srcPath = $"{SettingsUtil.ProjectDir}/Temp/StagingArea/Data/StreamingAssets";
