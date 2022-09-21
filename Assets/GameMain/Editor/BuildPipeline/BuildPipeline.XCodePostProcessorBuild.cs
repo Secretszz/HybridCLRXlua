@@ -28,7 +28,7 @@ namespace GameMain.Editor.BuildPipeline
             var proj = new PBXProject();
             proj.ReadFromFile(projPath);
 
-            var targetGuid = proj.GetUnityMainTargetGuid();
+            var targetGuid = proj.GetUnityFrameworkTargetGuid();
 
             var shellName = "PreBuildIl2CPP";
             var shellPath = "";
