@@ -13,6 +13,7 @@ namespace GameMain.Editor.BuildPipeline
 {
     public partial class BuildPipeline
     {
+#if UNITY_IPHONE
         private static void EnableFileSharing(string targetPath)
         {
             var plistPath = targetPath + "/Info.plist";
@@ -32,7 +33,6 @@ namespace GameMain.Editor.BuildPipeline
             File.WriteAllText(plistPath, plist.WriteToString());
         }
 
-#if UNITY_IPHONE
         [PostProcessBuild(88)]
         private static void OnPostProcessBuild(BuildTarget target, string targetPath)
         {

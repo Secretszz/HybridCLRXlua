@@ -55,12 +55,13 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void Prepare()
         {
+            GenerateDllActiveBuildTarget();
+            
             SettingsUtil.GlobalSettings.ReversePInvokeWrapperCount = (int) (GetPInvokeMethodCount() * 1.5f);
             ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
-            AOTReferenceGeneratorCommand.GenerateAOTGenericReference();
-            MethodBridgeGeneratorCommand.GenerateMethodBridge();
+            AOTReferenceGeneratorCommand.GenerateAOTGenericReference(false);
+            MethodBridgeGeneratorCommand.GenerateMethodBridge(false);
     
-            GenerateDllActiveBuildTarget();
             BuildSceneAssetBundleActiveBuildTarget();
         }
 

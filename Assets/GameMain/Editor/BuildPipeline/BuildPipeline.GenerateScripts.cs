@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.IO;
 using GameMain.Utils;
 using HybridCLR.Editor;
+using HybridCLR.Editor.Commands;
 using UnityEditor;
 using UnityEngine;
 
@@ -86,7 +87,7 @@ namespace GameMain.Editor.BuildPipeline
             var hotDllSrcDir = SettingsUtil.GetHotFixDllsOutputDirByTarget(target);
             if (compileDll)
             {
-                CompileDll(hotDllSrcDir, target);
+                CompileDllCommand.CompileDll(target);
             }
 
             Generate(hotDllSrcDir, "hotfix.bytes", "hotfix", SettingsUtil.HotUpdateAssemblyFiles);
