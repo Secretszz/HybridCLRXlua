@@ -23,12 +23,7 @@ namespace GameMain.Editor.BuildPipeline
             var srcPath = "";
             if (string.IsNullOrEmpty(rootPath))
             {
-                srcPath =
-                    $"{SettingsUtil.ProjectDir}/Temp/StagingArea/Data/{(target == BuildTarget.iOS ? "Raw" : "StreamingAssets")}";
-            }
-            else
-            {
-                srcPath = rootPath + "/src/main/assets/";
+                srcPath = $"{SettingsUtil.ProjectDir}/Temp/StagingArea/Data/StreamingAssets";
             }
 
             var streamingPath = Path.GetFullPath(srcPath).Replace('\\', '/');

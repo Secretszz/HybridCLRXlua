@@ -21,7 +21,7 @@ namespace GameMain.Editor.BuildPipeline
         public override void OnPostGenerateGradleAndroidProject(string path)
         {
 #if UNITY_ANDROID
-            PostStreamingData(BuildTarget.Android, path);
+            PostStreamingData(BuildTarget.Android, path + "/src/main/assets/");
 #endif
         }
 
