@@ -56,6 +56,8 @@ namespace GameMain.Editor.BuildPipeline
             var shellPath = "";
             var sbShellScript = new StringBuilder();
             sbShellScript.AppendLine("echo PreBuildIl2CPP Start");
+            sbShellScript.AppendLine("export CMAKE_ROOT=/Applications/CMake.app/Contents/bin");
+            sbShellScript.AppendLine("export PATH=$CMAKE_ROOT:$PATH");
             sbShellScript.AppendLine("cd ../HybridCLRData/iosBuild/");
             sbShellScript.AppendLine("sh build_libil2cpp.sh");
             sbShellScript.AppendLine("cp build/libil2cpp.a $PROJECT_DIR/Libraries/libil2cpp.a");
