@@ -28,6 +28,8 @@ namespace GameMain.Editor.BuildPipeline
         public override void OnBeforeConvertRun(BuildReport report, Il2CppBuildPipelineData data)
         {
             CopyBuildToolsPath();
+
+            GenerateDllActiveBuildTarget();
 #if !UNITY_ANDROID && !UNITY_IPHONE
             PostStreamingData(data.target);
 #endif

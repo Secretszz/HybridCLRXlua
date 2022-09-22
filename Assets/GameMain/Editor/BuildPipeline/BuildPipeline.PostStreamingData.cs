@@ -18,8 +18,6 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void PostStreamingData(BuildTarget target, string rootPath = null)
         {
-            GenerateScripts(target, false);
-
             var srcPath = rootPath;
             if (string.IsNullOrEmpty(rootPath))
             {
