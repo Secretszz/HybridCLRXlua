@@ -31,3 +31,4 @@
 .vscode
 
 /HybridCLRData
+/Assets/GameMain/Scripts/HybridCLR/AOTGenericReferences.cs
