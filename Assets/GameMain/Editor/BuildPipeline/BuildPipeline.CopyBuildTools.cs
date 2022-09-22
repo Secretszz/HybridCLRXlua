@@ -17,6 +17,7 @@ namespace GameMain.Editor.BuildPipeline
         //为非标准版本准备的，比如在Unity2020.3.3上编译，如果不使用相应版本的资源，就会导致编译失败（可能是xlua使用了比较复杂的用法）
         private static void CopyBuildToolsPath()
         {
+            return;
             var src = Path.Combine(EditorApplication.applicationContentsPath, "il2cpp", "build");
             src = Path.GetFullPath(src).Replace('\\', '/');
             if (!Directory.Exists(src))
