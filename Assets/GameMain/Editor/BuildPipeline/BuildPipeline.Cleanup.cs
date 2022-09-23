@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using HybridCLR.Editor;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
 
@@ -34,6 +35,13 @@ namespace GameMain.Editor.BuildPipeline
 
                 Directory.Delete(tmp, true);
                 Debug.Log($"[BuildPipeline:Cleanup] delete {tmp}");
+            }
+
+            var tmpStagingArea = Path.Combine(SettingsUtil.ProjectDir, "Temp/StagingArea");
+            if (Directory.Exists(tmpStagingArea))
+            {
+                Directory.Delete(tmpStagingArea, true);
+                Debug.Log($"[BuildPipeline:Cleanup] delete {tmpStagingArea}");
             }
         }
     }
