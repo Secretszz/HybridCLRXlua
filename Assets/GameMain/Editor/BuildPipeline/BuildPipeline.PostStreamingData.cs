@@ -25,7 +25,7 @@ namespace GameMain.Editor.BuildPipeline
             }
 
             var streamingPath = Path.GetFullPath(srcPath).Replace('\\', '/');
-            if (streamingPath.EndsWith("/"))
+            if (!streamingPath.EndsWith("/"))
             {
                 streamingPath = streamingPath + "/";
             }

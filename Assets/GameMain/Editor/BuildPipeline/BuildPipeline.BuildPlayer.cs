@@ -56,12 +56,12 @@ namespace GameMain.Editor.BuildPipeline
         private static void Prepare()
         {
             GenerateDllActiveBuildTarget();
-            
+
             SettingsUtil.GlobalSettings.ReversePInvokeWrapperCount = (int) (GetPInvokeMethodCount() * 1.5f);
             ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
             AOTReferenceGeneratorCommand.GenerateAOTGenericReference(false);
             MethodBridgeGeneratorCommand.GenerateMethodBridge(false);
-    
+
             BuildSceneAssetBundleActiveBuildTarget();
         }
 
@@ -108,8 +108,6 @@ namespace GameMain.Editor.BuildPipeline
                 throw new Exception($"[BuildPipeline::Build_Win64] 请先切到pc平台再打包");
             }
 
-            Prepare();
-
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Win64";
             var location = $"{outputPath}/HybridCLRXLua.exe";
 
@@ -138,8 +136,6 @@ namespace GameMain.Editor.BuildPipeline
             {
                 throw new Exception($"[BuildPipeline::Build_Android] 请先切到Android平台再打包");
             }
-
-            Prepare();
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Android/";
             var location = outputPath + "/HybridCLRXLua.apk";
@@ -170,8 +166,6 @@ namespace GameMain.Editor.BuildPipeline
                 throw new Exception($"[BuildPipeline::Build_MacOSX] 请先切到Mac平台再打包");
             }
 
-            Prepare();
-
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-MacOSX";
             var location = $"{outputPath}/HybridCLRXLua.app";
 
@@ -200,8 +194,6 @@ namespace GameMain.Editor.BuildPipeline
             {
                 throw new Exception($"[BuildPipeline::Build_iOS] 请先切到iOS平台再打包");
             }
-
-            Prepare();
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-iOS/";
             Debug.Log($"[BuildPipeline::Build_iOS] BuildPlayer");

@@ -16,6 +16,8 @@ namespace GameMain.Editor.BuildPipeline
         public override void OnPreprocessBuild(BuildReport report)
         {
             Cleanup();
+
+            Prepare();
         }
 
         public override void OnPostGenerateGradleAndroidProject(string path)
