@@ -46,11 +46,22 @@ namespace HotFix
 #endif
         }
 
-        private static IEnumerator RunLua(Action callbcak)
+        private static IEnumerator RunLua(Action callback)
         {
             Debug.Log($"[App::RunLua]");
+            bool dataLoaded;
 #if !UNITY_EDITOR
-            yield return GameRoot.Instance.LoadData("base.bytes", "base", LoadMetadataForAotAssembly);
+            dataLoaded = false;
+            GameRoot.Instance.LoadData("base.bytes", "base", res =>
+            {
+                dataLoaded = true;
+                res ??= new Dictionary<string, byte[]>();
+                LoadMetadataForAotAssembly(res);
+            });
+            while (!dataLoaded)
+            {
+                yield return null;
+            }
 #endif
             LuaCache.Clear();
             Debug.Log($"[App::RunLua] LuaEnvUtil.Reset");
@@ -59,14 +70,20 @@ namespace HotFix
                 LuaEnvUtil.Reset("", LuaCache.LoadLua);
             }
 
-            yield return GameRoot.Instance.LoadData("lua.bytes", "lua", scripts =>
+            dataLoaded = false;
+            GameRoot.Instance.LoadData("lua.bytes", "lua", scripts =>
             {
+                dataLoaded = true;
                 scripts ??= new Dictionary<string, byte[]>();
                 foreach (var kv in scripts)
                 {
                     LuaCache.Set(kv.Key, kv.Value);
                 }
             });
+            while (!dataLoaded)
+            {
+                yield return null;
+            }
 
             var code = LuaCache.Get("Launcher.lua.txt");
             if (code == null)
@@ -77,7 +94,7 @@ namespace HotFix
 
             LuaEnvUtil.DoString(code);
 
-            callbcak?.Invoke();
+            callback?.Invoke();
         }
 
         public static void Main()
@@ -88,13 +105,7 @@ namespace HotFix
             Object.DontDestroyOnLoad(go);
 
 
-            GameRoot.Instance.StartCoroutine(RunLua(() =>
-            {
-                Debug.Log("[App::Main] End");
-
-                GameMain.Scripts.Performance.Performance.Call("[PerformanceHotFixCallAOT]\t");
-                Performance.Performance.Call("[PerformanceHotFix]\t\t");
-            }));
+            GameRoot.Instance.StartCoroutine(RunLua(() => { Debug.Log("[App::Main] End"); }));
         }
     }
 }

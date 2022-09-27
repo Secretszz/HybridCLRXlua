@@ -155,7 +155,7 @@ namespace GameMain.Scripts.Performance
             return (float) ((double) sw.ElapsedTicks / 10000);
         }
 
-        public static void Call(string tag = "[PerformanceAOT]\t")
+        public static string Call(string tag = "[PerformanceAOT]\t")
         {
             var sb = new StringBuilder();
             foreach (var kv in STestAction)
@@ -163,7 +163,7 @@ namespace GameMain.Scripts.Performance
                 sb.Append($"{kv.Key}:{CallFunc(kv.Key):F2}ms ");
             }
 
-            Debug.Log($"[Performance::Call]{tag} {sb}");
+            return $"{tag} {sb}";
         }
     }
 }

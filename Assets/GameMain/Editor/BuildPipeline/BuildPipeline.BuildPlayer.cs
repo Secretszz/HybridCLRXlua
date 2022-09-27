@@ -55,19 +55,17 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void Prepare()
         {
-            GenerateDllActiveBuildTarget();
-
             SettingsUtil.GlobalSettings.ReversePInvokeWrapperCount = (int) (GetPInvokeMethodCount() * 1.5f);
             ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
             AOTReferenceGeneratorCommand.GenerateAOTGenericReference(false);
             MethodBridgeGeneratorCommand.GenerateMethodBridge(false);
-
-            BuildSceneAssetBundleActiveBuildTarget();
         }
 
         [MenuItem("HybridCLRxLua/Export/ActiveBuildTarget", false, 102)]
         private static void Build_ActiveBuild()
         {
+            BuildAssetBundleActiveBuildTarget();
+
             switch (EditorUserBuildSettings.activeBuildTarget)
             {
                 case BuildTarget.Android:

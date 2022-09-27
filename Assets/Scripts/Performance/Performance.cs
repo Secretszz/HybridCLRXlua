@@ -156,7 +156,7 @@ namespace HotFix.Performance
             return (float) ((double) sw.ElapsedTicks / 10000);
         }
 
-        public static void Call(string tag = "[PerformanceHotFix]\t")
+        public static string Call(string tag = "[PerformanceHotFix]\t")
         {
             var sb = new StringBuilder();
             foreach (var kv in STestAction)
@@ -164,7 +164,7 @@ namespace HotFix.Performance
                 sb.Append($"{kv.Key}:{CallFunc(kv.Key):F2}ms ");
             }
 
-            Debug.Log($"[Performance::Call]{tag} {sb}");
+            return $"{tag} {sb}";
         }
     }
 }

@@ -10,7 +10,7 @@ namespace GameMain.Scripts
 {
     public partial class GameRoot
     {
-        public IEnumerator LoadData(string fileName, string password, Action<Dictionary<string, byte[]>> callback)
+        private IEnumerator ItorLoadData(string fileName, string password, Action<Dictionary<string, byte[]>> callback)
         {
             Debug.Log($"[GameRoot::LoadData] {fileName}");
             byte[] bytes = null;

@@ -11,7 +11,7 @@
 #define UNITY_CHANGE4
 #endif
 //use UNITY_CHANGE1 for unity older than "unity 5"
-//use UNITY_CHANGE2 for unity 5.0 -> 5.3 
+//use UNITY_CHANGE2 for unity 5.0 -> 5.3
 //use UNITY_CHANGE3 for unity 5.3 (fix for new SceneManger system)
 //use UNITY_CHANGE4 for unity 2018.3 (Networking system)
 
@@ -41,7 +41,7 @@ public class Images
 	public Texture2D dateImage;
 	public Texture2D showFpsImage;
 	public Texture2D infoImage;
-    public Texture2D saveLogsImage; 
+    public Texture2D saveLogsImage;
     public Texture2D searchImage;
     public Texture2D copyImage;
     public Texture2D closeImage;
@@ -67,9 +67,9 @@ public class Images
 //To use Reporter just create reporter from menu (Reporter->Create) at first scene your game start.
 //then set the ” Scrip execution order ” in (Edit -> Project Settings ) of Reporter.cs to be the highest.
 
-//Now to view logs all what you have to do is to make a circle gesture using your mouse (click and drag) 
+//Now to view logs all what you have to do is to make a circle gesture using your mouse (click and drag)
 //or your finger (touch and drag) on the screen to show all these logs
-//no coding is required 
+//no coding is required
 
 public class Reporter : MonoBehaviour
 {
@@ -146,6 +146,9 @@ public class Reporter : MonoBehaviour
 	[HideInInspector]
 	//show hide In Game Logs
 	public bool show = false;
+
+	public bool needShow = false;
+
 	//collapse logs
 	bool collapse;
 	//to decide if you want to clean logs for new loaded scene
@@ -409,7 +412,7 @@ public class Reporter : MonoBehaviour
 
 
 		currentView = (ReportView)PlayerPrefs.GetInt("Reporter_currentView", 1);
-		show = (PlayerPrefs.GetInt("Reporter_show") == 1) ? true : false;
+	//	show = (PlayerPrefs.GetInt("Reporter_show") == 1) ? true : false;
 		collapse = (PlayerPrefs.GetInt("Reporter_collapse") == 1) ? true : false;
 		clearOnNewSceneLoaded = (PlayerPrefs.GetInt("Reporter_clearOnNewSceneLoaded") == 1) ? true : false;
 		showTime = (PlayerPrefs.GetInt("Reporter_showTime") == 1) ? true : false;
@@ -438,7 +441,6 @@ public class Reporter : MonoBehaviour
 
 		Initialized = true;
 
-		show = true;
 		if (show) {
 			doShow();
 		}
@@ -481,7 +483,7 @@ public class Reporter : MonoBehaviour
 		barStyle.alignment = TextAnchor.MiddleCenter;
 		barStyle.margin = new RectOffset(1, 1, 1, 1);
 
-		//barStyle.padding = new RectOffset(paddingX,paddingX,paddingY,paddingY); 
+		//barStyle.padding = new RectOffset(paddingX,paddingX,paddingY,paddingY);
 		//barStyle.wordWrap = true ;
 		barStyle.clipping = TextClipping.Clip;
 		barStyle.fontSize = (int)(size.y / 2);
@@ -1102,7 +1104,7 @@ public class Reporter : MonoBehaviour
         if (GUILayout.Button(infoContent, barStyle, GUILayout.Width(size.x * 2), GUILayout.Height(size.y * 2))) {
 			currentView = ReportView.Info;
 		}
-       
+
 
 
         GUILayout.FlexibleSpace();
@@ -1205,7 +1207,7 @@ public class Reporter : MonoBehaviour
 		int totalCount = currentLog.Count;
 		/*if( totalCount < 100 )
 			inGameLogsScrollerSkin.verticalScrollbarThumb.fixedHeight = 0;
-		else 
+		else
 			inGameLogsScrollerSkin.verticalScrollbarThumb.fixedHeight = 64;*/
 
 		totalVisibleCount = Mathf.Min(totalVisibleCount, totalCount - startIndex);
@@ -1821,6 +1823,7 @@ public class Reporter : MonoBehaviour
 
 	void doShow()
 	{
+		needShow = false;
 		show = true;
 		currentView = ReportView.Logs;
 		gameObject.AddComponent<ReporterGUI>();
@@ -1851,10 +1854,10 @@ public class Reporter : MonoBehaviour
 #endif
 
 		calculateStartIndex();
-		if (!show && isGestureDone()) {
+		if (!show && isGestureDone() || needShow)
+		{
 			doShow();
 		}
-
 
 		if (threadedLogs.Count > 0) {
 			lock (threadedLogs) {
@@ -1870,7 +1873,7 @@ public class Reporter : MonoBehaviour
 		float elapsed2 = Time.realtimeSinceStartup - lastUpdate2;
 		if (elapsed2 > 1) {
 			lastUpdate2 = Time.realtimeSinceStartup;
-			//be sure no body else take control of log 
+			//be sure no body else take control of log
 			Application.RegisterLogCallback (new Application.LogCallback (CaptureLog));
 			Application.RegisterLogCallbackThreaded (new Application.LogCallback (CaptureLogThread));
 		}
@@ -2065,11 +2068,11 @@ public class Reporter : MonoBehaviour
 		PlayerPrefs.Save();
 	}
 
-	//read build information 
+	//read build information
 	IEnumerator readInfo()
 	{
-		string prefFile = "build_info"; 
-		string url = prefFile; 
+		string prefFile = "build_info";
+		string url = prefFile;
 
 		if (prefFile.IndexOf("://") == -1) {
 			string streamingAssetsPath = Application.streamingAssetsPath;

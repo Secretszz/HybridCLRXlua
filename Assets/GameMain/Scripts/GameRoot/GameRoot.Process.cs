@@ -10,7 +10,7 @@ namespace GameMain.Scripts
         private IEnumerator LoadGameDll()
         {
             Debug.Log("[GameRoot::LoadGameDll] Start");
-            yield return LoadData("hotfix.bytes", "hotfix", dict =>
+            yield return ItorLoadData("hotfix.bytes", "hotfix", dict =>
             {
                 if (dict == null)
                 {

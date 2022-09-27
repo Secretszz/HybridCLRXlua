@@ -9,7 +9,8 @@ local function run()
         go.gameObject:AddComponent(typeof(CS.HotFix.Utils.Fps))
     end
     print("<color=#FF0000>结束LUA执行流程</color>")
-    require("Performance/Performance.lua.txt")
+
+    require("TestPanel")
 end
 
 run()

@@ -8,7 +8,7 @@ namespace GameMain.Scripts
 {
     public partial class GameRoot
     {
-        public IEnumerator LoadAssetBundle(string abName, Action<AssetBundle> callback)
+        private IEnumerator ItorLoadAssetBundle(string abName, Action<AssetBundle> callback)
         {
             Debug.Log("[GameRoot::LoadAssetBundle] Begin");
 
@@ -39,7 +39,6 @@ namespace GameMain.Scripts
 
             using var www = UnityWebRequestAssetBundle.GetAssetBundle(streamingPath);
             yield return www.SendWebRequest();
-
 #if UNITY_2020_1_OR_NEWER
             if (www.result != UnityWebRequest.Result.Success)
             {
@@ -56,7 +55,6 @@ namespace GameMain.Scripts
             }
 #endif
             ab = ((DownloadHandlerAssetBundle) www.downloadHandler)?.assetBundle;
-
             var abTips = ab == null ? "null" : "not null";
             Debug.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle OK, AssetBundle is {abTips}");
 
