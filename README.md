@@ -47,6 +47,9 @@ xLua在功能、性能、易用性都有不少突破，这几方面分别最具�
 ## 后续计划
 - 与官方同步版本
 - 提升性能
+
+## 性能测试
+- 性能测试的结论请看[这里](https://www.wolai.com/qEDw9QbvVpWgvRnPDAwVPW)
   
 ## 问题及FAQ
 - 请熟读[HybridCLR常见问题](https://focus-creative-games.github.io/hybridclr/common_errors/)和[xLua常见问题](https://github.com/Tencent/xLua/blob/master/Assets/XLua/Doc/faq.md)。
