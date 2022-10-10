@@ -1,5 +1,7 @@
 using System;
 using System.IO;
+using System.Reflection;
+using UnityEngine;
 
 namespace GameMain.Utils
 {
@@ -46,6 +48,76 @@ namespace GameMain.Utils
             msOutput.Flush();
 
             return true;
+        }
+
+        public static void ResolveVolumeManager()
+        {
+            Debug.Log("[Utility::ReloadVolumeManager] Start");
+
+            var bindingFlags = BindingFlags.NonPublic | BindingFlags.Static;
+
+            #region 清理缓存的types
+
+            var coreUtilsType = Type.GetType("UnityEngine.Rendering.CoreUtils,Unity.RenderPipelines.Core.Runtime");
+            if (coreUtilsType == null)
+            {
+                Debug.Log("[Utility::ReloadVolumeManager] 无需处理CoreUtils,你可能不在URP环境下");
+                return;
+            }
+
+            coreUtilsType.GetField("m_AssemblyTypes", bindingFlags)?.SetValue(null, null);
+
+            #endregion
+
+            #region VolumeManager处理
+
+            var volumeMgrType = Type.GetType("UnityEngine.Rendering.VolumeManager,Unity.RenderPipelines.Core.Runtime");
+            if (volumeMgrType == null)
+            {
+                Debug.Log("[Utility::ReloadVolumeManager] 无需处理VolumeManager,你可能不在URP环境下");
+                return;
+            }
+
+            bindingFlags = BindingFlags.Public | BindingFlags.Static;
+            var mgrInstanceField = volumeMgrType.GetProperty("instance", bindingFlags);
+            if (mgrInstanceField == null)
+            {
+                Debug.LogError("[Utility::ReloadVolumeManager] 无法找到VolumeManager的instance");
+                return;
+            }
+
+            var mgrInstance = mgrInstanceField.GetValue(null);
+            bindingFlags = BindingFlags.NonPublic | BindingFlags.Instance;
+            var reloadBaseTypesMethod = volumeMgrType.GetMethod("ReloadBaseTypes", bindingFlags);
+            if (reloadBaseTypesMethod == null)
+            {
+                Debug.Log($"[Utility::ReloadVolumeManager] reloadBaseTypesMethod is null");
+                return;
+            }
+
+            // Mgr的stack重置
+            bindingFlags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance;
+            var stackProperty = volumeMgrType.GetProperty("stack", bindingFlags);
+            if (stackProperty == null)
+            {
+                Debug.Log($"[Utility::ReloadVolumeManager] stackProperty is null");
+                return;
+            }
+
+            bindingFlags = BindingFlags.Public | BindingFlags.Instance;
+            var createStackMethod = volumeMgrType.GetMethod("CreateStack", bindingFlags);
+            if (createStackMethod == null)
+            {
+                Debug.LogError("[Utility::ReloadVolumeManager] 无法找到VolumeManager的CreateStack方法");
+                return;
+            }
+
+            reloadBaseTypesMethod.Invoke(mgrInstance, null);
+            stackProperty.SetValue(mgrInstance, createStackMethod.Invoke(mgrInstance, null));
+
+            #endregion
+
+            Debug.Log($"[Utility::ReloadVolumeManager] Finished ");
         }
     }
 }

@@ -104,6 +104,7 @@ namespace HotFix
             var go = new GameObject("HotFixMain");
             Object.DontDestroyOnLoad(go);
 
+            GameMain.Utils.Utility.ResolveVolumeManager();
 
             GameRoot.Instance.StartCoroutine(RunLua(() => { Debug.Log("[App::Main] End"); }));
         }
