@@ -55,7 +55,7 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void Prepare()
         {
-            SettingsUtil.GlobalSettings.ReversePInvokeWrapperCount = (int) (GetPInvokeMethodCount() * 1.5f);
+            SettingsUtil.HybridCLRSettings.ReversePInvokeWrapperCount = (int) (GetPInvokeMethodCount() * 1.5f);
             ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
             AOTReferenceGeneratorCommand.GenerateAOTGenericReference(false);
             MethodBridgeGeneratorCommand.GenerateMethodBridge(false);

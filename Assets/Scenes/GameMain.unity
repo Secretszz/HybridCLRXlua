@@ -647,6 +647,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   show: 0
+  needShow: 0
   UserData: 
   fps: 0
   fpsText: 

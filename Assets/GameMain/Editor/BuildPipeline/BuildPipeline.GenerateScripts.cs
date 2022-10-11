@@ -56,7 +56,7 @@ namespace GameMain.Editor.BuildPipeline
                 {
                     filePath += ".dll";
                 }
-                
+
                 if (!File.Exists(filePath))
                 {
                     Debug.Log($"[BuildPipeline::GenerateScripts]文件{filePath}不存在!");
@@ -84,7 +84,7 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void GenerateScripts(BuildTarget target, bool compileDll = true)
         {
-            var hotDllSrcDir = SettingsUtil.GetHotFixDllsOutputDirByTarget(target);
+            var hotDllSrcDir = SettingsUtil.GetHotUpdateDllsOutputDirByTarget(target);
             if (compileDll)
             {
                 CompileDllCommand.CompileDll(target);
