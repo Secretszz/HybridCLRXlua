@@ -630,7 +630,7 @@ namespace XLua
                     LuaAPI.lua_pop(L, 1); /* pop result */
                 }
 
-                Debug.Log(sb.ToString());
+                GameMain.Utils.SimpleLog.Log(sb.ToString());
                 return 0;
             }
             catch (System.Exception e)

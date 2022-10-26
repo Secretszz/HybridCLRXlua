@@ -38,7 +38,7 @@ namespace GameMain.Editor.BuildPipeline
         {
             if (target != BuildTarget.iOS)
             {
-                Debug.LogWarning("[BuildPipeline::OnPostProcessBuild]" +
+                GameMain.Utils.SimpleLog.LogWarning("[BuildPipeline::OnPostProcessBuild]" +
                                  "Target is not iPhone. XCodePostProcess will not run");
                 return;
             }
@@ -63,7 +63,7 @@ namespace GameMain.Editor.BuildPipeline
             sbShellScript.AppendLine("cp build/libil2cpp.a $PROJECT_DIR/Libraries/libil2cpp.a");
             sbShellScript.AppendLine("echo PreBuildIl2CPP Finished");
             var sGuid = proj.InsertShellScriptBuildPhase(0, targetGuid, shellName, shellPath, sbShellScript.ToString());
-            Debug.Log($"[BuildPipeline::OnPostProcessBuild] AddShellScriptBuildPhase:{sGuid}");
+            GameMain.Utils.SimpleLog.Log($"[BuildPipeline::OnPostProcessBuild] AddShellScriptBuildPhase:{sGuid}");
 
             proj.WriteToFile(projPath);
 

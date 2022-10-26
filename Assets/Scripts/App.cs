@@ -1,76 +1,26 @@
 using System;
-using HybridCLR;
 using System.Collections;
 using System.Collections.Generic;
 using GameMain.Scripts;
 using HotFix.Utils;
 using UnityEngine;
-using Debug = UnityEngine.Debug;
 using Object = UnityEngine.Object;
 
 namespace HotFix
 {
     public class App
     {
-        private static unsafe void LoadMetadataForAotAssembly(Dictionary<string, byte[]> dllBytes)
-        {
-#if !UNITY_EDITOR
-            dllBytes ??= new Dictionary<string, byte[]>();
-
-            Debug.Log($"[App::LoadMetadataForAotAssembly] Count:{dllBytes.Count}");
-            foreach (var dll in dllBytes)
-            {
-                Debug.Log($"[App::LoadMetadataForAotAssembly] load {dll.Key}");
-
-                fixed (byte* ptr = dll.Value)
-                {
-                    var iPtr = (IntPtr) ptr;
-                    var len = dll.Value.Length;
-                    try
-                    {
-                        var err = (LoadImageErrorCode) RuntimeApi.LoadMetadataForAOTAssembly(iPtr, len);
-                        if (err != LoadImageErrorCode.OK)
-                        {
-                            Debug.Log($"[App::LoadMetadataForAotAssembly] load {dll.Key} ret:{err}");
-                        }
-                    }
-                    catch (Exception ex)
-                    {
-                        Debug.Log($"[App::LoadMetadataForAotAssembly] load {dll.Key} exception");
-                        Debug.LogException(ex);
-                    }
-                }
-            }
-
-            Debug.Log($"[App::LoadMetadataForAotAssembly] finished!");
-#endif
-        }
-
         private static IEnumerator RunLua(Action callback)
         {
-            Debug.Log($"[App::RunLua]");
-            bool dataLoaded;
-#if !UNITY_EDITOR
-            dataLoaded = false;
-            GameRoot.Instance.LoadData("base.bytes", "base", res =>
-            {
-                dataLoaded = true;
-                res ??= new Dictionary<string, byte[]>();
-                LoadMetadataForAotAssembly(res);
-            });
-            while (!dataLoaded)
-            {
-                yield return null;
-            }
-#endif
+            GameMain.Utils.SimpleLog.Log($"[App::RunLua]");
             LuaCache.Clear();
-            Debug.Log($"[App::RunLua] LuaEnvUtil.Reset");
+            GameMain.Utils.SimpleLog.Log($"[App::RunLua] LuaEnvUtil.Reset");
             if (LuaEnvUtil.Global == null)
             {
                 LuaEnvUtil.Reset("", LuaCache.LoadLua);
             }
 
-            dataLoaded = false;
+            var dataLoaded = false;
             GameRoot.Instance.LoadData("lua.bytes", "lua", scripts =>
             {
                 dataLoaded = true;
@@ -88,7 +38,7 @@ namespace HotFix
             var code = LuaCache.Get("Launcher.lua.txt");
             if (code == null)
             {
-                Debug.Log($"[App::RunLua] code is empty");
+                GameMain.Utils.SimpleLog.Log($"[App::RunLua] code is empty");
                 yield break;
             }
 
@@ -99,14 +49,14 @@ namespace HotFix
 
         public static void Main()
         {
-            Debug.Log("[App::Main] Begin");
+            GameMain.Utils.SimpleLog.Log("[App::Main] Begin");
 
             var go = new GameObject("HotFixMain");
             Object.DontDestroyOnLoad(go);
 
             GameMain.Utils.Utility.ResolveVolumeManager();
 
-            GameRoot.Instance.StartCoroutine(RunLua(() => { Debug.Log("[App::Main] End"); }));
+            GameRoot.Instance.StartCoroutine(RunLua(() => { GameMain.Utils.SimpleLog.Log("[App::Main] End"); }));
         }
     }
 }

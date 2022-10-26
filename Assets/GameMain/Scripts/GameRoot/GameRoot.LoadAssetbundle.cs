@@ -10,14 +10,14 @@ namespace GameMain.Scripts
     {
         private IEnumerator ItorLoadAssetBundle(string abName, Action<AssetBundle> callback)
         {
-            Debug.Log("[GameRoot::LoadAssetBundle] Begin");
+            GameMain.Utils.SimpleLog.Log("[GameRoot::LoadAssetBundle] Begin");
 
             AssetBundle ab = null;
 
             var writablePath = Path.Combine(Application.persistentDataPath, abName).Replace('\\', '/');
             if (File.Exists(writablePath))
             {
-                Debug.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle from {writablePath}");
+                GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle from {writablePath}");
                 var loadFileAsync = AssetBundle.LoadFromFileAsync(writablePath);
                 yield return loadFileAsync;
 
@@ -35,28 +35,28 @@ namespace GameMain.Scripts
                 streamingPath = "file://" + streamingPath;
             }
 
-            Debug.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle from {streamingPath}");
+            GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle from {streamingPath}");
 
             using var www = UnityWebRequestAssetBundle.GetAssetBundle(streamingPath);
             yield return www.SendWebRequest();
 #if UNITY_2020_1_OR_NEWER
             if (www.result != UnityWebRequest.Result.Success)
             {
-                Debug.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle from {streamingPath} error:{www.error}");
+                GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle from {streamingPath} error:{www.error}");
                 callback?.Invoke(ab);
                 yield break;
             }
 #else
             if (www.isHttpError || www.isNetworkError)
             {
-                Debug.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle from {streamingPath} error:{www.error}");
+                GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle from {streamingPath} error:{www.error}");
                 callback?.Invoke(ab);
                 yield break;
             }
 #endif
             ab = ((DownloadHandlerAssetBundle) www.downloadHandler)?.assetBundle;
             var abTips = ab == null ? "null" : "not null";
-            Debug.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle OK, AssetBundle is {abTips}");
+            GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadAssetBundle] LoadAssetBundle OK, AssetBundle is {abTips}");
 
             callback?.Invoke(ab);
         }

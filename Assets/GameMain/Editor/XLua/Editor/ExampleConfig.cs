@@ -28,22 +28,22 @@ public static class ExampleConfig
         "SkeletonRenderer","ParticleSystemRenderer", "BlendModeMaterials", "SpineSpriteAtlasAsset", "AssetManager.",
         "SkeletonDataCompatibility", "UMP.", "SDKNativeAPI", "ThridPart_Reporter", "GamepadSpeakerOutputType",
         "MikuLuaProfiler.", "InputManagerEntry", "ICSharpCode.SharpZipLib", "UnusedInXLua", "SevenZip",
-        "SpriteTileMode", "Cinemachine", "PlayerLoop", "ClusterSerialization", "LightingSettings", "CurvyConnection", 
-        "HideInInspector", "ExecuteInEditMode", "AddComponentMenu", "ContextMenu", "RequireComponent", 
+        "SpriteTileMode", "Cinemachine", "PlayerLoop", "ClusterSerialization", "LightingSettings", "CurvyConnection",
+        "HideInInspector", "ExecuteInEditMode", "AddComponentMenu", "ContextMenu", "RequireComponent",
         "DisallowMultipleComponent", "SerializeField", "AssemblyIsEditorAssembly", "Attribute", "Types",
         "UnitySurrogateSelector", "TrackedReference", "TypeInferenceRules", "FFTWindow", "RPC", "MasterServer",
-        "BitStream", "HostData", "ConnectionTesterStatus", "GUI", "EventType", "EventModifiers", "FontStyle", 
+        "BitStream", "HostData", "ConnectionTesterStatus", "GUI", "EventType", "EventModifiers", "FontStyle",
         "TextAlignment", "TextEditor", "TextEditorDblClickSnapping", "TextGenerator", "TextClipping", "Gizmos",
         "ADBannerView", "ADInterstitialAd", "Android", "Tizen", "jvalue", "Windows", "Flash", "AOT", "iOS",
         "CalendarIdentifier", "CalendarUnit", "CalendarUnit", "ClusterInput", "FullScreenMovieControlMode",
         "Apple", "Handheld", "LocalNotification", "NotificationServices", "RemoteNotificationType", "Motion",
-        "FullScreenMovieScalingMode", "SamsungTV", "TextureCompressionQuality", "TouchScreenKeyboardType", 
-        "TouchScreenKeyboard", "UnityEngineInternal", "Terrain", "Tree", "SplatPrototype", "DetailPrototype", 
-        "DetailRenderMode", "MeshSubsetCombineUtility", "Social", "Enumerator", "SendMouseEvents", "Cursor", 
-        "ActionScript", "SimpleJson.Reflection", "CoroutineTween", "GraphicRebuildTracker", "Advertisements", 
+        "FullScreenMovieScalingMode", "SamsungTV", "TextureCompressionQuality", "TouchScreenKeyboardType",
+        "TouchScreenKeyboard", "UnityEngineInternal", "Terrain", "Tree", "SplatPrototype", "DetailPrototype",
+        "DetailRenderMode", "MeshSubsetCombineUtility", "Social", "Enumerator", "SendMouseEvents", "Cursor",
+        "ActionScript", "SimpleJson.Reflection", "CoroutineTween", "GraphicRebuildTracker", "Advertisements",
         "UnityEditor", "EventProvider",  "ClusterInput",  "UnityEngine.UI.ReflectionMethodsCache", "iPhone",
-        "WSA", "NativeLeakDetectionMode", "WWWAudioExtensions", "UnityEngine.Experimental", "ClusterNetwork", 
-        "ContextMenu", "ClusterInput", "EventProvider", "iPhoneUtils", "GraphicRebuildTracker", "AddComponentMenu", 
+        "WSA", "NativeLeakDetectionMode", "WWWAudioExtensions", "UnityEngine.Experimental", "ClusterNetwork",
+        "ContextMenu", "ClusterInput", "EventProvider", "iPhoneUtils", "GraphicRebuildTracker", "AddComponentMenu",
         "AssemblyIsEditorAssembly", "BeforeRenderOrderAttribute", "ColorUsageAttribute", "ContextMenuItemAttribute",
         "CreateAssetMenuAttribute", "CustomGridBrushAttribute", "DelayedAttribute", "DisallowMultipleComponent",
         "ExcludeFromObjectFactoryAttribute", "ExcludeFromPresetAttribute", "ExecuteAlways", "ExecuteInEditMode",
@@ -53,9 +53,9 @@ public static class ExampleConfig
         "WSA", "MultilineAttribute", "RangeAttribute", "RequireComponent", "RuntimeInitializeOnLoadMethodAttribute",
         "PropertyAttribute", "SerializeField", "SerializeReference", "SharedBetweenAnimatorsAttribute", "Ping",
         "SelectionBaseAttribute", "TextAreaAttribute", "TooltipAttribute", "UnityAPICompatibilityVersionAttribute",
-        "UnityEngineInternal", "DrivenRectTransformTracker", "LightProbeGroup", "Curvy.Generator", 
+        "UnityEngineInternal", "DrivenRectTransformTracker", "LightProbeGroup", "Curvy.Generator",
         "RemoteNotification", "MovieTexture", "NativeLeakDetection", "SpaceAttribute", "CurvyGizmoHelper",
-        "CloudStreaming", "AudioSource", 
+        "CloudStreaming", "AudioSource", "UnityEngine.Debug"
     };
 
     [CSharpCallLua]
@@ -153,7 +153,7 @@ public static class ExampleConfig
             {
                 return _luaCallCSharp;
             }
-            
+
             var basePath = il2cppManagedPath;
             if (!Directory.Exists(basePath))
             {

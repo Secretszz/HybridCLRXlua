@@ -42,7 +42,7 @@ namespace GameMain.Editor.BuildPipeline
 
             if (fileList.Count == 0)
             {
-                Debug.Log($"[BuildPipeline::GenerateScripts] {srcDir} filelist is empty!!! {name}");
+                GameMain.Utils.SimpleLog.Log($"[BuildPipeline::GenerateScripts] {srcDir} filelist is empty!!! {name}");
                 return;
             }
 
@@ -59,7 +59,7 @@ namespace GameMain.Editor.BuildPipeline
 
                 if (!File.Exists(filePath))
                 {
-                    Debug.Log($"[BuildPipeline::GenerateScripts]文件{filePath}不存在!");
+                    GameMain.Utils.SimpleLog.Log($"[BuildPipeline::GenerateScripts]文件{filePath}不存在!");
                     continue;
                 }
 
@@ -72,7 +72,7 @@ namespace GameMain.Editor.BuildPipeline
             using var output = new MemoryStream((int) ms.Length);
             if (!Utility.Compress(ms, output))
             {
-                Debug.LogError($"[BuildPipeline::GenerateScripts] {name}失败？？？？");
+                GameMain.Utils.SimpleLog.LogError($"[BuildPipeline::GenerateScripts] {name}失败？？？？");
                 return;
             }
 

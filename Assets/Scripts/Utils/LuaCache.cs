@@ -27,7 +27,7 @@ namespace HotFix.Utils
         {
             if (DictCustomCache.ContainsKey(strLuaName))
             {
-                Debug.Log($"[LuaCache::Set] {strLuaName} already exists!!!!");
+                GameMain.Utils.SimpleLog.Log($"[LuaCache::Set] {strLuaName} already exists!!!!");
             }
 
             DictCustomCache[strLuaName] = code;

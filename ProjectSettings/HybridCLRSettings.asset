@@ -17,9 +17,13 @@ MonoBehaviour:
   cloneFromGitee: 1
   hotUpdateAssemblyDefinitions: []
   hotUpdateAssemblies:
-  - Assembly-CSharp.dll
+  - Assembly-CSharp
+  preserveHotUpdateAssemblies: []
+  hotUpdateDllCompileOutputRootDir: HybridCLRData/HotUpdateDlls
+  strippedAOTDllOutputRootDir: HybridCLRData/AssembliesPostIl2CppStrip
+  patchAOTAssemblies: []
+  collectAssetReferenceTypes: 1
   outputLinkFile: GameMain/Scripts/HybridCLR/link.xml
   outputAOTGenericReferenceFile: GameMain/Scripts/HybridCLR/AOTGenericReferences.cs
   maxGenericReferenceIteration: 4
-  ReversePInvokeWrapperCount: 10
   maxMethodBridgeGenericIteration: 4

@@ -34,7 +34,7 @@ namespace GameMain.Utils
                 var dirName = Path.GetDirectoryName(file);
                 if (string.IsNullOrEmpty(dirName))
                 {
-                    Debug.Log($"[PathUtility]EnsureExistFileDirectory:{file} dirname is null");
+                    GameMain.Utils.SimpleLog.Log($"[PathUtility]EnsureExistFileDirectory:{file} dirname is null");
                     return;
                 }
 
@@ -42,8 +42,8 @@ namespace GameMain.Utils
             }
             catch (Exception ex)
             {
-                Debug.Log($"[PathUtility]EnsureExistFileDirectory:{file}");
-                Debug.LogException(ex);
+                GameMain.Utils.SimpleLog.Log($"[PathUtility]EnsureExistFileDirectory:{file}");
+                GameMain.Utils.SimpleLog.LogException(ex);
             }
         }
 
@@ -70,7 +70,7 @@ namespace GameMain.Utils
             var dirName = Path.GetDirectoryName(file);
             if (string.IsNullOrEmpty(dirName))
             {
-                Debug.Log($"[PathUtility]EnsureNotExistFileDirectory:{file} dirname is null");
+                GameMain.Utils.SimpleLog.Log($"[PathUtility]EnsureNotExistFileDirectory:{file} dirname is null");
                 return;
             }
 
@@ -125,7 +125,7 @@ namespace GameMain.Utils
             }
             catch (Exception e)
             {
-                Debug.LogException(e);
+                GameMain.Utils.SimpleLog.LogException(e);
             }
         }
     }

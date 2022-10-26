@@ -1,4 +1,7 @@
+using System;
 using System.Collections;
+using System.Collections.Generic;
+using HybridCLR;
 using UnityEngine;
 
 namespace GameMain.Scripts
@@ -9,47 +12,86 @@ namespace GameMain.Scripts
 
         private IEnumerator LoadGameDll()
         {
-            Debug.Log("[GameRoot::LoadGameDll] Start");
+            GameMain.Utils.SimpleLog.Log("[GameRoot::LoadGameDll] Start");
             yield return ItorLoadData("hotfix.bytes", "hotfix", dict =>
             {
                 if (dict == null)
                 {
-                    Debug.Log("[GameRoot::LoadGameDll] dict is null!");
+                    GameMain.Utils.SimpleLog.Log("[GameRoot::LoadGameDll] dict is null!");
                     return;
                 }
 
                 if (!dict.TryGetValue("Assembly-CSharp.dll", out var hotfixData))
                 {
-                    Debug.Log("[GameRoot::LoadGameDll] can't find Assembly-CSharp.dll!");
+                    GameMain.Utils.SimpleLog.Log("[GameRoot::LoadGameDll] can't find Assembly-CSharp.dll!");
                     return;
                 }
 
                 if (hotfixData == null || hotfixData.Length == 0)
                 {
-                    Debug.Log("[GameRoot::LoadGameDll] can't find Assembly-CSharp.dll is empty");
+                    GameMain.Utils.SimpleLog.Log("[GameRoot::LoadGameDll] can't find Assembly-CSharp.dll is empty");
                     return;
                 }
 
-                Debug.Log("[GameRoot::LoadGameDll] load Assembly-CSharp.dll ok!!!");
+                GameMain.Utils.SimpleLog.Log("[GameRoot::LoadGameDll] load Assembly-CSharp.dll ok!!!");
 
                 _gameDll = System.Reflection.Assembly.Load(hotfixData);
                 if (_gameDll == null)
                 {
-                    Debug.Log("[GameRoot::LoadGameDll] load Assembly-CSharp.dll failed");
+                    GameMain.Utils.SimpleLog.Log("[GameRoot::LoadGameDll] load Assembly-CSharp.dll failed");
                     return;
                 }
 
-                Debug.Log("[GameRoot::LoadGameDll] load Assembly-CSharp.dll success");
+                GameMain.Utils.SimpleLog.Log("[GameRoot::LoadGameDll] load Assembly-CSharp.dll success");
             });
+        }
+
+        private static void LoadMetadataForAotAssembly(Dictionary<string, byte[]> dllBytes)
+        {
+#if !UNITY_EDITOR
+            dllBytes ??= new Dictionary<string, byte[]>();
+
+            GameMain.Utils.SimpleLog.Log($"[App::LoadMetadataForAotAssembly] Count:{dllBytes.Count}");
+            foreach (var dll in dllBytes)
+            {
+                GameMain.Utils.SimpleLog.Log($"[App::LoadMetadataForAotAssembly] load {dll.Key}");
+
+                try
+                {
+                    var err = RuntimeApi.LoadMetadataForAOTAssembly(dll.Value, HomologousImageMode.SuperSet);
+                    if (err != LoadImageErrorCode.OK)
+                    {
+                        GameMain.Utils.SimpleLog.Log($"[App::LoadMetadataForAotAssembly] load {dll.Key} ret:{err}");
+                    }
+                }
+                catch (Exception ex)
+                {
+                    GameMain.Utils.SimpleLog.Log($"[App::LoadMetadataForAotAssembly] load {dll.Key} exception");
+                    GameMain.Utils.SimpleLog.LogException(ex);
+                }
+            }
+
+            GameMain.Utils.SimpleLog.Log($"[App::LoadMetadataForAotAssembly] finished!");
+#endif
         }
 
         private IEnumerator RunDll()
         {
-            Debug.Log("[GameRoot::RunDll] Begin");
+            GameMain.Utils.SimpleLog.Log("[GameRoot::RunDll] Begin");
+
+#if !UNITY_EDITOR
+            GameMain.Utils.SimpleLog.Log("[GameRoot::RunDll] LoadMetadataForAotAssembly");
+            yield return  ItorLoadData("base.bytes", "base", res =>
+            {
+                res ??= new Dictionary<string, byte[]>();
+                LoadMetadataForAotAssembly(res);
+            });
+            GameMain.Utils.SimpleLog.Log("[GameRoot::RunDll] LoadMetadataForAotAssembly Finished");
+#endif
 
             if (_gameDll == null)
             {
-                Debug.Log($"[GameRoot::RunDll] Dll is null");
+                GameMain.Utils.SimpleLog.Log($"[GameRoot::RunDll] Dll is null");
                 yield break;
             }
 
@@ -58,7 +100,7 @@ namespace GameMain.Scripts
             var appType = _gameDll.GetType("HotFix.App");
             if (appType == null)
             {
-                Debug.Log($"[GameRoot::RunDll] appType is null");
+                GameMain.Utils.SimpleLog.Log($"[GameRoot::RunDll] appType is null");
                 yield break;
             }
 
@@ -67,7 +109,7 @@ namespace GameMain.Scripts
             var mainMethod = appType.GetMethod("Main");
             if (mainMethod == null)
             {
-                Debug.Log($"[GameRoot::RunDll] Main is null");
+                GameMain.Utils.SimpleLog.Log($"[GameRoot::RunDll] Main is null");
                 yield break;
             }
 

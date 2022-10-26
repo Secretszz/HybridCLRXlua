@@ -34,14 +34,14 @@ namespace GameMain.Editor.BuildPipeline
                 }
 
                 Directory.Delete(tmp, true);
-                Debug.Log($"[BuildPipeline:Cleanup] delete {tmp}");
+                GameMain.Utils.SimpleLog.Log($"[BuildPipeline:Cleanup] delete {tmp}");
             }
 
             var tmpStagingArea = Path.Combine(SettingsUtil.ProjectDir, "Temp/StagingArea");
             if (Directory.Exists(tmpStagingArea))
             {
                 Directory.Delete(tmpStagingArea, true);
-                Debug.Log($"[BuildPipeline:Cleanup] delete {tmpStagingArea}");
+                GameMain.Utils.SimpleLog.Log($"[BuildPipeline:Cleanup] delete {tmpStagingArea}");
             }
         }
     }

@@ -146,7 +146,7 @@ namespace HotFix.Performance
         {
             if (!STestAction.TryGetValue(name, out var act) || act == null)
             {
-                Debug.Log($"[Performance::CallFunc]can't find test action :{name}");
+                GameMain.Utils.SimpleLog.Log($"[Performance::CallFunc]can't find test action :{name}");
                 return -1;
             }
 
