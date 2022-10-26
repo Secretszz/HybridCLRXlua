@@ -80,13 +80,11 @@ namespace GameMain.Scripts
             GameMain.Utils.SimpleLog.Log("[GameRoot::RunDll] Begin");
 
 #if !UNITY_EDITOR
-            GameMain.Utils.SimpleLog.Log("[GameRoot::RunDll] LoadMetadataForAotAssembly");
             yield return  ItorLoadData("base.bytes", "base", res =>
             {
                 res ??= new Dictionary<string, byte[]>();
                 LoadMetadataForAotAssembly(res);
             });
-            GameMain.Utils.SimpleLog.Log("[GameRoot::RunDll] LoadMetadataForAotAssembly Finished");
 #endif
 
             if (_gameDll == null)
