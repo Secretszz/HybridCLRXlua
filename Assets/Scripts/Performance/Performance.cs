@@ -156,7 +156,7 @@ namespace HotFix.Performance
             return (float) ((double) sw.ElapsedTicks / 10000);
         }
 
-        public static string Call(string tag = "[PerformanceHotFix]\t")
+        public static string Call(string tag = "[PerformanceHotFix]")
         {
             var sb = new StringBuilder();
             foreach (var kv in STestAction)

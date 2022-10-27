@@ -123,11 +123,11 @@ local function call(tag)
 end
 
 local function run()
-    print(CS.GameMain.Scripts.Performance.Performance.Call("[PerformaceAOT]\t\t\t"))
-    print(CS.HotFix.Performance.Performance.Call("[PerformaceHotFix]\t\t"))
+    print(CS.GameMain.Scripts.Performance.Performance.Call("[PerformaceAOT]"))
+    print(CS.HotFix.Performance.Performance.Call("[PerformaceHotFix]"))
     call("[LuaTest]执行次数是AOT的0.1倍\t")
 
-    CS.UnityEngine.GameObject.Find("Reporter"):GetComponent(typeof(CS.Reporter)).needShow = true
+    CS.SRDebugerWrap.ShowConsolePanel()
 end
 
 run()
