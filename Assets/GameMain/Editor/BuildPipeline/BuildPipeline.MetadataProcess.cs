@@ -100,6 +100,7 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void OnPrepareDecryptCode()
         {
+            RevertMetadataLoaderCppFile();
             if (!_hybridClRxLuaSetting.EnabledEncryptGlobalMetadata)
             {
                 SimpleLog.Log($"[BuildPipeline:OnPrepareDecryptCode] 未启用");
