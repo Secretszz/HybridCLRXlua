@@ -1,4 +1,5 @@
 using System;
+using System.IO;
 using GameMain.Utils;
 using HybridCLR.Editor;
 using UnityEditor;
@@ -9,9 +10,27 @@ namespace GameMain.Editor.BuildPipeline
 {
     public partial class BuildPipeline
     {
-        private static bool CheckPlatform(BuildTarget target)
+        private static HybridCLRxLuaSetting _hybridClRxLuaSetting = null;
+
+        private static void ReloadHybridClRxLuaSetting()
         {
-            return target == EditorUserBuildSettings.activeBuildTarget;
+            var assets = AssetDatabase.FindAssets("HybridCLRxLuaSetting");
+            if (assets.Length == 0)
+            {
+                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] MetadataLoader.cpp找不到!!!");
+            }
+
+            var filePath = AssetDatabase.GUIDToAssetPath(assets[0]);
+            _hybridClRxLuaSetting = AssetDatabase.LoadAssetAtPath<HybridCLRxLuaSetting>(filePath);
+            if (_hybridClRxLuaSetting)
+            {
+                _hybridClRxLuaSetting = ScriptableObject.CreateInstance<HybridCLRxLuaSetting>();
+            }
+
+            if (string.IsNullOrEmpty(_hybridClRxLuaSetting.CustomGlobalMetadataPassword))
+            {
+                _hybridClRxLuaSetting.CustomGlobalMetadataPassword = "HybridCLRxLuaSalt";
+            }
         }
 
         private static void Prepare()
@@ -25,6 +44,40 @@ namespace GameMain.Editor.BuildPipeline
         [MenuItem("HybridCLRxLua/Export/ActiveBuildTarget", false, 102)]
         private static void Build_ActiveBuild()
         {
+            ReloadHybridClRxLuaSetting();
+
+            if (_hybridClRxLuaSetting.CompileXluaBeforeBuildPlayer)
+            {
+                CSObjectWrapEditor.Generator.GenAll();
+                var lockFile = Path.Combine(SettingsUtil.ProjectDir, "Temp/gen_lua_files");
+                if (!File.Exists(lockFile))
+                {
+                    File.WriteAllBytes(lockFile, new byte[] {0});
+                }
+
+                UnityEditor.Compilation.CompilationPipeline.RequestScriptCompilation();
+            }
+            else
+            {
+                Real_Build_ActiveBuild();
+            }
+        }
+
+        [UnityEditor.Callbacks.DidReloadScripts]
+        private static void OnScriptsReloaded()
+        {
+            var lockFile = Path.Combine(SettingsUtil.ProjectDir, "Temp/gen_lua_files");
+            if (File.Exists(lockFile))
+            {
+                File.Delete(lockFile);
+                Real_Build_ActiveBuild();
+            }
+        }
+
+        private static void Real_Build_ActiveBuild()
+        {
+            ReloadHybridClRxLuaSetting();
+
             BuildAssetBundleActiveBuildTarget();
 
             switch (EditorUserBuildSettings.activeBuildTarget)
@@ -58,14 +111,9 @@ namespace GameMain.Editor.BuildPipeline
             targetGroup = BuildTargetGroup.Standalone,
         };
 
-        [MenuItem("HybridCLRxLua/Export/Win64", false, 201)]
         private static void Build_Win64()
         {
             SimpleLog.Log($"[BuildPipeline::Build_Win64] Begin");
-            if (!CheckPlatform(BuildTarget.StandaloneWindows64))
-            {
-                throw new Exception($"[BuildPipeline::Build_Win64] 请先切到pc平台再打包");
-            }
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Win64";
             var location = $"{outputPath}/HybridCLRXLua.exe";
@@ -87,14 +135,9 @@ namespace GameMain.Editor.BuildPipeline
             }
         }
 
-        [MenuItem("HybridCLRxLua/Export/Android", false, 202)]
         private static void Build_Android()
         {
             SimpleLog.Log($"[BuildPipeline::Build_Android] Begin");
-            if (!CheckPlatform(BuildTarget.Android))
-            {
-                throw new Exception($"[BuildPipeline::Build_Android] 请先切到Android平台再打包");
-            }
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Android/";
             var location = outputPath + "/HybridCLRXLua.apk";
@@ -116,14 +159,9 @@ namespace GameMain.Editor.BuildPipeline
             }
         }
 
-        [MenuItem("HybridCLRxLua/Export/OSX", false, 203)]
         private static void Build_MacOSX()
         {
             SimpleLog.Log($"[BuildPipeline::Build_MacOSX] Begin");
-            if (!CheckPlatform(BuildTarget.StandaloneOSX))
-            {
-                throw new Exception($"[BuildPipeline::Build_MacOSX] 请先切到Mac平台再打包");
-            }
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-MacOSX";
             var location = $"{outputPath}/HybridCLRXLua.app";
@@ -145,14 +183,9 @@ namespace GameMain.Editor.BuildPipeline
             }
         }
 
-        [MenuItem("HybridCLRxLua/Export/iOS", false, 204)]
         private static void Build_iOS()
         {
             SimpleLog.Log($"[BuildPipeline::Build_iOS] Begin");
-            if (!CheckPlatform(BuildTarget.iOS))
-            {
-                throw new Exception($"[BuildPipeline::Build_iOS] 请先切到iOS平台再打包");
-            }
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-iOS/";
             SimpleLog.Log($"[BuildPipeline::Build_iOS] BuildPlayer");
@@ -173,20 +206,3 @@ namespace GameMain.Editor.BuildPipeline
         }
     }
 }
-
-/*
- [UnityEditor.Callbacks.DidReloadScripts]
-private static void OnScriptsReloaded()
-{
-    if (目前在Clear Lua)
-    {
-        2. 进行Generate Lua...
-        // 强制编译
-        UnityEditor.Compilation.CompilationPipeline.RequestScriptCompilation();
-    }
-    else if (目前在Generate Lua)
-    {
-        3. 进行Generate Lua之后的操作...
-    }
-}
- */

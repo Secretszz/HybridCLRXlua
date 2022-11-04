@@ -35,6 +35,11 @@ namespace GameMain.Editor.BuildPipeline
             return s.Substring(idx.Value);
         }
 
+        private static bool CheckPlatform(BuildTarget target)
+        {
+            return target == EditorUserBuildSettings.activeBuildTarget;
+        }
+
         private static void BuildAssetBundleByTarget(BuildTarget target)
         {
             if (!CheckPlatform(target))

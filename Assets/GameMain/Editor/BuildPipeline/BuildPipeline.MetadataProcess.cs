@@ -48,15 +48,14 @@ namespace GameMain.Editor.BuildPipeline
             }
         }
 
-        public static void UpdateMetadataKey(byte[] key)
-        {
-            _password = key;
-        }
-
-        private static byte[] _password = Encoding.UTF8.GetBytes("HybridCLRxLuaSalt");
-
         private static void OnEncryptMetadataProcess(string rootPath = null)
         {
+            if (!_hybridClRxLuaSetting.EnabledEncryptGlobalMetadata)
+            {
+                SimpleLog.Log($"[BuildPipeline:EncryptMetadata] 未启用");
+                return;
+            }
+
             var srcPath = rootPath;
             if (string.IsNullOrEmpty(rootPath))
             {
@@ -84,17 +83,11 @@ namespace GameMain.Editor.BuildPipeline
             var newHeader = new byte[256];
             Helper.Reverse(header, newHeader);
 
-            if (_password != null && _password.Length > 0)
-            {
-                var tmp = new List<byte>();
-                tmp.AddRange(newHeader);
-                foreach (var b in _password)
-                {
-                    tmp.Add(b);
-                }
+            var tmp = new List<byte>();
+            tmp.AddRange(newHeader);
+            tmp.AddRange(Encoding.UTF8.GetBytes(_hybridClRxLuaSetting.CustomGlobalMetadataPassword));
 
-                newHeader = tmp.ToArray();
-            }
+            newHeader = tmp.ToArray();
 
             Helper.Xor(fileBytes, newHeader);
 
@@ -107,6 +100,12 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void OnPrepareDecryptCode()
         {
+            if (!_hybridClRxLuaSetting.EnabledEncryptGlobalMetadata)
+            {
+                SimpleLog.Log($"[BuildPipeline:OnPrepareDecryptCode] 未启用");
+                return;
+            }
+
             var strMetadataLoaderFile = "MetadataLoader2020.cpp";
 #if !UNITY_2020_1_OR_NEWER
             strMetadataLoaderFile = "MetadataLoader2019.cpp";
@@ -134,34 +133,32 @@ namespace GameMain.Editor.BuildPipeline
                 File.Copy(src, tmpFile, true);
             }
 
-            if (_password != null && _password.Length > 0)
+            var password = Encoding.UTF8.GetBytes(_hybridClRxLuaSetting.CustomGlobalMetadataPassword);
+            var passLen = password.Length;
+
+            codeTxt = codeTxt.Replace("passwordLen = 0;", $"passwordLen = {passLen};");
+            var newstr = new StringBuilder();
+            for (var i = 0; i < passLen; ++i)
             {
-                var passLen = _password.Length;
-
-                codeTxt = codeTxt.Replace("passwordLen = 0;", $"passwordLen = {passLen};");
-                var newstr = new StringBuilder();
-                for (var i = 0; i < passLen; ++i)
+                var b = password[i];
+                var tmp = "";
+                if (b == 0)
                 {
-                    var b = _password[i];
-                    var tmp = "";
-                    if (b == 0)
-                    {
-                        tmp = "0";
-                    }
-                    else
-                    {
-                        tmp = $"0x{b:x}";
-                    }
-
-                    newstr.Append($"{tmp}{(i == passLen - 1 ? "" : ",")}");
+                    tmp = "0";
+                }
+                else
+                {
+                    tmp = $"0x{b:x}";
                 }
 
-                var tmpstr = newstr.ToString();
-                tmpstr.Remove(tmpstr.Length - 1);
-
-                codeTxt = codeTxt.Replace("unsigned char[passwordLen] {};",
-                    $"unsigned char[passwordLen] {{{newstr}}};");
+                newstr.Append($"{tmp}{(i == passLen - 1 ? "" : ",")}");
             }
+
+            var tmpstr = newstr.ToString();
+            tmpstr.Remove(tmpstr.Length - 1);
+
+            codeTxt = codeTxt.Replace("unsigned char[passwordLen] {};",
+                $"unsigned char[passwordLen] {{{newstr}}};");
 
             File.WriteAllText(src, codeTxt);
         }
