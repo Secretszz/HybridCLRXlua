@@ -138,28 +138,20 @@ namespace GameMain.Editor.BuildPipeline
             var passLen = password.Length;
 
             codeTxt = codeTxt.Replace("passwordLen = 0;", $"passwordLen = {passLen};");
-            var newstr = new StringBuilder();
+            var paramsStr = new StringBuilder();
             for (var i = 0; i < passLen; ++i)
             {
-                var b = password[i];
-                var tmp = "";
-                if (b == 0)
+                var tmp = "0";
+                if (password[i] != 0)
                 {
-                    tmp = "0";
-                }
-                else
-                {
-                    tmp = $"0x{b:x}";
+                    tmp = $"0x{password[i]:x}";
                 }
 
-                newstr.Append($"{tmp}{(i == passLen - 1 ? "" : ",")}");
+                paramsStr.Append($"{tmp}{(i == passLen - 1 ? "" : ",")}");
             }
 
-            var tmpstr = newstr.ToString();
-            tmpstr.Remove(tmpstr.Length - 1);
-
             codeTxt = codeTxt.Replace("unsigned char[passwordLen] {};",
-                $"unsigned char[passwordLen] {{{newstr}}};");
+                $"unsigned char[passwordLen] {{{paramsStr}}};");
 
             File.WriteAllText(src, codeTxt);
         }
