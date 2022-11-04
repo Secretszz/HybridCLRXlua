@@ -10,7 +10,7 @@ namespace GameMain.Editor
         [Header("是否启用global-metadata.dat加密")]
         public bool EnabledEncryptGlobalMetadata = true;
 
-        [Header("自定义加密global-metadata.data的密码")]
+        [Header("自定义加密global-metadata.dat的密码")]
         public string CustomGlobalMetadataPassword = "HybridCLRxLuaSalt";
     }
 }

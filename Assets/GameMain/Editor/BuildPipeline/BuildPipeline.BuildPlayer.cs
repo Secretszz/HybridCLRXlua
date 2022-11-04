@@ -70,14 +70,14 @@ namespace GameMain.Editor.BuildPipeline
             if (File.Exists(lockFile))
             {
                 File.Delete(lockFile);
+
+                ReloadHybridClRxLuaSetting();
                 Real_Build_ActiveBuild();
             }
         }
 
         private static void Real_Build_ActiveBuild()
         {
-            ReloadHybridClRxLuaSetting();
-
             BuildAssetBundleActiveBuildTarget();
 
             switch (EditorUserBuildSettings.activeBuildTarget)
