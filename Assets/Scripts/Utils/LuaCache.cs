@@ -1,4 +1,4 @@
-﻿using Debug = UnityEngine.Debug;
+﻿using GameMain.Utils;
 using DictLuaType = System.Collections.Generic.Dictionary<string, byte[]>;
 
 namespace HotFix.Utils
@@ -27,7 +27,7 @@ namespace HotFix.Utils
         {
             if (DictCustomCache.ContainsKey(strLuaName))
             {
-                GameMain.Utils.SimpleLog.Log($"[LuaCache::Set] {strLuaName} already exists!!!!");
+                SimpleLog.Log($"[LuaCache::Set] {strLuaName} already exists!!!!");
             }
 
             DictCustomCache[strLuaName] = code;

@@ -16,6 +16,7 @@ using RealStatePtr = System.IntPtr;
 using LuaCSFunction = XLuaBase.lua_CSFunction;
 #endif
 using System.Text;
+using GameMain.Utils;
 using UnityEngine;
 
 namespace XLua
@@ -630,7 +631,7 @@ namespace XLua
                     LuaAPI.lua_pop(L, 1); /* pop result */
                 }
 
-                GameMain.Utils.SimpleLog.Log(sb.ToString());
+                SimpleLog.Log(sb.ToString());
                 return 0;
             }
             catch (System.Exception e)

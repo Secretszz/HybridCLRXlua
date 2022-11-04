@@ -35,11 +35,6 @@ namespace GameMain.Editor.BuildPipeline
             return s.Substring(idx.Value);
         }
 
-        /// <summary>
-        /// 将HotFix.dll和HotUpdatePrefab.prefab打入common包.
-        /// 将HotUpdateScene.unity打入scene包.
-        /// </summary>
-        /// <param name="target"></param>
         private static void BuildAssetBundleByTarget(BuildTarget target)
         {
             if (!CheckPlatform(target))

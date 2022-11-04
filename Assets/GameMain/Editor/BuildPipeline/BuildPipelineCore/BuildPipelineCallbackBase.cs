@@ -10,7 +10,6 @@ namespace GameMain.Editor.BuildPipeline.BuildPipelineCore
     {
         public virtual void OnPreprocessBuild(BuildReport report)
         {
-            
         }
 
         public virtual void OnProcessScene(Scene scene, BuildReport report)
@@ -30,7 +29,7 @@ namespace GameMain.Editor.BuildPipeline.BuildPipelineCore
         {
             return string.Empty;
         }
-        
+
         public virtual void OnBeforeRun(BuildReport report, UnityLinkerBuildPipelineData data)
         {
         }

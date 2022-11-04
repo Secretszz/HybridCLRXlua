@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using GameMain.Utils;
 using HybridCLR.Editor;
 using UnityEngine;
-using Debug = UnityEngine.Debug;
 
 namespace GameMain.Editor.BuildPipeline
 {
@@ -34,14 +34,14 @@ namespace GameMain.Editor.BuildPipeline
                 }
 
                 Directory.Delete(tmp, true);
-                GameMain.Utils.SimpleLog.Log($"[BuildPipeline:Cleanup] delete {tmp}");
+                SimpleLog.Log($"[BuildPipeline:Cleanup] delete {tmp}");
             }
 
             var tmpStagingArea = Path.Combine(SettingsUtil.ProjectDir, "Temp/StagingArea");
             if (Directory.Exists(tmpStagingArea))
             {
                 Directory.Delete(tmpStagingArea, true);
-                GameMain.Utils.SimpleLog.Log($"[BuildPipeline:Cleanup] delete {tmpStagingArea}");
+                SimpleLog.Log($"[BuildPipeline:Cleanup] delete {tmpStagingArea}");
             }
         }
     }

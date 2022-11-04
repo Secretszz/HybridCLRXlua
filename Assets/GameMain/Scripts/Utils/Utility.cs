@@ -52,7 +52,7 @@ namespace GameMain.Utils
 
         public static void ResolveVolumeManager()
         {
-            GameMain.Utils.SimpleLog.Log("[Utility::ResolveVolumeManager] Start");
+            SimpleLog.Log("[Utility::ResolveVolumeManager] Start");
 
             var bindingFlags = BindingFlags.NonPublic | BindingFlags.Static;
 
@@ -61,7 +61,7 @@ namespace GameMain.Utils
             var coreUtilsType = Type.GetType("UnityEngine.Rendering.CoreUtils,Unity.RenderPipelines.Core.Runtime");
             if (coreUtilsType == null)
             {
-                GameMain.Utils.SimpleLog.Log("[Utility::ResolveVolumeManager] 无需处理CoreUtils,你可能不在URP环境下");
+                SimpleLog.Log("[Utility::ResolveVolumeManager] 无需处理CoreUtils,你可能不在URP环境下");
                 return;
             }
 
@@ -74,7 +74,7 @@ namespace GameMain.Utils
             var volumeMgrType = Type.GetType("UnityEngine.Rendering.VolumeManager,Unity.RenderPipelines.Core.Runtime");
             if (volumeMgrType == null)
             {
-                GameMain.Utils.SimpleLog.Log("[Utility::ResolveVolumeManager] 无需处理VolumeManager,你可能不在URP环境下");
+                SimpleLog.Log("[Utility::ResolveVolumeManager] 无需处理VolumeManager,你可能不在URP环境下");
                 return;
             }
 
@@ -82,7 +82,7 @@ namespace GameMain.Utils
             var mgrInstanceField = volumeMgrType.GetProperty("instance", bindingFlags);
             if (mgrInstanceField == null)
             {
-                GameMain.Utils.SimpleLog.LogError("[Utility::ResolveVolumeManager] 无法找到VolumeManager的instance");
+                SimpleLog.LogError("[Utility::ResolveVolumeManager] 无法找到VolumeManager的instance");
                 return;
             }
 
@@ -91,7 +91,7 @@ namespace GameMain.Utils
             var reloadBaseTypesMethod = volumeMgrType.GetMethod("ReloadBaseTypes", bindingFlags);
             if (reloadBaseTypesMethod == null)
             {
-                GameMain.Utils.SimpleLog.Log($"[Utility::ResolveVolumeManager] reloadBaseTypesMethod is null");
+                SimpleLog.Log($"[Utility::ResolveVolumeManager] reloadBaseTypesMethod is null");
                 return;
             }
 
@@ -100,7 +100,7 @@ namespace GameMain.Utils
             var stackProperty = volumeMgrType.GetProperty("stack", bindingFlags);
             if (stackProperty == null)
             {
-                GameMain.Utils.SimpleLog.Log($"[Utility::ResolveVolumeManager] stackProperty is null");
+                SimpleLog.Log($"[Utility::ResolveVolumeManager] stackProperty is null");
                 return;
             }
 
@@ -108,7 +108,7 @@ namespace GameMain.Utils
             var createStackMethod = volumeMgrType.GetMethod("CreateStack", bindingFlags);
             if (createStackMethod == null)
             {
-                GameMain.Utils.SimpleLog.LogError("[Utility::ResolveVolumeManager] 无法找到VolumeManager的CreateStack方法");
+                SimpleLog.LogError("[Utility::ResolveVolumeManager] 无法找到VolumeManager的CreateStack方法");
                 return;
             }
 
@@ -117,7 +117,7 @@ namespace GameMain.Utils
 
             #endregion
 
-            GameMain.Utils.SimpleLog.Log($"[Utility::ResolveVolumeManager] Finished ");
+            SimpleLog.Log($"[Utility::ResolveVolumeManager] Finished ");
         }
     }
 }

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Text;
 using GameMain.Scripts.Performance;
+using GameMain.Utils;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
 using Object = UnityEngine.Object;
@@ -146,7 +147,7 @@ namespace HotFix.Performance
         {
             if (!STestAction.TryGetValue(name, out var act) || act == null)
             {
-                GameMain.Utils.SimpleLog.Log($"[Performance::CallFunc]can't find test action :{name}");
+                SimpleLog.Log($"[Performance::CallFunc]can't find test action :{name}");
                 return -1;
             }
 

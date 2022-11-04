@@ -12,12 +12,12 @@ namespace GameMain.Scripts
     {
         private IEnumerator ItorLoadData(string fileName, string password, Action<Dictionary<string, byte[]>> callback)
         {
-            GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadData] {fileName}");
+            SimpleLog.Log($"[GameRoot::LoadData] {fileName}");
             byte[] bytes = null;
             var writablePath = Path.Combine(Application.persistentDataPath, fileName).Replace('\\', '/');
             if (File.Exists(writablePath))
             {
-                GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadData] {fileName} from {writablePath}");
+                SimpleLog.Log($"[GameRoot::LoadData] {fileName} from {writablePath}");
                 bytes = File.ReadAllBytes(writablePath);
             }
 
@@ -29,7 +29,7 @@ namespace GameMain.Scripts
                     streamingPath = "file://" + streamingPath;
                 }
 
-                GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadData] {fileName} from {streamingPath}");
+                SimpleLog.Log($"[GameRoot::LoadData] {fileName} from {streamingPath}");
 
                 var req = UnityWebRequest.Get(streamingPath);
                 yield return req.SendWebRequest();
@@ -37,14 +37,14 @@ namespace GameMain.Scripts
 #if UNITY_2020_1_OR_NEWER
                 if (req.result != UnityWebRequest.Result.Success)
                 {
-                    GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadData] error:{req.error}");
+                    SimpleLog.Log($"[GameRoot::LoadData] error:{req.error}");
                     callback?.Invoke(null);
                     yield break;
                 }
 #else
                 if (req.isHttpError || req.isNetworkError)
                 {
-                    GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadData] error:{req.error}");
+                    SimpleLog.Log($"[GameRoot::LoadData] error:{req.error}");
                     callback?.Invoke(null);
                     yield break;
                 }
@@ -54,12 +54,12 @@ namespace GameMain.Scripts
 
             if (bytes == null || bytes.Length == 0)
             {
-                GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadData] bytes is empty!");
+                SimpleLog.Log($"[GameRoot::LoadData] bytes is empty!");
                 callback?.Invoke(null);
                 yield break;
             }
 
-            GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadData] {fileName} load ok!");
+            SimpleLog.Log($"[GameRoot::LoadData] {fileName} load ok!");
 
             yield return null;
 
@@ -69,7 +69,7 @@ namespace GameMain.Scripts
             using var output = new MemoryStream(bytes.Length);
             if (!Utils.Utility.Decompress(ms, output))
             {
-                GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadData] Decompress {fileName} error!");
+                SimpleLog.Log($"[GameRoot::LoadData] Decompress {fileName} error!");
                 callback?.Invoke(null);
                 yield break;
             }
@@ -89,7 +89,7 @@ namespace GameMain.Scripts
                 }
             }
 
-            GameMain.Utils.SimpleLog.Log($"[GameRoot::LoadData] {fileName} finished!");
+            SimpleLog.Log($"[GameRoot::LoadData] {fileName} finished!");
 
             callback?.Invoke(dictBytes);
         }
