@@ -1,19 +1,17 @@
+#if UNITY_IPHONE
+
 using System.IO;
 using System.Text;
 using UnityEditor;
 using UnityEditor.Callbacks;
 using UnityEngine;
-
-#if UNITY_IPHONE
+using GameMain.Utils;
 using UnityEditor.iOS.Xcode;
-#endif
-
 
 namespace GameMain.Editor.BuildPipeline
 {
     public partial class BuildPipeline
     {
-#if UNITY_IPHONE
         private static void EnableFileSharing(string targetPath)
         {
             var plistPath = targetPath + "/Info.plist";
@@ -70,6 +68,6 @@ namespace GameMain.Editor.BuildPipeline
             PostStreamingData(BuildTarget.iOS, Path.Combine(targetPath, "Data", "Raw"));
             OnEncryptMetadataProcess(Path.Combine(targetPath, "Data", "Managed", "Metadata", "global-metadata.dat"));
         }
-#endif
     }
 }
+#endif
