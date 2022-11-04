@@ -44,9 +44,15 @@ xLua在功能、性能、易用性都有不少突破，这几方面分别最具�
 - 按需生成ReversePInvokeMethodStub函数，根据MonoPInvokeCallback的函数数量生成相应数量的函数（为了尽可能减少出包次数，本工程使用个数*1.5来作为函数数量）
 - 为非标准版本准备了CopyBuildToolsPath方法，比如在Unity2020.3.3上编译而HybridCLR使用的是2020.3.33的工具包，如果不使用相应版本的编译工具，就会导致编译失败（可能是xlua使用了比较复杂的用法）。
 
+## 添加global-metadata.dat加密功能
+- 在 mono 模式下，游戏 C# 代码被编译为 IL(中间代码) 并生成 dll 文件，然后 dll 被打包进最后的游戏包文件。由于 IL 非常容易被 ILSpy / .NET Reflector 等专业反编译软件分析逆向，所以在无保护情况下，游戏的安全性极差。如下图，.NET Reflector 几乎可以还原出 C# 文件，外挂开发者可以凭此迅速制作出强大的外挂。
+- 对于 mono, il2cpp 将游戏 C# 代码转换为 C++ 代码，然后编译为各平台 Native 代码。由于 Native 代码的逆向/反编译难度大大增加，可以有效提高外挂开发/游戏破解的门槛。另外，il2cpp 具有执行效率高/平台兼容性好等原因，所以 il2cpp 已经逐步被绝大多数游戏采用。在 il2cpp 模式下，虽然游戏逻辑是以 Native 代码运行, 但依然要实现 C# 某些语言特性（如GC), il2cpp 将所有的 C# 中的类名/属性名/字符串等信息记录在 global-metadata.dat 文件。il2cpp 启动时会从这个文件读取所需要的类名/属性名等信息。正是这一机制为外挂制作/游戏破解带来了便利，使用 IL2cppDumper 可以解析 global-metadata.dat 文件，并将文件里的类名等字符串信息对应到 Native 代码中去，极大地方便了逆向分析。
+- 基于这种情况，本项目开发了global-metadata.dat加密方案（同时支持 Android / iOS / Windows），防止 global-metadata.dat 被 IL2cppDumper 解析。该方案主要包括两个部分：
+  - 加密global-metadata.dat文件
+  - 同步创建适用于解密此文件的c++文件
+
 ## 后续计划
 - 与官方同步版本
-- 提升性能
 
 ## 性能测试
 - 性能测试的结论请看[这里](https://www.wolai.com/qEDw9QbvVpWgvRnPDAwVPW)
