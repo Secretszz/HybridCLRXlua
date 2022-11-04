@@ -17,12 +17,12 @@ namespace GameMain.Editor.BuildPipeline
             var assets = AssetDatabase.FindAssets("HybridCLRxLuaSetting");
             if (assets.Length == 0)
             {
-                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] MetadataLoader.cpp找不到!!!");
+                throw new Exception($"[BuildPipeline::ReloadHybridClRxLuaSetting] HybridCLRxLuaSetting找不到!!!");
             }
 
             var filePath = AssetDatabase.GUIDToAssetPath(assets[0]);
             _hybridClRxLuaSetting = AssetDatabase.LoadAssetAtPath<HybridCLRxLuaSetting>(filePath);
-            if (_hybridClRxLuaSetting)
+            if (_hybridClRxLuaSetting == null)
             {
                 _hybridClRxLuaSetting = ScriptableObject.CreateInstance<HybridCLRxLuaSetting>();
             }
