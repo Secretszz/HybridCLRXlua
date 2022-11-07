@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace GameMain.Editor
+namespace GameMain.Editor.Setting
 {
     public class HybridCLRxLuaSetting : ScriptableObject
     {
@@ -12,5 +12,8 @@ namespace GameMain.Editor
 
         [Header("自定义加密global-metadata.dat的密码")]
         public string CustomGlobalMetadataPassword = "HybridCLRxLuaSalt";
+
+        [Header("如果启用加密，保存原始文件到此目录")]
+        public string BackupOriginMetadataFilePath = "";
     }
 }

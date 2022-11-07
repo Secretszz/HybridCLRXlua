@@ -15,3 +15,4 @@ MonoBehaviour:
   CompileXluaBeforeBuildPlayer: 1
   EnabledEncryptGlobalMetadata: 1
   CustomGlobalMetadataPassword: HybridCLRxLuaSalt
+  BackupOriginMetadataFilePath: F:/HuatuoResearch/HybridCLRXlua/Temp

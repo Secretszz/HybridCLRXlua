@@ -77,6 +77,19 @@ namespace GameMain.Editor.BuildPipeline
             var sw = Stopwatch.StartNew();
             var fileBytes = File.ReadAllBytes(strFileName);
 
+            var savePath = _hybridClRxLuaSetting.BackupOriginMetadataFilePath;
+            if (!string.IsNullOrEmpty(savePath) && savePath.Length > 0)
+            {
+                if (Directory.Exists(savePath))
+                {
+                    var dateStr = DateTime.Now.ToString("yyyyMMddHHmm");
+                    var dstFile = Path.Combine(savePath, $"global-metadata_{dateStr}.dat");
+                    File.WriteAllBytes(dstFile, fileBytes);
+
+                    SimpleLog.Log($"[BuildPipeline:Encrypt] back file to : {dstFile}");
+                }
+            }
+
             var header = new byte[256];
             Array.Copy(fileBytes, 0, header, 0, 256);
 
