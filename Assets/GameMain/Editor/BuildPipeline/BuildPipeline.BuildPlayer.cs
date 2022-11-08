@@ -6,6 +6,7 @@ using HybridCLR.Editor;
 using UnityEditor;
 using UnityEngine;
 using HybridCLR.Editor.Commands;
+using UnityEditor.Compilation;
 
 namespace GameMain.Editor.BuildPipeline
 {
@@ -36,10 +37,16 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void Prepare()
         {
+            ReloadHybridClRxLuaSetting();
+
             OnPrepareDecryptCode();
+
             ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
             AOTReferenceGeneratorCommand.GenerateAOTGenericReference(false);
             MethodBridgeGeneratorCommand.GenerateMethodBridge(false);
+            Il2CppDefGeneratorCommand.GenerateIl2CppDef();
+            DifferentialHybridExecutionCommand.GenerateAssemblyList();
+            DifferentialHybridExecutionCommand.GenerateAssemblyOptionDatas();
         }
 
         [MenuItem("HybridCLRxLua/Export/ActiveBuildTarget", false, 102)]
@@ -49,14 +56,13 @@ namespace GameMain.Editor.BuildPipeline
 
             if (_hybridClRxLuaSetting.CompileXluaBeforeBuildPlayer)
             {
+                EditorUtility.DisplayProgressBar("waiting...", "正在生成xLua wrap!", 0);
                 CSObjectWrapEditor.Generator.GenAll();
-                var lockFile = Path.Combine(SettingsUtil.ProjectDir, "Temp/gen_lua_files");
-                if (!File.Exists(lockFile))
-                {
-                    File.WriteAllBytes(lockFile, new byte[] {0});
-                }
 
-                UnityEditor.Compilation.CompilationPipeline.RequestScriptCompilation();
+                CompilationPipeline.RequestScriptCompilation();
+
+                CompilationPipeline.compilationStarted += CompilationStarted;
+                CompilationPipeline.compilationFinished += CompilationFinished;
             }
             else
             {
@@ -64,17 +70,19 @@ namespace GameMain.Editor.BuildPipeline
             }
         }
 
-        [UnityEditor.Callbacks.DidReloadScripts]
-        private static void OnScriptsReloaded()
+        private static void CompilationStarted(object _)
         {
-            var lockFile = Path.Combine(SettingsUtil.ProjectDir, "Temp/gen_lua_files");
-            if (File.Exists(lockFile))
-            {
-                File.Delete(lockFile);
+            EditorUtility.DisplayProgressBar("waiting...", "正在生成xLua wrap!", 50);
+            CompilationPipeline.compilationStarted -= CompilationStarted;
+        }
 
-                ReloadHybridClRxLuaSetting();
-                Real_Build_ActiveBuild();
-            }
+        private static void CompilationFinished(object _)
+        {
+            CompilationPipeline.compilationFinished -= CompilationFinished;
+            EditorUtility.DisplayProgressBar("waiting...", "正在生成xLua wrap!", 100);
+            ReloadHybridClRxLuaSetting();
+            EditorUtility.ClearProgressBar();
+            Real_Build_ActiveBuild();
         }
 
         private static void Real_Build_ActiveBuild()

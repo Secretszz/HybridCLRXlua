@@ -12,41 +12,52 @@ namespace GameMain.Editor.BuildPipeline
 {
     public partial class BuildPipeline
     {
-        private static class Helper
+        private class Helper
         {
-            public static void Reverse(IList<byte> src, IList<byte> dst)
+            public byte[] Password;
+            public ushort[] Table;
+
+            public Helper(string password)
             {
-                var uLen = src.Count;
-                for (var i = 0; i < uLen; ++i)
+                _setPassword(Encoding.UTF8.GetBytes(password));
+            }
+
+            private void _setPassword(byte[] password)
+            {
+                Password = password;
+                if (Password == null || Password.Length == 0)
                 {
-                    dst[i] = src[uLen - i - 1];
+                    Password = null;
+                    Table = null;
+                }
+                else
+                {
+                    Table = new ushort[Password.Length];
+                    var rand = new System.Random();
+                    for (var i = 0; i < password.Length; ++i)
+                    {
+                        Table[i] = (ushort) rand.Next(ushort.MinValue + 64, ushort.MaxValue - 1);
+                    }
                 }
             }
 
-            private static readonly int[] randstep = new int[] {1, 3, 5, 7, 5, 3, 1};
-
-            public static void Xor(IList<byte> src, IList<byte> key)
+            public void Xor(IList<byte> src)
             {
                 var totalSize = src.Count;
-                var uLen = key.Count;
-                var randLen = randstep.Length;
-
-                var i = 256;
+                var keyLen = Password.Length;
+                var startPos = 256;
                 var randPos = 0;
-                while (i < totalSize)
+
+                while (startPos < totalSize)
                 {
-                    src[i] ^= key[i % uLen];
-
-                    randPos += randstep[randstep[i % randLen] % randLen];
-                    if (randPos > totalSize)
-                    {
-                        randPos = 0;
-                    }
-
-                    i += randstep[randPos % randLen];
+                    src[startPos] ^= Password[randPos % keyLen];
+                    startPos += Table[randPos % keyLen];
+                    randPos++;
                 }
             }
         }
+
+        private static Helper _keyHelper;
 
         private static void OnEncryptMetadataProcess(string rootPath = null)
         {
@@ -90,19 +101,7 @@ namespace GameMain.Editor.BuildPipeline
                 }
             }
 
-            var header = new byte[256];
-            Array.Copy(fileBytes, 0, header, 0, 256);
-
-            var newHeader = new byte[256];
-            Helper.Reverse(header, newHeader);
-
-            var tmp = new List<byte>();
-            tmp.AddRange(newHeader);
-            tmp.AddRange(Encoding.UTF8.GetBytes(_hybridClRxLuaSetting.CustomGlobalMetadataPassword));
-
-            newHeader = tmp.ToArray();
-
-            Helper.Xor(fileBytes, newHeader);
+            _keyHelper.Xor(fileBytes);
 
             File.WriteAllBytes(strFileName, fileBytes);
 
@@ -119,6 +118,8 @@ namespace GameMain.Editor.BuildPipeline
                 SimpleLog.Log($"[BuildPipeline:OnPrepareDecryptCode] 未启用");
                 return;
             }
+
+            _keyHelper = new Helper(_hybridClRxLuaSetting.CustomGlobalMetadataPassword);
 
             var strMetadataLoaderFile = "MetadataLoader2020.cpp";
 #if !UNITY_2020_1_OR_NEWER
@@ -139,6 +140,22 @@ namespace GameMain.Editor.BuildPipeline
 
             var codeTxt = codeTemplate.text;
 
+            strMetadataLoaderFile = "MetadataLoaderHeader.cpp";
+            assets = AssetDatabase.FindAssets(strMetadataLoaderFile);
+            if (assets.Length == 0)
+            {
+                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] MetadataLoaderHeader.cpp找不到!!!");
+            }
+
+            filePath = AssetDatabase.GUIDToAssetPath(assets[0]);
+            codeTemplate = AssetDatabase.LoadAssetAtPath<TextAsset>(filePath);
+            if (codeTemplate == null || string.IsNullOrEmpty(codeTemplate.text))
+            {
+                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] MetadataLoaderHeader is empty!!");
+            }
+
+            var codeHeader = codeTemplate.text;
+
             var src = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "vm", "MetadataLoader.cpp");
             src = Path.GetFullPath(src).Replace('\\', '/');
             var tmpFile = src + ".DISABLED";
@@ -147,10 +164,10 @@ namespace GameMain.Editor.BuildPipeline
                 File.Copy(src, tmpFile, true);
             }
 
-            var password = Encoding.UTF8.GetBytes(_hybridClRxLuaSetting.CustomGlobalMetadataPassword);
+            var password = _keyHelper.Password;
             var passLen = password.Length;
 
-            codeTxt = codeTxt.Replace("passwordLen = 0;", $"passwordLen = {passLen};");
+            codeHeader = codeHeader.Replace("short keyLen = 0;", $"short keyLen = {passLen};");
             var paramsStr = new StringBuilder();
             for (var i = 0; i < passLen; ++i)
             {
@@ -163,13 +180,25 @@ namespace GameMain.Editor.BuildPipeline
                 paramsStr.Append($"{tmp}{(i == passLen - 1 ? "" : ",")}");
             }
 
-            codeTxt = codeTxt.Replace("unsigned char[passwordLen] {};",
-                $"unsigned char[passwordLen] {{{paramsStr}}};");
+            codeHeader = codeHeader.Replace("unsigned char Password[1]{};",
+                $"unsigned char Password[{passLen}] {{{paramsStr}}};");
+
+            paramsStr.Clear();
+            var tableInfo = _keyHelper.Table;
+            for (var i = 0; i < passLen; ++i)
+            {
+                var tmp = $"{tableInfo[i]}";
+                paramsStr.Append($"{tmp}{(i == passLen - 1 ? "" : ",")}");
+            }
+
+            codeHeader = codeHeader.Replace("unsigned short Table[1]{};",
+                $"unsigned short Table[{passLen}] {{{paramsStr}}};");
+
+            codeTxt = codeTxt.Replace("//{{HEADER}}//", codeHeader);
 
             File.WriteAllText(src, codeTxt);
         }
 
-        [MenuItem("HybridCLRxLua/Export/RevertMetadataLoaderCppFile", false, 201)]
         private static void RevertMetadataLoaderCppFile()
         {
             var src = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "vm", "MetadataLoader.cpp");
@@ -180,11 +209,13 @@ namespace GameMain.Editor.BuildPipeline
             {
                 File.Copy(tmpFile, src, true);
                 File.Delete(tmpFile);
-                SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] ok");
-                return;
-            }
 
-            SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] can't find src file!!!");
+                SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] ok!!!");
+            }
+            else
+            {
+                SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] can't find {tmpFile} file!!!");
+            }
         }
     }
 }
