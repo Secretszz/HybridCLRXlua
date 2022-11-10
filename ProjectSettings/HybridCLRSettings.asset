@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   enable: 1
   useGlobalIl2cpp: 0
-  cloneFromGitee: 1
+  cloneHomeURL: https://gitee.com/focus-creative-games
   hotUpdateAssemblyDefinitions: []
   hotUpdateAssemblies:
   - Assembly-CSharp
@@ -22,6 +22,8 @@ MonoBehaviour:
   hotUpdateDllCompileOutputRootDir: HybridCLRData/HotUpdateDlls
   strippedAOTDllOutputRootDir: HybridCLRData/AssembliesPostIl2CppStrip
   patchAOTAssemblies: []
+  differentialHybridAssemblies: []
+  differentialHybridOptionOutputDir: Assets/StreamingAssets
   collectAssetReferenceTypes: 1
   outputLinkFile: GameMain/Scripts/HybridCLR/link.xml
   outputAOTGenericReferenceFile: GameMain/Scripts/HybridCLR/AOTGenericReferences.cs
