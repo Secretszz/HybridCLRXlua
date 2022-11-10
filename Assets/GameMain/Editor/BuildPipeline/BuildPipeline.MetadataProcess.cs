@@ -7,57 +7,26 @@ using GameMain.Utils;
 using HybridCLR.Editor;
 using UnityEditor;
 using UnityEngine;
+using Debug = UnityEngine.Debug;
 
 namespace GameMain.Editor.BuildPipeline
 {
     public partial class BuildPipeline
     {
-        private class Helper
+        private static Helper _keyHelper;
+
+        private static void PrepareMetadata()
         {
-            public byte[] Password;
-            public ushort[] Table;
+            RevertMetadataLoaderCppFile();
 
-            public Helper(string password)
+            _keyHelper = new Helper(_hybridClRxLuaSetting.CustomGlobalMetadataPassword);
+
+            //非压缩模式直接修改cpp文件
+            if (_hybridClRxLuaSetting.EnabledEncryptGlobalMetadata)
             {
-                _setPassword(Encoding.UTF8.GetBytes(password));
-            }
-
-            private void _setPassword(byte[] password)
-            {
-                Password = password;
-                if (Password == null || Password.Length == 0)
-                {
-                    Password = null;
-                    Table = null;
-                }
-                else
-                {
-                    Table = new ushort[Password.Length];
-                    var rand = new System.Random();
-                    for (var i = 0; i < password.Length; ++i)
-                    {
-                        Table[i] = (ushort) rand.Next(ushort.MinValue + 64, ushort.MaxValue - 1);
-                    }
-                }
-            }
-
-            public void Xor(IList<byte> src)
-            {
-                var totalSize = src.Count;
-                var keyLen = Password.Length;
-                var startPos = 256;
-                var randPos = 0;
-
-                while (startPos < totalSize)
-                {
-                    src[startPos] ^= Password[randPos % keyLen];
-                    startPos += Table[randPos % keyLen];
-                    randPos++;
-                }
+                OnPrepareDecryptCode();
             }
         }
-
-        private static Helper _keyHelper;
 
         private static void OnEncryptMetadataProcess(string rootPath = null)
         {
@@ -101,6 +70,19 @@ namespace GameMain.Editor.BuildPipeline
                 }
             }
 
+            if (_hybridClRxLuaSetting.EnableGlobalMetadataCompress)
+            {
+                var msIn = new MemoryStream(fileBytes);
+                var msOut = new MemoryStream();
+
+                //添加文件标准头
+                msOut.Write(fileBytes, 0, 256);
+
+                Utility.Compress(msIn, msOut);
+
+                fileBytes = msOut.ToArray();
+            }
+
             _keyHelper.Xor(fileBytes);
 
             File.WriteAllBytes(strFileName, fileBytes);
@@ -112,14 +94,11 @@ namespace GameMain.Editor.BuildPipeline
 
         private static void OnPrepareDecryptCode()
         {
-            RevertMetadataLoaderCppFile();
             if (!_hybridClRxLuaSetting.EnabledEncryptGlobalMetadata)
             {
                 SimpleLog.Log($"[BuildPipeline:OnPrepareDecryptCode] 未启用");
                 return;
             }
-
-            _keyHelper = new Helper(_hybridClRxLuaSetting.CustomGlobalMetadataPassword);
 
             var strMetadataLoaderFile = "MetadataLoader2020.cpp";
 #if !UNITY_2020_1_OR_NEWER
@@ -193,10 +172,36 @@ namespace GameMain.Editor.BuildPipeline
 
             codeHeader = codeHeader.Replace("unsigned short Table[1]{};",
                 $"unsigned short Table[{passLen}] {{{paramsStr}}};");
+            if (_hybridClRxLuaSetting.EnableGlobalMetadataCompress)
+            {
+                codeHeader = codeHeader.Replace("#define DISABLE_LZMA_DECODE", "");
+            }
 
             codeTxt = codeTxt.Replace("//{{HEADER}}//", codeHeader);
 
             File.WriteAllText(src, codeTxt);
+
+            //unzip lzma
+            var zipsrc = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "vm", "lzma");
+            zipsrc = Path.GetFullPath(zipsrc).Replace('\\', '/');
+            if (Directory.Exists(zipsrc))
+            {
+                Directory.Delete(zipsrc, true);
+            }
+
+            Directory.CreateDirectory(zipsrc);
+
+            assets = AssetDatabase.FindAssets("LzmaModule");
+            if (assets.Length == 0)
+            {
+                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] LzmaModule找不到!!!");
+            }
+
+            filePath = AssetDatabase.GUIDToAssetPath(assets[0]);
+            if (!ExtractLzmaToPath(filePath, zipsrc))
+            {
+                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] 释放Lzma出错");
+            }
         }
 
         private static void RevertMetadataLoaderCppFile()

@@ -15,5 +15,8 @@ namespace GameMain.Editor.Setting
 
         [Header("如果启用加密，保存原始文件到此目录")]
         public string BackupOriginMetadataFilePath = "";
+
+        [Header("是否启用global-metadata.dat压缩")]
+        public bool EnableGlobalMetadataCompress = false;
     }
 }

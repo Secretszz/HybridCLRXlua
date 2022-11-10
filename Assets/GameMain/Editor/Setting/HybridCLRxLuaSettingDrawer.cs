@@ -8,26 +8,12 @@ namespace GameMain.Editor.Setting
     [CustomEditor(typeof(HybridCLRxLuaSetting))]
     public class HybridClRxLuaSettingDrawer : UnityEditor.Editor
     {
-        /*
-         *
-                 [Header("打包player前先生成xlua脚本")]
-        public bool CompileXluaBeforeBuildPlayer = true;
-
-        [Header("是否启用global-metadata.dat加密")]
-        public bool EnabledEncryptGlobalMetadata = true;
-
-        [Header("自定义加密global-metadata.dat的密码")]
-        public string CustomGlobalMetadataPassword = "HybridCLRxLuaSalt";
-
-        [Header("如果启用加密，保存原始文件到此目录")]
-        public string BackupOriginMetadataFilePath = "";
-         */
-
         private SerializedObject _thisClass;
         private SerializedProperty _compileXluaBeforeBuildPlayer;
         private SerializedProperty _enabledEncryptGlobalMetadata;
         private SerializedProperty _customGlobalMetadataPassword;
         private SerializedProperty _backupOriginMetadataFilePath;
+        private SerializedProperty _enableGlobalMetadataCompress;
 
         private void OnEnable()
         {
@@ -37,7 +23,7 @@ namespace GameMain.Editor.Setting
             _enabledEncryptGlobalMetadata = _thisClass.FindProperty("EnabledEncryptGlobalMetadata");
             _customGlobalMetadataPassword = _thisClass.FindProperty("CustomGlobalMetadataPassword");
             _backupOriginMetadataFilePath = _thisClass.FindProperty("BackupOriginMetadataFilePath");
-
+            _enableGlobalMetadataCompress = _thisClass.FindProperty("EnableGlobalMetadataCompress");
         }
 
         public override void OnInspectorGUI()
@@ -77,6 +63,17 @@ namespace GameMain.Editor.Setting
                     {
                         _backupOriginMetadataFilePath.stringValue = path;
                     }
+                }
+
+                EditorGUILayout.PropertyField(_enableGlobalMetadataCompress);
+                EditorGUILayout.LabelField("注意:只有导出为gradle模式的android版本和ios版本才支持压缩");
+                if (_enableGlobalMetadataCompress.boolValue)
+                {
+                    var isAndroid = EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android;
+                    var canEnable = isAndroid
+                                    && EditorUserBuildSettings.exportAsGoogleAndroidProject
+                                    || EditorUserBuildSettings.activeBuildTarget == BuildTarget.iOS;
+                    _enableGlobalMetadataCompress.boolValue = canEnable;
                 }
             }
 

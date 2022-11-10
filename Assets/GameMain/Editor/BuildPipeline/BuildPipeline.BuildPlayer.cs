@@ -33,13 +33,23 @@ namespace GameMain.Editor.BuildPipeline
             {
                 _hybridClRxLuaSetting.CustomGlobalMetadataPassword = "HybridCLRxLuaSalt";
             }
+
+            if (_hybridClRxLuaSetting.EnabledEncryptGlobalMetadata &&
+                _hybridClRxLuaSetting.EnableGlobalMetadataCompress)
+            {
+                var isAndroid = EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android;
+                var canEnable = isAndroid
+                                && EditorUserBuildSettings.exportAsGoogleAndroidProject
+                                || EditorUserBuildSettings.activeBuildTarget == BuildTarget.iOS;
+                _hybridClRxLuaSetting.EnableGlobalMetadataCompress = canEnable;
+            }
         }
 
         private static void Prepare()
         {
             ReloadHybridClRxLuaSetting();
 
-            OnPrepareDecryptCode();
+            PrepareMetadata();
 
             ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
             AOTReferenceGeneratorCommand.GenerateAOTGenericReference(false);
@@ -149,7 +159,19 @@ namespace GameMain.Editor.BuildPipeline
             SimpleLog.Log($"[BuildPipeline::Build_Android] Begin");
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Android/";
-            var location = outputPath + "/HybridCLRXLua.apk";
+            var location = "";
+            if (_hybridClRxLuaSetting.EnableGlobalMetadataCompress)
+            {
+                location = outputPath + "/HybridCLRXLuaCompressed";
+            }
+            else if (EditorUserBuildSettings.exportAsGoogleAndroidProject)
+            {
+                location = outputPath + "/HybridCLRXLua";
+            }
+            else
+            {
+                location = outputPath + "/HybridCLRXLua.apk";
+            }
 
             SimpleLog.Log($"[BuildPipeline::Build_Android] BuildPlayer");
 

@@ -57,6 +57,11 @@ namespace GameMain.Editor.BuildPipeline.BuildPipelineCore
                     return;
                 }
 
+                if (successful)
+                {
+                    return;
+                }
+
                 EditorUtility.DisplayDialog("错误", "有异常发生，请根据控制台提示修正对应错误!", "确定");
                 _sBuildReportAddMessage.Invoke(_reporter,
                     new object[] {LogType.Exception, "用户取消", "BuildFailedException"});
@@ -167,6 +172,8 @@ namespace GameMain.Editor.BuildPipeline.BuildPipelineCore
             CheckPipelineCallback(report);
 
             ForeachCall(node => { node.OnPostprocessBuild(report); });
+
+            BuildPipelineException.Destroy();
         }
     }
 }

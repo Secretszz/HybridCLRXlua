@@ -1,4 +1,6 @@
+#define DISABLE_LZMA_DECODE
 
+extern unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen);
 namespace MetadataProcess
 {
     class Decrypt
@@ -22,7 +24,7 @@ namespace MetadataProcess
                 randPos++;
             }
 			
-			return fileOutput;
+			return __LzmaDecompress(fileOutput, fileLength);
         }
     };
 }
