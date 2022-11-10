@@ -24,7 +24,11 @@ namespace MetadataProcess
                 randPos++;
             }
 			
-			return __LzmaDecompress(fileOutput, fileLength);
+			unsigned char* ret = __LzmaDecompress(fileOutput, fileLength);
+#ifndef DISABLE_LZMA_DECODE
+            delete[] fileOutput;
+#endif
+            return ret;
         }
     };
 }

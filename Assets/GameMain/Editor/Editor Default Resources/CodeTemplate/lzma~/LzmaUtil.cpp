@@ -40,7 +40,6 @@ unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen)
         delete[] fileOut;
         return NULL;
     }
-    delete[] pSrc;
     return fileOut;
 #else
     return pSrc;
