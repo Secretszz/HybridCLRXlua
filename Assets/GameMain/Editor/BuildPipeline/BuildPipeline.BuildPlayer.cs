@@ -33,16 +33,6 @@ namespace GameMain.Editor.BuildPipeline
             {
                 _hybridClRxLuaSetting.CustomGlobalMetadataPassword = "HybridCLRxLuaSalt";
             }
-
-            if (_hybridClRxLuaSetting.EnabledEncryptGlobalMetadata &&
-                _hybridClRxLuaSetting.EnableGlobalMetadataCompress)
-            {
-                var isAndroid = EditorUserBuildSettings.activeBuildTarget == BuildTarget.Android;
-                var canEnable = isAndroid
-                                && EditorUserBuildSettings.exportAsGoogleAndroidProject
-                                || EditorUserBuildSettings.activeBuildTarget == BuildTarget.iOS;
-                _hybridClRxLuaSetting.EnableGlobalMetadataCompress = canEnable;
-            }
         }
 
         private static void Prepare()
@@ -160,11 +150,7 @@ namespace GameMain.Editor.BuildPipeline
 
             var outputPath = $"{SettingsUtil.ProjectDir}/Release-Android/";
             var location = "";
-            if (_hybridClRxLuaSetting.EnableGlobalMetadataCompress)
-            {
-                location = outputPath + "/HybridCLRXLuaCompressed";
-            }
-            else if (EditorUserBuildSettings.exportAsGoogleAndroidProject)
+            if (EditorUserBuildSettings.exportAsGoogleAndroidProject)
             {
                 location = outputPath + "/HybridCLRXLua";
             }

@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62f465b2b1df7a841b953987934c608e, type: 3}
   m_Name: HybridCLRxLuaSetting
   m_EditorClassIdentifier: 
-  CompileXluaBeforeBuildPlayer: 1
+  CompileXluaBeforeBuildPlayer: 0
   EnabledEncryptGlobalMetadata: 1
   CustomGlobalMetadataPassword: HybridCLRxLuaSalt
   BackupOriginMetadataFilePath: F:/HuatuoResearch/HybridCLRXlua/Temp
-  EnableGlobalMetadataCompress: 1

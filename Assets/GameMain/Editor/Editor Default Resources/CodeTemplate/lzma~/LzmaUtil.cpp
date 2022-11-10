@@ -7,6 +7,11 @@
 
 unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen)
 {
+    if (!pSrc || nLen <= 0)
+    {
+        return NULL;
+    }
+
 #ifndef DISABLE_LZMA_DECODE
     LzFindPrepare();
 
@@ -38,8 +43,9 @@ unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen)
     if (LzmaDec_DecodeToBuf(&state, fileOut, &outProcessed, pSrc + readPos, &inProcessed, finishMode, &status))
     {
         delete[] fileOut;
-        return NULL;
+        return pSrc;
     }
+
     return fileOut;
 #else
     return pSrc;

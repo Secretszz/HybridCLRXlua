@@ -40,7 +40,7 @@ void* MetadataLoader::LoadMetadataFile(const char* fileName)
         return NULL;
     }
     
-    unsigned char* fileOutput = MetadataProcess::Decrypt::Exec(fileBuffer, fileLength);
+    unsigned char* fileOutput = MetadataProcess::Decrypt::Exec(&fileBuffer, fileLength);
     il2cpp::utils::MemoryMappedFile::Unmap(fileBuffer);
     
     return (void*)fileOutput;

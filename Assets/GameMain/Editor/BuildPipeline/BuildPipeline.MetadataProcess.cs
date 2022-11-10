@@ -70,7 +70,11 @@ namespace GameMain.Editor.BuildPipeline
                 }
             }
 
-            if (_hybridClRxLuaSetting.EnableGlobalMetadataCompress)
+            var curTarget = EditorUserBuildSettings.activeBuildTarget;
+            var enableGlobalMetadataCompress = curTarget == BuildTarget.Android
+                                               && EditorUserBuildSettings.exportAsGoogleAndroidProject
+                                               || curTarget == BuildTarget.iOS;
+            if (enableGlobalMetadataCompress)
             {
                 var msIn = new MemoryStream(fileBytes);
                 var msOut = new MemoryStream();
@@ -172,7 +176,11 @@ namespace GameMain.Editor.BuildPipeline
 
             codeHeader = codeHeader.Replace("unsigned short Table[1]{};",
                 $"unsigned short Table[{passLen}] {{{paramsStr}}};");
-            if (_hybridClRxLuaSetting.EnableGlobalMetadataCompress)
+            var curTarget = EditorUserBuildSettings.activeBuildTarget;
+            var enableGlobalMetadataCompress = curTarget == BuildTarget.Android
+                                               && EditorUserBuildSettings.exportAsGoogleAndroidProject
+                                               || curTarget == BuildTarget.iOS;
+            if (enableGlobalMetadataCompress)
             {
                 codeHeader = codeHeader.Replace("#define DISABLE_LZMA_DECODE", "");
             }
