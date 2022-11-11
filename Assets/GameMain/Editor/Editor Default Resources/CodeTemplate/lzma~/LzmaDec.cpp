@@ -1,4 +1,3 @@
-#ifndef DISABLE_LZMA_DECODE
 /* LzmaDec.c -- LZMA Decoder
 2021-04-01 : Igor Pavlov : Public domain */
 
@@ -1353,5 +1352,3 @@ SRes LzmaDecode(Byte* dest, SizeT* destLen, const Byte* src, SizeT* srcLen,
 	LzmaDec_FreeProbs(&p, alloc);
 	return res;
 }
-
-#endif

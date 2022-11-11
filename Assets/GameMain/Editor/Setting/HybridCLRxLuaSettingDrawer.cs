@@ -63,8 +63,6 @@ namespace GameMain.Editor.Setting
                         _backupOriginMetadataFilePath.stringValue = path;
                     }
                 }
-
-                EditorGUILayout.LabelField("注意:导出为gradle模式的android版本和ios版本支持压缩");
             }
 
             _thisClass.ApplyModifiedProperties();

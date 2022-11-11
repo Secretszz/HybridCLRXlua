@@ -1,4 +1,3 @@
-#ifndef DISABLE_LZMA_DECODE
 /* LzFindOpt.c -- multithreaded Match finder for LZ algorithms
 2021-07-13 : Igor Pavlov : Public domain */
 
@@ -398,4 +397,3 @@ UInt32* MY_FAST_CALL GetMatchesSpecN_2(const Byte* lenLimit, size_t pos, const B
 	*posRes = (UInt32)pos;
 	return d;
 }
-#endif

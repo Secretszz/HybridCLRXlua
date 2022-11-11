@@ -1,4 +1,3 @@
-#ifndef DISABLE_LZMA_DECODE
 /* 7zStream.c -- 7z Stream functions
 2021-02-09 : Igor Pavlov : Public domain */
 
@@ -175,5 +174,3 @@ void SecToRead_CreateVTable(CSecToRead* p)
 {
 	p->vt.Read = SecToRead_Read;
 }
-
-#endif

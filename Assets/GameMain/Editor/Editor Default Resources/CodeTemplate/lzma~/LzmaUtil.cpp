@@ -12,7 +12,6 @@ unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen)
         return NULL;
     }
 
-#ifndef DISABLE_LZMA_DECODE
     LzFindPrepare();
 
     pSrc = pSrc + 256; //skip metadata header
@@ -47,7 +46,4 @@ unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen)
     }
 
     return fileOut;
-#else
-    return pSrc;
-#endif
 }

@@ -1,4 +1,3 @@
-#ifndef DISABLE_LZMA_DECODE
 /* Alloc.c -- Memory allocation functions
 2021-07-13 : Igor Pavlov : Public domain */
 
@@ -461,5 +460,3 @@ void AlignOffsetAlloc_CreateVTable(CAlignOffsetAlloc* p)
 	p->vt.Alloc = AlignOffsetAlloc_Alloc;
 	p->vt.Free = AlignOffsetAlloc_Free;
 }
-
-#endif

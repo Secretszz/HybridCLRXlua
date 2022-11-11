@@ -1,4 +1,3 @@
-#ifndef DISABLE_LZMA_DECODE
 /* CpuArch.c -- CPU specific code
 2021-07-13 : Igor Pavlov : Public domain */
 
@@ -475,7 +474,5 @@ int My_sysctlbyname_Get_UInt32(const char* name, UInt32* val)
 		return EFAULT;
 	return res;
 }
-
-#endif
 
 #endif

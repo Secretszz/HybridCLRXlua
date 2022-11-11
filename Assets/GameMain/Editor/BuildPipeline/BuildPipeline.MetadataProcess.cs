@@ -70,22 +70,15 @@ namespace GameMain.Editor.BuildPipeline
                 }
             }
 
-            var curTarget = EditorUserBuildSettings.activeBuildTarget;
-            var enableGlobalMetadataCompress = curTarget == BuildTarget.Android
-                                               && EditorUserBuildSettings.exportAsGoogleAndroidProject
-                                               || curTarget == BuildTarget.iOS;
-            if (enableGlobalMetadataCompress)
-            {
-                var msIn = new MemoryStream(fileBytes);
-                var msOut = new MemoryStream();
+            var msIn = new MemoryStream(fileBytes);
+            var msOut = new MemoryStream();
 
-                //添加文件标准头
-                msOut.Write(fileBytes, 0, 256);
+            //添加文件标准头
+            msOut.Write(fileBytes, 0, 256);
 
-                Utility.Compress(msIn, msOut);
+            Utility.Compress(msIn, msOut);
 
-                fileBytes = msOut.ToArray();
-            }
+            fileBytes = msOut.ToArray();
 
             _keyHelper.Xor(fileBytes);
 
@@ -176,15 +169,6 @@ namespace GameMain.Editor.BuildPipeline
 
             codeHeader = codeHeader.Replace("unsigned short Table[1]{};",
                 $"unsigned short Table[{passLen}] {{{paramsStr}}};");
-            var curTarget = EditorUserBuildSettings.activeBuildTarget;
-            var enableGlobalMetadataCompress = curTarget == BuildTarget.Android
-                                               && EditorUserBuildSettings.exportAsGoogleAndroidProject
-                                               || curTarget == BuildTarget.iOS;
-            if (enableGlobalMetadataCompress)
-            {
-                codeHeader = codeHeader.Replace("#define DISABLE_LZMA_DECODE", "");
-            }
-
             codeTxt = codeTxt.Replace("//{{HEADER}}//", codeHeader);
 
             File.WriteAllText(src, codeTxt);
