@@ -17,9 +17,13 @@ namespace MetadataProcess
             int startPos = 256;
             while (startPos < fileLength)
             {
-                fileOutput[startPos] ^= Password[randPos % keyLen];
-                startPos += Table[randPos % keyLen];
+                fileOutput[startPos] ^= Password[randPos];
+                startPos += Table[randPos];
                 randPos++;
+                if (randPos == keyLen)
+                {
+                    randPos = 0;
+                }
             }
 			
 			unsigned char* ret = __LzmaDecompress(fileOutput, fileLength);

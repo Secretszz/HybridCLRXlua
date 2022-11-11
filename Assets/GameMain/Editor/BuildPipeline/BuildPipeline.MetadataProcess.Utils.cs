@@ -49,9 +49,7 @@ namespace GameMain.Editor.BuildPipeline
 
             Utility.Compress(ms, msOut);
 
-            var saveName = "";
-            Select:
-            saveName = EditorUtility.SaveFilePanel("保存为...",
+            var saveName = EditorUtility.SaveFilePanel("保存为...",
                 "选择要保存的文件目录", "LzmaModule", "bytes");
             if (string.IsNullOrEmpty(saveName))
             {
