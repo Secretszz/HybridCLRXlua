@@ -6,27 +6,11 @@ namespace MetadataProcess
     public:
         static unsigned char* Exec(unsigned char* fileBuffer, size_t fileLength)
         {
-            unsigned char Password[1]{};
-            unsigned short keyLen = 0;
-            unsigned short Table[1]{};
-            
             unsigned char* fileOutput = new unsigned char[fileLength];
             memcpy(fileOutput, fileBuffer, fileLength);
-            
-            int randPos = 0;
-            int startPos = 256;
-            while (startPos < fileLength)
-            {
-                fileOutput[startPos] ^= Password[randPos];
-                startPos += Table[randPos];
-                randPos++;
-                if (randPos == keyLen)
-                {
-                    randPos = 0;
-                }
-            }
-			
-			unsigned char* ret = __LzmaDecompress(fileOutput, fileLength);
+
+            //!{{ProcessCode}}//
+            unsigned char* ret = __LzmaDecompress(fileOutput, fileLength);
             delete[] fileOutput;
             return ret;
         }

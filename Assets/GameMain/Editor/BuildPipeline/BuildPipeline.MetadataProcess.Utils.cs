@@ -139,44 +139,22 @@ namespace GameMain.Editor.BuildPipeline
         private class Helper
         {
             public byte[] Password;
-            public ushort[] Table;
 
-            public Helper(string password)
+            public Helper()
             {
-                _setPassword(Encoding.UTF8.GetBytes(password));
-            }
-
-            private void _setPassword(byte[] password)
-            {
-                Password = password;
-                if (Password == null || Password.Length == 0)
+                Password = new byte[32];
+                var rand = new System.Random();
+                for (var i = 0; i < Password.Length; ++i)
                 {
-                    Password = null;
-                    Table = null;
-                }
-                else
-                {
-                    Table = new ushort[Password.Length];
-                    var rand = new System.Random();
-                    for (var i = 0; i < password.Length; ++i)
-                    {
-                        Table[i] = (ushort) rand.Next(ushort.MinValue + 64, ushort.MaxValue - 1);
-                    }
+                    Password[i] = (byte) rand.Next(byte.MinValue + 5, byte.MaxValue - 5);
                 }
             }
 
             public void Xor(IList<byte> src)
             {
-                var totalSize = src.Count;
-                var keyLen = Password.Length;
-                var startPos = 256;
-                var randPos = 0;
-
-                while (startPos < totalSize)
+                for (var i = 0; i < Password.Length; ++i)
                 {
-                    src[startPos] ^= Password[randPos % keyLen];
-                    startPos += Table[randPos % keyLen];
-                    randPos++;
+                    src[i] ^= Password[i];
                 }
             }
         }

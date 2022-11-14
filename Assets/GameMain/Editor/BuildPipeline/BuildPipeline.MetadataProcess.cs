@@ -19,7 +19,7 @@ namespace GameMain.Editor.BuildPipeline
         {
             RevertMetadataLoaderCppFile();
 
-            _keyHelper = new Helper(_hybridClRxLuaSetting.CustomGlobalMetadataPassword);
+            _keyHelper = new Helper();
 
             //非压缩模式直接修改cpp文件
             if (_hybridClRxLuaSetting.EnabledEncryptGlobalMetadata)
@@ -72,9 +72,6 @@ namespace GameMain.Editor.BuildPipeline
 
             var msIn = new MemoryStream(fileBytes);
             var msOut = new MemoryStream();
-
-            //添加文件标准头
-            msOut.Write(fileBytes, 0, 256);
 
             Utility.Compress(msIn, msOut);
 
@@ -141,36 +138,30 @@ namespace GameMain.Editor.BuildPipeline
             }
 
             var password = _keyHelper.Password;
-            var passLen = password.Length;
-
-            codeHeader = codeHeader.Replace("short keyLen = 0;", $"short keyLen = {passLen};");
             var paramsStr = new StringBuilder();
-            for (var i = 0; i < passLen; ++i)
+            paramsStr.AppendLine("int startPos = 0;");
+            foreach (var pass in password)
             {
-                var tmp = "0";
-                if (password[i] != 0)
-                {
-                    tmp = $"0x{password[i]:x}";
-                }
-
-                paramsStr.Append($"{tmp}{(i == passLen - 1 ? "" : ",")}");
+                paramsStr.AppendLine($"\t\t\tfileOutput[startPos++] ^= 0x{pass:x};");
             }
-
-            codeHeader = codeHeader.Replace("unsigned char Password[1]{};",
-                $"unsigned char Password[{passLen}] {{{paramsStr}}};");
-
-            paramsStr.Clear();
-            var tableInfo = _keyHelper.Table;
-            for (var i = 0; i < passLen; ++i)
-            {
-                var tmp = $"{tableInfo[i]}";
-                paramsStr.Append($"{tmp}{(i == passLen - 1 ? "" : ",")}");
-            }
-
-            codeHeader = codeHeader.Replace("unsigned short Table[1]{};",
-                $"unsigned short Table[{passLen}] {{{paramsStr}}};");
+            codeHeader = codeHeader.Replace("//!{{ProcessCode}}//", paramsStr.ToString());
             codeTxt = codeTxt.Replace("//{{HEADER}}//", codeHeader);
 
+            File.WriteAllText(src, codeTxt);
+
+            src = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "vm", "GlobalMetadata.cpp");
+            src = Path.GetFullPath(src).Replace('\\', '/');
+            tmpFile = src + ".DISABLED";
+            if (!File.Exists(tmpFile))
+            {
+                File.Copy(src, tmpFile, true);
+            }
+
+            codeTxt = File.ReadAllText(src);
+            codeTxt = codeTxt.Replace("IL2CPP_ASSERT(s_GlobalMetadataHeader->sanity ==",
+                "// IL2CPP_ASSERT(s_GlobalMetadataHeader->sanity ==");
+            codeTxt = codeTxt.Replace("IL2CPP_ASSERT(s_GlobalMetadataHeader->version ==",
+                "// IL2CPP_ASSERT(s_GlobalMetadataHeader->version ==");
             File.WriteAllText(src, codeTxt);
 
             //unzip lzma
@@ -207,7 +198,23 @@ namespace GameMain.Editor.BuildPipeline
                 File.Copy(tmpFile, src, true);
                 File.Delete(tmpFile);
 
-                SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] ok!!!");
+                SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] MetadataLoader.cpp ok!!!");
+            }
+            else
+            {
+                SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] can't find {tmpFile} file!!!");
+            }
+
+            src = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "vm", "GlobalMetadata.cpp");
+            src = Path.GetFullPath(src).Replace('\\', '/');
+            tmpFile = src + ".DISABLED";
+
+            if (File.Exists(tmpFile))
+            {
+                File.Copy(tmpFile, src, true);
+                File.Delete(tmpFile);
+
+                SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] GlobalMetadata.cpp ok!!!");
             }
             else
             {

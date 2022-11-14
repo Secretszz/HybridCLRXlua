@@ -14,7 +14,6 @@ unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen)
 
     LzFindPrepare();
 
-    pSrc = pSrc + 256; //skip metadata header
     int readPos = 13; //skip zip header
     int writePos = 0;
 

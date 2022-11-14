@@ -21,7 +21,6 @@ namespace GameMain.Editor.Setting
 
             _compileXluaBeforeBuildPlayer = _thisClass.FindProperty("CompileXluaBeforeBuildPlayer");
             _enabledEncryptGlobalMetadata = _thisClass.FindProperty("EnabledEncryptGlobalMetadata");
-            _customGlobalMetadataPassword = _thisClass.FindProperty("CustomGlobalMetadataPassword");
             _backupOriginMetadataFilePath = _thisClass.FindProperty("BackupOriginMetadataFilePath");
         }
 
@@ -34,7 +33,6 @@ namespace GameMain.Editor.Setting
             EditorGUILayout.PropertyField(_enabledEncryptGlobalMetadata);
             if (_enabledEncryptGlobalMetadata.boolValue)
             {
-                EditorGUILayout.PropertyField(_customGlobalMetadataPassword);
                 EditorGUILayout.PropertyField(_backupOriginMetadataFilePath);
 
                 var curPath = _backupOriginMetadataFilePath.stringValue;

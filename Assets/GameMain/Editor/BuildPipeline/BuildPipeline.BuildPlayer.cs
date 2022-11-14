@@ -28,11 +28,6 @@ namespace GameMain.Editor.BuildPipeline
             {
                 _hybridClRxLuaSetting = ScriptableObject.CreateInstance<HybridCLRxLuaSetting>();
             }
-
-            if (string.IsNullOrEmpty(_hybridClRxLuaSetting.CustomGlobalMetadataPassword))
-            {
-                _hybridClRxLuaSetting.CustomGlobalMetadataPassword = "HybridCLRxLuaSalt";
-            }
         }
 
         private static void Prepare()
