@@ -144,6 +144,7 @@ namespace GameMain.Editor.BuildPipeline
             {
                 paramsStr.AppendLine($"\t\t\tfileOutput[startPos++] ^= 0x{pass:x};");
             }
+
             codeHeader = codeHeader.Replace("//!{{ProcessCode}}//", paramsStr.ToString());
             codeTxt = codeTxt.Replace("//{{HEADER}}//", codeHeader);
 
@@ -164,7 +165,7 @@ namespace GameMain.Editor.BuildPipeline
                 "// IL2CPP_ASSERT(s_GlobalMetadataHeader->version ==");
             File.WriteAllText(src, codeTxt);
 
-            var utilSrc = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "hyclrxlua");
+            var utilSrc = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "utils", "hyclrxlua");
             utilSrc = Path.GetFullPath(utilSrc).Replace('\\', '/');
             if (Directory.Exists(utilSrc))
             {
@@ -220,7 +221,7 @@ namespace GameMain.Editor.BuildPipeline
                 SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] can't find {tmpFile} file!!!");
             }
 
-            var utilSrc = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "hyclrxlua");
+            var utilSrc = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "utils", "hyclrxlua");
             utilSrc = Path.GetFullPath(utilSrc).Replace('\\', '/');
             if (Directory.Exists(utilSrc))
             {
