@@ -164,26 +164,25 @@ namespace GameMain.Editor.BuildPipeline
                 "// IL2CPP_ASSERT(s_GlobalMetadataHeader->version ==");
             File.WriteAllText(src, codeTxt);
 
-            //unzip lzma
-            var zipsrc = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "vm", "lzma");
-            zipsrc = Path.GetFullPath(zipsrc).Replace('\\', '/');
-            if (Directory.Exists(zipsrc))
+            var utilSrc = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "hyclrxlua");
+            utilSrc = Path.GetFullPath(utilSrc).Replace('\\', '/');
+            if (Directory.Exists(utilSrc))
             {
-                Directory.Delete(zipsrc, true);
+                Directory.Delete(utilSrc, true);
             }
 
-            Directory.CreateDirectory(zipsrc);
+            Directory.CreateDirectory(utilSrc);
 
-            assets = AssetDatabase.FindAssets("LzmaModule");
+            assets = AssetDatabase.FindAssets("HyclrXluaCppModule");
             if (assets.Length == 0)
             {
-                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] LzmaModule找不到!!!");
+                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] HyclrXluaCppModule!!!");
             }
 
             filePath = AssetDatabase.GUIDToAssetPath(assets[0]);
-            if (!ExtractLzmaToPath(filePath, zipsrc))
+            if (!ExtractApiCodeToPath(filePath, utilSrc))
             {
-                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] 释放Lzma出错");
+                throw new Exception($"[BuildPipeline::OnPrepareDecryptCode] 释放HyclrXluaCppModule出错");
             }
         }
 
@@ -219,6 +218,13 @@ namespace GameMain.Editor.BuildPipeline
             else
             {
                 SimpleLog.Log($"[BuildPipeline:RevertMetadataLoaderCppFile] can't find {tmpFile} file!!!");
+            }
+
+            var utilSrc = Path.Combine(SettingsUtil.LocalIl2CppDir, "libil2cpp", "hyclrxlua");
+            utilSrc = Path.GetFullPath(utilSrc).Replace('\\', '/');
+            if (Directory.Exists(utilSrc))
+            {
+                Directory.Delete(utilSrc, true);
             }
         }
     }

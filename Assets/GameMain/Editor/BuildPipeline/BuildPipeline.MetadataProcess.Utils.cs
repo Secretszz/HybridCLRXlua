@@ -50,7 +50,7 @@ namespace GameMain.Editor.BuildPipeline
             Utility.Compress(ms, msOut);
 
             var saveName = EditorUtility.SaveFilePanel("保存为...",
-                "选择要保存的文件目录", "LzmaModule", "bytes");
+                "选择要保存的文件目录", "HyclrXluaCppModule", "bytes");
             if (string.IsNullOrEmpty(saveName))
             {
                 SimpleLog.LogError("你没有选择保存的位置..., 保存失败");
@@ -63,7 +63,7 @@ namespace GameMain.Editor.BuildPipeline
             SimpleLog.Log($"合并目录{pathName} 到 {saveName}成功!!!");
         }
 
-        private static bool ExtractLzmaToPath(string fileName, string outPath)
+        private static bool ExtractApiCodeToPath(string fileName, string outPath)
         {
             if (!Directory.Exists(outPath))
             {
@@ -133,7 +133,7 @@ namespace GameMain.Editor.BuildPipeline
                 }
             }
 
-            ExtractLzmaToPath(fileName, savePath);
+            ExtractApiCodeToPath(fileName, savePath);
         }
 
         private class Helper

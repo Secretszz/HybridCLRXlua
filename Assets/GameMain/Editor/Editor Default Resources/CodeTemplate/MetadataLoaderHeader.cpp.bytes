@@ -1,4 +1,4 @@
-extern unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen);
+#include "hyclrxlua/lzma/LzmaUtil.h"
 namespace MetadataProcess
 {
     class Decrypt
@@ -10,7 +10,8 @@ namespace MetadataProcess
             memcpy(fileOutput, fileBuffer, fileLength);
 
             //!{{ProcessCode}}//
-            unsigned char* ret = __LzmaDecompress(fileOutput, fileLength);
+			int outLen;
+            unsigned char* ret = LzmaWrapper::LzmaDecompress(fileOutput, (int)fileLength, &outLen);
             delete[] fileOutput;
             return ret;
         }

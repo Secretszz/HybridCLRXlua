@@ -1,3 +1,4 @@
+#include "LzmaUtil.h"
 #include "Precomp.h"
 #include "CpuArch.h"
 #include "Alloc.h"
@@ -5,8 +6,9 @@
 #include "LzFind.h"
 #include "LzmaDec.h"
 
-unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen)
+unsigned char* LzmaWrapper::LzmaDecompress(unsigned char* pSrc, int nLen, int *outLen)
 {
+    *outLen = 0;
     if (!pSrc || nLen <= 0)
     {
         return NULL;
@@ -43,6 +45,8 @@ unsigned char* __LzmaDecompress(unsigned char* pSrc, size_t nLen)
         delete[] fileOut;
         return pSrc;
     }
+
+    *outLen = (int)outProcessed;
 
     return fileOut;
 }

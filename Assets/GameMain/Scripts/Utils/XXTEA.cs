@@ -15,6 +15,7 @@
 
 using System;
 using System.Text;
+using GameMain.Scripts.Utils;
 
 namespace GameMain.Utils
 {
@@ -43,7 +44,11 @@ namespace GameMain.Utils
                 return data;
             }
 
+#if !UNITY_EDITOR
+            return RuntimeApi.XXTeaDecrypt(data, key);
+#else
             return ToByteArray(Encrypt(ToUInt32Array(data, true), ToUInt32Array(FixKey(key), false)), false);
+#endif
         }
 
         public static Byte[] Encrypt(String data, Byte[] key)
@@ -96,7 +101,12 @@ namespace GameMain.Utils
                 return data;
             }
 
+
+#if UNITY_EDITOR
             return ToByteArray(Decrypt(ToUInt32Array(data, false), ToUInt32Array(FixKey(key), false)), true);
+#else
+            return RuntimeApi.XXTeaDecrypt(data, key);
+#endif
         }
 
         public static Byte[] Decrypt(Byte[] data, String key)

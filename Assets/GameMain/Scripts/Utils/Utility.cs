@@ -1,6 +1,7 @@
 using System;
 using System.IO;
 using System.Reflection;
+using GameMain.Scripts.Utils;
 using UnityEngine;
 
 namespace GameMain.Utils
@@ -26,6 +27,17 @@ namespace GameMain.Utils
         }
 
         public static bool Decompress(MemoryStream msInput, MemoryStream msOutput)
+        {
+#if UNITY_EDITOR
+            return DecompressCS(msInput, msOutput);
+#else
+            var ret = RuntimeApi.Decompress(msInput.GetBuffer(), (int) msInput.Length);
+            msOutput.Write(ret, 0, ret.Length);
+            return ret.Length > 0;
+#endif
+        }
+
+        private static bool DecompressCS(MemoryStream msInput, MemoryStream msOutput)
         {
             if (msInput == null || msInput.Length == 0)
             {

@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
+using GameMain.Scripts.Utils;
 using GameMain.Utils;
 using UnityEngine;
 using UnityEngine.Networking;
@@ -64,15 +65,18 @@ namespace GameMain.Scripts
             yield return null;
 
             bytes = XXTEA.Decrypt(bytes, password);
-            using var ms = new MemoryStream(bytes);
 
+            SimpleLog.Log($"[GameRoot::LoadData] begin decompressfast....{fileName}");
+            using var ms = new MemoryStream(bytes, 0, bytes.Length, false, true);
             using var output = new MemoryStream(bytes.Length);
-            if (!Utils.Utility.Decompress(ms, output))
+            if (!GameMain.Utils.Utility.Decompress(ms, output))
             {
-                SimpleLog.Log($"[GameRoot::LoadData] Decompress {fileName} error!");
+                SimpleLog.Log($"[GameRoot::LoadData] DecompressFast {fileName} error!");
                 callback?.Invoke(null);
                 yield break;
             }
+
+            SimpleLog.Log($"[GameRoot::LoadData] end decompressfast....{fileName}");
 
             output.Seek(0, SeekOrigin.Begin);
             var dictBytes = new Dictionary<string, byte[]>();
