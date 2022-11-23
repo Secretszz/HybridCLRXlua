@@ -13,7 +13,7 @@ namespace GameMain.Editor.BuildPipeline
 {
     public partial class BuildPipeline
     {
-        [MenuItem("HybridCLRxLua/Tools/GlobalMetadata/合并LZMA代码到单独文件", false, 1002)]
+        [MenuItem("HybridCLRxLua/Tools/GlobalMetadata/合并代码到单独文件", false, 1002)]
         private static void CombineLzma()
         {
             var pathName = EditorUtility.OpenFolderPanel("选择路径", "请选择需要处理的目录", "");
@@ -99,7 +99,7 @@ namespace GameMain.Editor.BuildPipeline
             return true;
         }
 
-        [MenuItem("HybridCLRxLua/Tools/GlobalMetadata/从文件里拆解LZMA代码到指定目录", false, 1003)]
+        [MenuItem("HybridCLRxLua/Tools/GlobalMetadata/从文件里拆解代码到指定目录", false, 1003)]
         private static void ExtractLzma()
         {
             var fileName = EditorUtility.OpenFilePanel("加载...", "选择要加载的文件目录", "bytes");

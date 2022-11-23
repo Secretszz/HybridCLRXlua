@@ -40,3 +40,11 @@
 /StompyRobot.SRDebugger.csproj
 /StompyRobot.SRF.Editor.csproj
 /StompyRobot.SRF.csproj
+/.vs/HybridCLRXlua/v15/.suo
+/.vs/HybridCLRXlua/v15/Server/sqlite3/db.lock
+/.vs/HybridCLRXlua/v15/Server/sqlite3/storage.ide
+/.vs/HybridCLRXlua/v15/Server/sqlite3/storage.ide-shm
+/.vs/HybridCLRXlua/v15/Server/sqlite3/storage.ide-wal
+/.vsconfig
+/Assets/Resources/BillingMode.json
+/Assets/Resources/BillingMode.json.meta
