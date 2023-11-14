@@ -90,7 +90,7 @@ namespace GameMain.Editor.BuildPipeline
                 CompileDllCommand.CompileDll(target);
             }
 
-            Generate(hotDllSrcDir, "hotfix.bytes", "hotfix", SettingsUtil.HotUpdateAssemblyFiles);
+            Generate(hotDllSrcDir, "hotfix.bytes", "hotfix", SettingsUtil.HotUpdateAssemblyFilesIncludePreserved);
 
             var aotDllDir = SettingsUtil.GetAssembliesPostIl2CppStripDir(target);
             var manifest = Resources.Load<HotUpdateAssemblyManifest>("HotUpdateAssemblyManifest");

@@ -35,13 +35,6 @@ namespace GameMain.Editor.BuildPipeline
             ReloadHybridClRxLuaSetting();
 
             PrepareMetadata();
-
-            ReversePInvokeWrapperGeneratorCommand.GenerateReversePInvokeWrapper();
-            AOTReferenceGeneratorCommand.GenerateAOTGenericReference(false);
-            MethodBridgeGeneratorCommand.GenerateMethodBridge(false);
-            Il2CppDefGeneratorCommand.GenerateIl2CppDef();
-            DifferentialHybridExecutionCommand.GenerateAssemblyList();
-            DifferentialHybridExecutionCommand.GenerateAssemblyOptionDatas();
         }
 
         [MenuItem("HybridCLRxLua/Export/ActiveBuildTarget", false, 102)]
